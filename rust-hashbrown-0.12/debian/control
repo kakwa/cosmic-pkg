@@ -1,0 +1,22 @@
+Source: rust-hashbrown-0.12
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-ahash-0.7-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/rust-lang/hashbrown
+X-Cargo-Crate: hashbrown
+X-Cargo-Crate-Version: 0.12.3
+
+Package: librust-hashbrown-0.12-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-ahash-0.7-dev
+Description: A Rust port of Google's SwissTable hash map
+ This package contains the Rust source code for the Debianized crate
+ "hashbrown" (0.12.3).

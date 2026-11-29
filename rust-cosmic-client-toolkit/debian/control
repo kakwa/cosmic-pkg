@@ -5,14 +5,12 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-bitflags-dev (>= 2.9.3) <!nocheck>,
+ librust-bitflags-dev <!nocheck>,
  librust-cosmic-protocols-dev <!nocheck>,
- librust-libc-dev (>= 0.2.175) <!nocheck>,
- librust-smithay-client-toolkit-dev <!nocheck>,
- librust-wayland-client-dev (>= 0.31.11) <!nocheck>,
- librust-wayland-protocols-0.32+client-dev (>= 0.32.9) <!nocheck>,
- librust-wayland-protocols-dev (>= 0.32.9) <!nocheck>,
- librust-wayland-protocols-0.32+staging-dev (>= 0.32.9) <!nocheck>
+ librust-libc-0.2-dev <!nocheck>,
+ librust-smithay-client-toolkit-0.20-dev <!nocheck>,
+ librust-wayland-client-dev <!nocheck>,
+ librust-wayland-protocols-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/cosmic-client-toolkit]
@@ -24,16 +22,13 @@ X-Cargo-Crate-Version: 0.2.0
 Package: librust-cosmic-client-toolkit-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-bitflags-dev (>= 2.9.3),
+Depends: ${misc:Depends},
+ librust-bitflags-dev,
  librust-cosmic-protocols-dev,
- librust-libc-dev (>= 0.2.175),
- librust-smithay-client-toolkit-dev,
- librust-wayland-client-dev (>= 0.31.11),
- librust-wayland-protocols-0.32+client-dev (>= 0.32.9),
- librust-wayland-protocols-dev (>= 0.32.9),
- librust-wayland-protocols-0.32+staging-dev (>= 0.32.9)
+ librust-libc-0.2-dev,
+ librust-smithay-client-toolkit-0.20-dev,
+ librust-wayland-client-dev,
+ librust-wayland-protocols-dev
 Provides:
  librust-cosmic-client-toolkitdev (= ${binary:Version}),
  librust-cosmic-client-toolkit-0-dev (= ${binary:Version}),

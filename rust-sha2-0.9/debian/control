@@ -1,0 +1,31 @@
+Source: rust-sha2-0.9
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-block-buffer-0.9-dev <!nocheck>,
+ librust-cfg-if-dev <!nocheck>,
+ librust-cpufeatures-0.2-dev <!nocheck>,
+ librust-digest-0.9-dev <!nocheck>,
+ librust-opaque-debug-0.3-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/RustCrypto/hashes
+X-Cargo-Crate: sha2
+X-Cargo-Crate-Version: 0.9.9
+
+Package: librust-sha2-0.9-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-block-buffer-0.9-dev,
+ librust-cfg-if-dev,
+ librust-cpufeatures-0.2-dev,
+ librust-digest-0.9-dev,
+ librust-opaque-debug-0.3-dev
+Description: Pure Rust implementation of the SHA-2 hash function family
+ including SHA-224, SHA-256, SHA-384, and SHA-512.
+ This package contains the Rust source code for the Debianized crate
+ "sha2" (0.9.9).

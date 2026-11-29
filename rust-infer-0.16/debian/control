@@ -1,0 +1,22 @@
+Source: rust-infer-0.16
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-cfb-0.7-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/bojand/infer
+X-Cargo-Crate: infer
+X-Cargo-Crate-Version: 0.16.0
+
+Package: librust-infer-0.16-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-cfb-0.7-dev
+Description: Small crate to infer file type based on magic number signatures
+ This package contains the Rust source code for the Debianized crate
+ "infer" (0.16.0).

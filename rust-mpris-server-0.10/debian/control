@@ -1,0 +1,30 @@
+Source: rust-mpris-server-0.10
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-async-channel-dev <!nocheck>,
+ librust-futures-channel-dev <!nocheck>,
+ librust-serde-dev <!nocheck>,
+ librust-trait-variant-dev <!nocheck>,
+ librust-zbus-5-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/SeaDve/mpris-server
+X-Cargo-Crate: mpris-server
+X-Cargo-Crate-Version: 0.10.0
+
+Package: librust-mpris-server-0.10-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-async-channel-dev,
+ librust-futures-channel-dev,
+ librust-serde-dev,
+ librust-trait-variant-dev,
+ librust-zbus-5-dev
+Description: Implement MPRIS D-Bus interface in your application
+ This package contains the Rust source code for the Debianized crate
+ "mpris-server" (0.10.0).

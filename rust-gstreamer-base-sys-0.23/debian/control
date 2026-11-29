@@ -1,0 +1,28 @@
+Source: rust-gstreamer-base-sys-0.23
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-glib-sys-0.20-dev <!nocheck>,
+ librust-gobject-sys-0.20-dev <!nocheck>,
+ librust-gstreamer-sys-0.23-dev <!nocheck>,
+ librust-libc-0.2-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://gitlab.freedesktop.org/gstreamer/gstreamer-rs
+X-Cargo-Crate: gstreamer-base-sys
+X-Cargo-Crate-Version: 0.23.6
+
+Package: librust-gstreamer-base-sys-0.23-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-glib-sys-0.20-dev,
+ librust-gobject-sys-0.20-dev,
+ librust-gstreamer-sys-0.23-dev,
+ librust-libc-0.2-dev
+Description: FFI bindings to libgstbase-1.0
+ This package contains the Rust source code for the Debianized crate
+ "gstreamer-base-sys" (0.23.6).

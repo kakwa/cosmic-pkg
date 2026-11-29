@@ -1,0 +1,32 @@
+Source: rust-pam-client
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-bitflags-1-dev <!nocheck>,
+ librust-enum-repr-dev <!nocheck>,
+ librust-libc-0.2-dev <!nocheck>,
+ librust-pam-sys-1-dev <!nocheck>,
+ librust-rpassword-6-dev <!nocheck>,
+ librust-rustversion-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://gitlab.com/cg909/rust-pam-client/
+X-Cargo-Crate: pam-client
+X-Cargo-Crate-Version: 0.5.0
+
+Package: librust-pam-client-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-bitflags-1-dev,
+ librust-enum-repr-dev,
+ librust-libc-0.2-dev,
+ librust-pam-sys-1-dev,
+ librust-rpassword-6-dev,
+ librust-rustversion-dev
+Description: Application API wrapper to Pluggable Authentication Modules - Rust source code
+ This package contains the Rust source code for the Debianized crate
+ "pam-client" (0.5.0).

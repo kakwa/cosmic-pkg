@@ -1,0 +1,22 @@
+Source: rust-owned-ttf-parser-0.25
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-ttf-parser-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/alexheretic/owned-ttf-parser
+X-Cargo-Crate: owned_ttf_parser
+X-Cargo-Crate-Version: 0.25.1
+
+Package: librust-owned-ttf-parser-0.25-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-ttf-parser-dev
+Description: ttf-parser plus support for owned data
+ This package contains the Rust source code for the Debianized crate
+ "owned_ttf_parser" (0.25.1).

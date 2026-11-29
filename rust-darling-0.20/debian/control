@@ -1,0 +1,25 @@
+Source: rust-darling-0.20
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-darling-core-0.20-dev <!nocheck>,
+ librust-darling-macro-0.20-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/TedDriggs/darling
+X-Cargo-Crate: darling
+X-Cargo-Crate-Version: 0.20.11
+
+Package: librust-darling-0.20-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-darling-core-0.20-dev,
+ librust-darling-macro-0.20-dev
+Description: A proc-macro library for reading attributes into structs when
+ implementing custom derives.
+ This package contains the Rust source code for the Debianized crate
+ "darling" (0.20.11).

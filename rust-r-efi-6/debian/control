@@ -1,0 +1,20 @@
+Source: rust-r-efi-6
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/r-efi/r-efi
+X-Cargo-Crate: r-efi
+X-Cargo-Crate-Version: 6.0.0
+
+Package: librust-r-efi-6-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}
+Description: UEFI Reference Specification Protocol Constants and Definitions
+ This package contains the Rust source code for the Debianized crate
+ "r-efi" (6.0.0).

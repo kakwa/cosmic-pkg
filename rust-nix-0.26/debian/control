@@ -1,0 +1,32 @@
+Source: rust-nix-0.26
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-bitflags-1-dev <!nocheck>,
+ librust-cfg-if-dev <!nocheck>,
+ librust-libc-0.2-dev <!nocheck>,
+ librust-memoffset-0.7-dev <!nocheck>,
+ librust-pin-utils-0.1-dev <!nocheck>,
+ librust-static-assertions-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/nix-rust/nix
+X-Cargo-Crate: nix
+X-Cargo-Crate-Version: 0.26.0
+
+Package: librust-nix-0.26-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-bitflags-1-dev,
+ librust-cfg-if-dev,
+ librust-libc-0.2-dev,
+ librust-memoffset-0.7-dev,
+ librust-pin-utils-0.1-dev,
+ librust-static-assertions-dev
+Description: Rust friendly bindings to *nix APIs
+ This package contains the Rust source code for the Debianized crate
+ "nix" (0.26.0).

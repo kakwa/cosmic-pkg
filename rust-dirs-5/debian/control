@@ -1,0 +1,22 @@
+Source: rust-dirs-5
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-dirs-sys-0.4-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/soc/dirs-rs
+X-Cargo-Crate: dirs
+X-Cargo-Crate-Version: 5.0.1
+
+Package: librust-dirs-5-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-dirs-sys-0.4-dev
+Description: A tiny low-level library that provides platform-specific standard locations of directories for config, cache and other data on Linux, Windows, macOS and Redox by leveraging the mechanisms defined by the XDG base/user directory specifications on Linux, the Known Folder API on Windows, and the Standard Directory guidelines on macOS.
+ This package contains the Rust source code for the Debianized crate
+ "dirs" (5.0.1).

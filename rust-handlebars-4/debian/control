@@ -1,0 +1,32 @@
+Source: rust-handlebars-4
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-log-dev <!nocheck>,
+ librust-pest-2-dev <!nocheck>,
+ librust-pest-derive-2-dev <!nocheck>,
+ librust-serde-dev <!nocheck>,
+ librust-serde-json-dev <!nocheck>,
+ librust-thiserror-1-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/sunng87/handlebars-rust
+X-Cargo-Crate: handlebars
+X-Cargo-Crate-Version: 4.5.0
+
+Package: librust-handlebars-4-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-log-dev,
+ librust-pest-2-dev,
+ librust-pest-derive-2-dev,
+ librust-serde-dev,
+ librust-serde-json-dev,
+ librust-thiserror-1-dev
+Description: Handlebars templating implemented in Rust.
+ This package contains the Rust source code for the Debianized crate
+ "handlebars" (4.5.0).

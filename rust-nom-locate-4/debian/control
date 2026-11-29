@@ -1,0 +1,26 @@
+Source: rust-nom-locate-4
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-bytecount-dev <!nocheck>,
+ librust-memchr-dev <!nocheck>,
+ librust-nom-7-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/fflorent/nom_locate
+X-Cargo-Crate: nom_locate
+X-Cargo-Crate-Version: 4.2.0
+
+Package: librust-nom-locate-4-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-bytecount-dev,
+ librust-memchr-dev,
+ librust-nom-7-dev
+Description: A special input type for nom to locate tokens
+ This package contains the Rust source code for the Debianized crate
+ "nom_locate" (4.2.0).

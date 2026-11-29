@@ -5,18 +5,16 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
-  librust-atomicwrites-dev,
-  librust-cosmic-settings-daemon-dev,
-  librust-dirs-dev,
-  librust-futures-util-dev,
-  librust-iced-futures-dev,
-  librust-notify-dev,
-  librust-ron-dev,
-  librust-serde-dev,
-  librust-tokio-dev,
-  librust-tracing-dev,
-  librust-xdg-dev,
-  librust-zbus-dev
+ librust-atomicwrites-dev <!nocheck>,
+ librust-dirs-dev <!nocheck>,
+ librust-known-folders-dev <!nocheck>,
+ librust-notify-dev <!nocheck>,
+ librust-quote-dev <!nocheck>,
+ librust-ron-dev <!nocheck>,
+ librust-serde-dev <!nocheck>,
+ librust-syn-2-dev <!nocheck>,
+ librust-tracing-dev <!nocheck>,
+ librust-xdg-3-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Homepage: https://github.com/pop-os/libcosmic
@@ -27,10 +25,16 @@ Package: librust-cosmic-config-dev
 Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
- librust-cosmic-config-derive-dev,
- librust-cosmic-settings-daemon-dev,
- librust-futures-util-dev,
- librust-iced-futures-dev
+ librust-atomicwrites-dev,
+ librust-dirs-dev,
+ librust-known-folders-dev,
+ librust-notify-dev,
+ librust-quote-dev,
+ librust-ron-dev,
+ librust-serde-dev,
+ librust-syn-2-dev,
+ librust-tracing-dev,
+ librust-xdg-3-dev
 Description: COSMIC configuration system - Rust source code
  This package contains the Rust source code for the Debianized crate
  "cosmic-config" (1.0.0).
@@ -39,8 +43,16 @@ Package: librust-cosmic-config-derive-dev
 Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
+ librust-atomicwrites-dev,
+ librust-dirs-dev,
+ librust-known-folders-dev,
+ librust-notify-dev,
  librust-quote-dev,
- librust-syn-2-dev
+ librust-ron-dev,
+ librust-serde-dev,
+ librust-syn-2-dev,
+ librust-tracing-dev,
+ librust-xdg-3-dev
 Description: COSMIC configuration system derive macros - Rust source code
  This package contains the Rust source code for the Debianized crate
  "cosmic-config-derive" (1.0.0).

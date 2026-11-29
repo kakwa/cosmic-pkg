@@ -1,0 +1,22 @@
+Source: rust-packagekit-zbus
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-zbus-5-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://static.crates.io/crates/packagekit-zbus/packagekit-zbus-0.2.0.crate
+X-Cargo-Crate: packagekit-zbus
+X-Cargo-Crate-Version: 0.2.0
+
+Package: librust-packagekit-zbus-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-zbus-5-dev
+Description: DBus interfaces for PackageKit
+ This package contains the Rust source code for the Debianized crate
+ "packagekit-zbus" (0.2.0).

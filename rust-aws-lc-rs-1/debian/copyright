@@ -1,0 +1,7 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: aws-lc-rs
+Source: https://github.com/aws/aws-lc-rs
+
+Files: *
+Copyright: FIXME kakwa <carpentier.pf@gmail.com>
+License: ISC AND (Apache-2.0 OR ISC)

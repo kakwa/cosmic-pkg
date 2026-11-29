@@ -5,17 +5,16 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
-  librust-almost-dev,
-  librust-configparser-dev,
-  librust-cosmic-config-dev,
-  librust-csscolorparser-dev,
-  librust-dirs-dev,
-  librust-hex-color-dev,
-  librust-palette-dev,
-  librust-ron-dev,
-  librust-serde-dev,
-  librust-serde-json-dev,
-  librust-thiserror-dev
+ librust-almost-dev <!nocheck>,
+ librust-configparser-3-dev <!nocheck>,
+ librust-cosmic-config-dev <!nocheck>,
+ librust-csscolorparser-0.8-dev <!nocheck>,
+ librust-dirs-dev <!nocheck>,
+ librust-hex-color-dev <!nocheck>,
+ librust-palette-dev <!nocheck>,
+ librust-ron-dev <!nocheck>,
+ librust-serde-dev <!nocheck>,
+ librust-thiserror-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Homepage: https://github.com/pop-os/libcosmic
@@ -25,7 +24,17 @@ X-Cargo-Crate-Version: 1.0.0
 Package: librust-cosmic-theme-dev
 Architecture: any
 Multi-Arch: same
-Depends: ${misc:Depends}
+Depends: ${misc:Depends},
+ librust-almost-dev,
+ librust-configparser-3-dev,
+ librust-cosmic-config-dev,
+ librust-csscolorparser-0.8-dev,
+ librust-dirs-dev,
+ librust-hex-color-dev,
+ librust-palette-dev,
+ librust-ron-dev,
+ librust-serde-dev,
+ librust-thiserror-dev
 Description: COSMIC theme definitions - Rust source code
  This package contains the Rust source code for the Debianized crate
  "cosmic-theme" (1.0.0).

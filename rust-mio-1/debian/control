@@ -1,0 +1,28 @@
+Source: rust-mio-1
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-libc-0.2-dev <!nocheck>,
+ librust-log-dev <!nocheck>,
+ librust-wasi-0.11-dev <!nocheck>,
+ librust-windows-sys-0.61-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/tokio-rs/mio
+X-Cargo-Crate: mio
+X-Cargo-Crate-Version: 1.2.4
+
+Package: librust-mio-1-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-libc-0.2-dev,
+ librust-log-dev,
+ librust-wasi-0.11-dev,
+ librust-windows-sys-0.61-dev
+Description: Lightweight non-blocking I/O.
+ This package contains the Rust source code for the Debianized crate
+ "mio" (1.2.4).

@@ -1,0 +1,24 @@
+Source: rust-kqueue
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-kqueue-sys-dev <!nocheck>,
+ librust-libc-0.2-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://gitlab.com/rust-kqueue/rust-kqueue
+X-Cargo-Crate: kqueue
+X-Cargo-Crate-Version: 1.2.1
+
+Package: librust-kqueue-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-kqueue-sys-dev,
+ librust-libc-0.2-dev
+Description: kqueue interface for BSDs
+ This package contains the Rust source code for the Debianized crate
+ "kqueue" (1.2.1).

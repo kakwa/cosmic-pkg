@@ -5,7 +5,7 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-thiserror-2+default-dev <!nocheck>
+ librust-thiserror-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/defmt-parser-1]
@@ -17,9 +17,8 @@ X-Cargo-Crate-Version: 1.0.0
 Package: librust-defmt-parser-1-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-thiserror-2+default-dev
+Depends: ${misc:Depends},
+ librust-thiserror-dev
 Provides:
  librust-defmt-parser-1+default-dev (= ${binary:Version}),
  librust-defmt-parser-1+unstable-dev (= ${binary:Version}),

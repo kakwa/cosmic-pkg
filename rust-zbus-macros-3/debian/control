@@ -1,0 +1,32 @@
+Source: rust-zbus-macros-3
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-proc-macro-crate-1-dev <!nocheck>,
+ librust-proc-macro2-dev <!nocheck>,
+ librust-quote-dev <!nocheck>,
+ librust-regex-dev <!nocheck>,
+ librust-syn-1-dev <!nocheck>,
+ librust-zvariant-utils-1-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/dbus2/zbus/
+X-Cargo-Crate: zbus_macros
+X-Cargo-Crate-Version: 3.15.2
+
+Package: librust-zbus-macros-3-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-proc-macro-crate-1-dev,
+ librust-proc-macro2-dev,
+ librust-quote-dev,
+ librust-regex-dev,
+ librust-syn-1-dev,
+ librust-zvariant-utils-1-dev
+Description: proc-macros for zbus
+ This package contains the Rust source code for the Debianized crate
+ "zbus_macros" (3.15.2).

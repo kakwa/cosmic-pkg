@@ -22,14 +22,10 @@ X-Cargo-Crate-Version: 0.14.2
 Package: librust-iced-widget-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
+Depends: ${misc:Depends},
  librust-iced-renderer-dev,
  librust-log-dev,
  librust-num-traits-dev,
- librust-ouroboros-dev,
- librust-pulldown-cmark-dev,
- librust-qrcode-0.13-dev,
  librust-rustc-hash-dev,
  librust-thiserror-dev,
  librust-unicode-segmentation-dev

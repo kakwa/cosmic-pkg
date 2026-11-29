@@ -8,12 +8,10 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  librust-dirs-next-dev <!nocheck>,
  librust-glob-dev <!nocheck>,
  librust-mime-dev <!nocheck>,
- librust-nom-dev <!nocheck>,
- librust-unicase-dev (>= 2.3.0) <!nocheck>
+ librust-nom-7-dev <!nocheck>,
+ librust-unicase-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
-Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/xdg-mime]
-Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/xdg-mime
 Homepage: https://github.com/ebassi/xdg-mime-rs
 X-Cargo-Crate: xdg-mime
 X-Cargo-Crate-Version: 0.4.0
@@ -21,20 +19,12 @@ X-Cargo-Crate-Version: 0.4.0
 Package: librust-xdg-mime-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
+Depends: ${misc:Depends},
  librust-dirs-next-dev,
  librust-glob-dev,
  librust-mime-dev,
- librust-nom-dev,
- librust-unicase-dev (>= 2.3.0)
-Provides:
- librust-xdg-mimedev (= ${binary:Version}),
- librust-xdg-mime-0-dev (= ${binary:Version}),
- librust-xdg-mime-dev (= ${binary:Version}),
- librust-xdg-mime-0.4-dev (= ${binary:Version}),
- librust-xdg-mime-dev (= ${binary:Version}),
- librust-xdg-mime-0.4.0-dev (= ${binary:Version}),
- librust-xdg-mime-dev (= ${binary:Version})
-Description: Loading and querying the XDG shared MIME database - Rust source code
- Source code for Debianized Rust crate "xdg-mime"
+ librust-nom-7-dev,
+ librust-unicase-dev
+Description: XDG MIME database access - Rust source code
+ This package contains the Rust source code for the Debianized crate
+ "xdg-mime" (0.4.0).

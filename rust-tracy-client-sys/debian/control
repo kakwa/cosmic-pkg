@@ -5,9 +5,7 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.70.0) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-cc-1-dev (>= 1.0.83) <!nocheck>,
- librust-windows-targetsdev (<< 0.53) <!nocheck>,
- librust-windows-targetsdev (>= 0.48) <!nocheck>
+ librust-windows-targets-0.52-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/tracy-client-sys]
@@ -19,11 +17,8 @@ X-Cargo-Crate-Version: 0.28.0
 Package: librust-tracy-client-sys-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-cc-1-dev (>= 1.0.83),
- librust-windows-targetsdev (<< 0.53),
- librust-windows-targetsdev (>= 0.48)
+Depends: ${misc:Depends},
+ librust-windows-targets-0.52-dev
 Provides:
  librust-tracy-client-sys+broadcast-dev (= ${binary:Version}),
  librust-tracy-client-sys+callstack-inlines-dev (= ${binary:Version}),

@@ -1,0 +1,71 @@
+Description: Fix invalid feature references for packaged crates
+ The upstream (crates.io) iced subcrates and cosmic-config do not
+ expose some features the libcosmic source references: iced 0.14
+ has no "winit" or "async-std" feature, iced_runtime and iced_wgpu
+ have no "wayland" feature, iced_winit has no "single-instance"
+ feature, cosmic-config has no "tokio" feature, and iced_core has
+ no "serde" feature. Enabling a non-existent feature of a required
+ dependency is a hard error, and winit/tokio/wayland are in the
+ default feature set, so these must be dropped. The references are
+ no-ops against the packaged crates.
+
+Author: Debian Rust Maintainers
+Last-Update: 2026-11-28
+---
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -64,9 +64,9 @@
+ # Enables launching desktop files inside systemd scopes
+ desktop-systemd-scope = ["desktop", "dep:zbus"]
+ # Enables keycode serialization
+-serde-keycode = ["iced_core/serde"]
++serde-keycode = []
+ # Prevents multiple separate process instances.
+-single-instance = ["iced_winit/single-instance", "zbus/blocking-api", "ron"]
++single-instance = ["zbus/blocking-api", "ron"]
+ # smol async runtime
+ smol = ["dep:smol", "iced/smol", "zbus?/async-io", "rfd?/async-std"]
+ # Tokio async runtime
+@@ -76,7 +76,6 @@
+     "iced/tokio",
+     "rfd?/tokio",
+     "zbus?/tokio",
+-    "cosmic-config/tokio",
+ ]
+ # Wayland window support
+ wayland = [
+@@ -88,8 +87,6 @@
+     "ashpd?/wayland",
+     "iced/wayland",
+     "iced_winit/wayland",
+-    "iced_runtime/wayland",
+-    "iced_wgpu/wayland",
+ ]
+ surface-message = []
+ # multi-window support
+@@ -97,7 +94,7 @@
+ # Render with wgpu
+ wgpu = ["iced/wgpu", "iced_wgpu"]
+ # X11 window support via winit
+-winit = ["iced/winit", "iced_winit"]
++winit = ["iced_winit"]
+ winit_debug = ["winit", "debug"]
+ winit_tokio = ["winit", "tokio"]
+ winit_wgpu = ["winit", "wgpu"]
+@@ -111,7 +108,6 @@
+     "ashpd?/async-std",
+     "rfd?/async-std",
+     "zbus?/async-io",
+-    "iced/async-std",
+ ]
+ x11 = ["iced/x11", "iced_winit/x11"]
+ 
+@@ -193,7 +189,7 @@
+ ] }
+ iced_runtime = { version = "0.14.0" }
+ iced_renderer = { version = "0.14.0" }
+-iced_core = { version = "0.14.0", features = ["serde"] }
++iced_core = { version = "0.14.0" }
+ iced_widget = { version = "0.14.2", features = ["canvas"] }
+ iced_futures = { version = "0.14.0" }
+ iced_tiny_skia = { version = "0.14.0" }

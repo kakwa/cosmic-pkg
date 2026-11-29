@@ -1,0 +1,20 @@
+Source: rust-human-format-1
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/BobGneu/human-format-rs
+X-Cargo-Crate: human_format
+X-Cargo-Crate-Version: 1.1.0
+
+Package: librust-human-format-1-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}
+Description: Rust Port of human-format from node, formatting numbers for us, while the machines are still at bay.
+ This package contains the Rust source code for the Debianized crate
+ "human_format" (1.1.0).

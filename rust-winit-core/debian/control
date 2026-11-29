@@ -6,12 +6,12 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.85) <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-bitflags-dev <!nocheck>,
- librust-cursor-icon-dev (>= 1.1.0) <!nocheck>,
- librust-dpi-dev (>= 0.1.2) <!nocheck>,
+ librust-cursor-icon-dev <!nocheck>,
+ librust-dpi-dev <!nocheck>,
  librust-keyboard-types-dev <!nocheck>,
  librust-raw-window-handle-dev <!nocheck>,
- librust-raw-window-handle-0.6+std-dev <!nocheck>,
  librust-smol-str-dev <!nocheck>,
+ librust-url-2-dev <!nocheck>,
  librust-web-time-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
@@ -19,27 +19,19 @@ Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/winit-core]
 Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/winit-core
 Homepage: https://github.com/rust-windowing/winit
 X-Cargo-Crate: winit-core
-X-Cargo-Crate-Version: 0.31.0~beta.2
+X-Cargo-Crate-Version: 0.31.0-beta.3
 
 Package: librust-winit-core-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
+Depends: ${misc:Depends},
  librust-bitflags-dev,
- librust-bitflags-2+serde-dev,
- librust-cursor-icon-dev (>= 1.1.0),
- librust-cursor-icon-1+serde-dev (>= 1.1.0),
- librust-dpi-dev (>= 0.1.2),
- librust-dpi-0.1+serde-dev (>= 0.1.2),
+ librust-cursor-icon-dev,
+ librust-dpi-dev,
  librust-keyboard-types-dev,
- librust-keyboard-types-0.8+serde-dev,
  librust-raw-window-handle-dev,
- librust-raw-window-handle-0.6+std-dev,
- librust-serde-dev,
- librust-serde-1+serde-derive-dev,
  librust-smol-str-dev,
- librust-smol-str-0.3+serde-dev,
+ librust-url-2-dev,
  librust-web-time-dev
 Provides:
  librust-winit-coredev (= ${binary:Version}),

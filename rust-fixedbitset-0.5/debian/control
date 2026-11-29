@@ -16,9 +16,7 @@ X-Cargo-Crate-Version: 0.5.7
 Package: librust-fixedbitset-0.5-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-serde-1+default-dev
+Depends: ${misc:Depends}
 Provides:
  librust-fixedbitset-0-dev (= ${binary:Version}),
  librust-fixedbitset-0+default-dev (= ${binary:Version}),

@@ -7,9 +7,8 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-mccs-dev <!nocheck>,
  librust-nom-3-dev <!nocheck>,
- librust-nom-3+verbose-errors-dev <!nocheck>,
- librust-serde-dev <!nocheck>,
  librust-serde-derive-dev <!nocheck>,
+ librust-serde-dev <!nocheck>,
  librust-serde-yaml-0.7-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
@@ -22,13 +21,11 @@ X-Cargo-Crate-Version: 0.1.3
 Package: librust-mccs-db-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
+Depends: ${misc:Depends},
  librust-mccs-dev,
  librust-nom-3-dev,
- librust-nom-3+verbose-errors-dev,
- librust-serde-dev,
  librust-serde-derive-dev,
+ librust-serde-dev,
  librust-serde-yaml-0.7-dev
 Provides:
  librust-mccs-dbdev (= ${binary:Version}),

@@ -2,7 +2,7 @@
 NAME = rust-winit-web
 
 # Version
-VERSION = 0.31.0~beta.2
+VERSION = 0.31.0~beta.3
 
 # Revision number
 RELEASE = 1
@@ -11,7 +11,7 @@ RELEASE = 1
 URL = https://github.com/pop-os/winit
 
 # URL of the upstream source archive
-URL_SRC = https://static.crates.io/crates/winit-web/winit-web-0.31.0-beta.2.crate
+URL_SRC = https://static.crates.io/crates/winit-web/winit-web-0.31.0-beta.3.crate
 
 # short summary of what the package provides
 SUMMARY = Winit web backend - Rust source code

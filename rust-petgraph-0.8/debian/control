@@ -5,11 +5,9 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.64) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-fixedbitset-0.5-dev (>= 0.5.7) <!nocheck>,
- librust-hashbrown-0.15+default-dev <!nocheck>,
- librust-indexmap-2+std-dev (>= 2.5.0) <!nocheck>,
- librust-indexmap-2-dev (>= 2.5.0) <!nocheck>,
- librust-serde-1+alloc-dev <!nocheck>
+ librust-hashbrown-0.15-dev <!nocheck>,
+ librust-indexmap-dev <!nocheck>,
+ librust-serde-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/petgraph-0.8]
@@ -21,18 +19,10 @@ X-Cargo-Crate-Version: 0.8.2
 Package: librust-petgraph-0.8-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-fixedbitset-0.5-dev (>= 0.5.7),
- librust-hashbrown-0.15+default-dev,
- librust-hashbrown-0.15+rayon-dev,
- librust-indexmap-2+rayon-dev (>= 2.5.0),
- librust-indexmap-2+std-dev (>= 2.5.0),
- librust-indexmap-2-dev (>= 2.5.0),
- librust-rayon-1+default-dev (>= 1.5.3),
- librust-serde-1+alloc-dev,
- librust-serde-1-dev,
- librust-serde-derive-1-dev
+Depends: ${misc:Depends},
+ librust-hashbrown-0.15-dev,
+ librust-indexmap-dev,
+ librust-serde-dev
 Provides:
  librust-petgraph-0-dev (= ${binary:Version}),
  librust-petgraph-0+all-dev (= ${binary:Version}),

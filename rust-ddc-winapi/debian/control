@@ -1,0 +1,26 @@
+Source: rust-ddc-winapi
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-ddc-dev <!nocheck>,
+ librust-widestring-dev <!nocheck>,
+ librust-winapi-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/arcnmx/ddc-winapi-rs
+X-Cargo-Crate: ddc-winapi
+X-Cargo-Crate-Version: 0.2.2
+
+Package: librust-ddc-winapi-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-ddc-dev,
+ librust-widestring-dev,
+ librust-winapi-dev
+Description: DDC/CI monitor control on Windows
+ This package contains the Rust source code for the Debianized crate
+ "ddc-winapi" (0.2.2).

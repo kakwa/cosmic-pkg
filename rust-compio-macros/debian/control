@@ -6,10 +6,9 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-proc-macro-crate-dev <!nocheck>,
- librust-proc-macro2-dev (>= 1.0.69) <!nocheck>,
- librust-quote-dev (>= 1.0.33) <!nocheck>,
- librust-syn-dev (>= 2.0.38) <!nocheck>,
- librust-syn-2+full-dev (>= 2.0.38) <!nocheck>
+ librust-proc-macro2-dev <!nocheck>,
+ librust-quote-dev <!nocheck>,
+ librust-syn-2-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/compio-macros]
@@ -21,13 +20,11 @@ X-Cargo-Crate-Version: 0.1.2
 Package: librust-compio-macros-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
+Depends: ${misc:Depends},
  librust-proc-macro-crate-dev,
- librust-proc-macro2-dev (>= 1.0.69),
- librust-quote-dev (>= 1.0.33),
- librust-syn-dev (>= 2.0.38),
- librust-syn-2+full-dev (>= 2.0.38)
+ librust-proc-macro2-dev,
+ librust-quote-dev,
+ librust-syn-2-dev
 Provides:
  librust-compio-macrosdev (= ${binary:Version}),
  librust-compio-macros-0-dev (= ${binary:Version}),

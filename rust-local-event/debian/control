@@ -16,8 +16,7 @@ X-Cargo-Crate-Version: 0.1.1
 Package: librust-local-event-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends}
+Depends: ${misc:Depends}
 Provides:
  librust-local-event+default-dev (= ${binary:Version}),
  librust-local-event-0-dev (= ${binary:Version}),

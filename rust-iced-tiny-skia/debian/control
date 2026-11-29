@@ -6,19 +6,14 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-bytemuck-dev <!nocheck>,
- librust-bytemuck-1+derive-dev <!nocheck>,
  librust-cosmic-text-dev <!nocheck>,
  librust-iced-debug-dev <!nocheck>,
  librust-iced-graphics-dev <!nocheck>,
- librust-kurbo-dev <!nocheck>,
+ librust-kurbo-0.10-dev <!nocheck>,
  librust-log-dev <!nocheck>,
  librust-rustc-hash-dev <!nocheck>,
- librust-softbuffer-0.4+wayland-dev <!nocheck>,
- librust-softbuffer-0.4+x11-dev <!nocheck>,
- librust-softbuffer-0.4+x11-dlopen-dev <!nocheck>,
- librust-softbuffer-0.4-dev <!nocheck>,
- librust-tiny-skia-0.12+simd-dev <!nocheck>,
- librust-tiny-skia-0.12+std-dev <!nocheck>
+ librust-softbuffer-dev <!nocheck>,
+ librust-tiny-skia-0.11-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/iced-tiny-skia]
@@ -30,22 +25,16 @@ X-Cargo-Crate-Version: 0.14.0
 Package: librust-iced-tiny-skia-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
+Depends: ${misc:Depends},
  librust-bytemuck-dev,
- librust-bytemuck-1+derive-dev,
  librust-cosmic-text-dev,
  librust-iced-debug-dev,
  librust-iced-graphics-dev,
- librust-kurbo-dev,
+ librust-kurbo-0.10-dev,
  librust-log-dev,
  librust-rustc-hash-dev,
- librust-softbuffer-0.4+wayland-dev,
- librust-softbuffer-0.4+x11-dev,
- librust-softbuffer-0.4+x11-dlopen-dev,
- librust-softbuffer-0.4-dev,
- librust-tiny-skia-0.12+simd-dev,
- librust-tiny-skia-0.12+std-dev
+ librust-softbuffer-dev,
+ librust-tiny-skia-0.11-dev
 Provides:
  librust-iced-tiny-skiadev (= ${binary:Version}),
  librust-iced-tiny-skia-0-dev (= ${binary:Version}),

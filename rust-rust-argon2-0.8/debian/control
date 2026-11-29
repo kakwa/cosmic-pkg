@@ -1,0 +1,28 @@
+Source: rust-rust-argon2-0.8
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-base64-0.13-dev <!nocheck>,
+ librust-blake2b-simd-0.5-dev <!nocheck>,
+ librust-constant-time-eq-0.1-dev <!nocheck>,
+ librust-crossbeam-utils-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/sru-systems/rust-argon2
+X-Cargo-Crate: rust-argon2
+X-Cargo-Crate-Version: 0.8.3
+
+Package: librust-rust-argon2-0.8-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-base64-0.13-dev,
+ librust-blake2b-simd-0.5-dev,
+ librust-constant-time-eq-0.1-dev,
+ librust-crossbeam-utils-dev
+Description: Rust implementation of the Argon2 password hashing function.
+ This package contains the Rust source code for the Debianized crate
+ "rust-argon2" (0.8.3).

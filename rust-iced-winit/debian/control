@@ -11,16 +11,10 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  librust-rustc-hash-dev <!nocheck>,
  librust-thiserror-dev <!nocheck>,
  librust-tracing-dev <!nocheck>,
- librust-wasm-bindgen-futures-dev <!nocheck>,
- librust-web-sys-dev (>= 0.3.69) <!nocheck>,
- librust-web-sys-0.3+document-dev (>= 0.3.69) <!nocheck>,
- librust-web-sys-0.3+htmlcanvaselement-dev (>= 0.3.69) <!nocheck>,
- librust-web-sys-0.3+window-dev (>= 0.3.69) <!nocheck>,
+ librust-wasm-bindgen-futures-0.4-dev <!nocheck>,
+ librust-web-sys-0.3-dev <!nocheck>,
  librust-window-clipboard-dev <!nocheck>,
- librust-winit-0.30+rwh-06-dev <!nocheck>,
- librust-winit-0.30+wayland-csd-adwaita-dev <!nocheck>,
- librust-winit-0.30+wayland-dev <!nocheck>,
- librust-winit-0.30+x11-dev <!nocheck>
+ librust-winit-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/iced-winit]
@@ -32,24 +26,17 @@ X-Cargo-Crate-Version: 0.14.0
 Package: librust-iced-winit-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
+Depends: ${misc:Depends},
  librust-iced-debug-dev,
  librust-iced-program-dev,
  librust-log-dev,
  librust-rustc-hash-dev,
  librust-thiserror-dev,
  librust-tracing-dev,
- librust-wasm-bindgen-futures-dev,
- librust-web-sys-dev (>= 0.3.69),
- librust-web-sys-0.3+document-dev (>= 0.3.69),
- librust-web-sys-0.3+htmlcanvaselement-dev (>= 0.3.69),
- librust-web-sys-0.3+window-dev (>= 0.3.69),
+ librust-wasm-bindgen-futures-0.4-dev,
+ librust-web-sys-0.3-dev,
  librust-window-clipboard-dev,
- librust-winit-0.30+rwh-06-dev,
- librust-winit-0.30+wayland-csd-adwaita-dev,
- librust-winit-0.30+wayland-dev,
- librust-winit-0.30+x11-dev
+ librust-winit-dev
 Provides:
  librust-iced-winitdev (= ${binary:Version}),
  librust-iced-winit-0-dev (= ${binary:Version}),

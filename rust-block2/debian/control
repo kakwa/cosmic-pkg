@@ -5,8 +5,7 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.71) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-objc2+std-dev (<< 0.8.0) <!nocheck>,
- librust-objc2+std-dev (>= 0.6.2) <!nocheck>
+ librust-objc2-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/block2]
@@ -18,22 +17,8 @@ X-Cargo-Crate-Version: 0.6.2
 Package: librust-block2-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-objc2+gnustep-1-7-dev (<< 0.8.0),
- librust-objc2+gnustep-1-7-dev (>= 0.6.2),
- librust-objc2+gnustep-1-8-dev (<< 0.8.0),
- librust-objc2+gnustep-1-8-dev (>= 0.6.2),
- librust-objc2+gnustep-1-9-dev (<< 0.8.0),
- librust-objc2+gnustep-1-9-dev (>= 0.6.2),
- librust-objc2+gnustep-2-0-dev (<< 0.8.0),
- librust-objc2+gnustep-2-0-dev (>= 0.6.2),
- librust-objc2+gnustep-2-1-dev (<< 0.8.0),
- librust-objc2+gnustep-2-1-dev (>= 0.6.2),
- librust-objc2+std-dev (<< 0.8.0),
- librust-objc2+std-dev (>= 0.6.2),
- librust-objc2+unstable-compiler-rt-dev (<< 0.8.0),
- librust-objc2+unstable-compiler-rt-dev (>= 0.6.2)
+Depends: ${misc:Depends},
+ librust-objc2-dev
 Provides:
  librust-block2+alloc-dev (= ${binary:Version}),
  librust-block2+compiler-rt-dev (= ${binary:Version}),

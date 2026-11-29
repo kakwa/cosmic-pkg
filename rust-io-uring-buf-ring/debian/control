@@ -5,10 +5,9 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.79.0) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-bytes-dev (>= 1.9.0) <!nocheck>,
- librust-io-uring-dev (>= 0.7.11) <!nocheck>,
- librust-rustix-dev (>= 1.0.7) <!nocheck>,
- librust-rustix-1+mm-dev (>= 1.0.7) <!nocheck>
+ librust-bytes-dev <!nocheck>,
+ librust-io-uring-dev <!nocheck>,
+ librust-rustix-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/io-uring-buf-ring]
@@ -20,12 +19,10 @@ X-Cargo-Crate-Version: 0.2.3
 Package: librust-io-uring-buf-ring-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-bytes-dev (>= 1.9.0),
- librust-io-uring-dev (>= 0.7.11),
- librust-rustix-dev (>= 1.0.7),
- librust-rustix-1+mm-dev (>= 1.0.7)
+Depends: ${misc:Depends},
+ librust-bytes-dev,
+ librust-io-uring-dev,
+ librust-rustix-dev
 Provides:
  librust-io-uring-buf-ring+bytes-dev (= ${binary:Version}),
  librust-io-uring-buf-ringdev (= ${binary:Version}),

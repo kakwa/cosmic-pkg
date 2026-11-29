@@ -1,0 +1,20 @@
+Source: rust-base64-0.23
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/marshallpierce/rust-base64
+X-Cargo-Crate: base64
+X-Cargo-Crate-Version: 0.23.1
+
+Package: librust-base64-0.23-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}
+Description: encodes and decodes base64 as bytes or utf8
+ This package contains the Rust source code for the Debianized crate
+ "base64" (0.23.1).

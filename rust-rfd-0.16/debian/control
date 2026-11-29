@@ -1,0 +1,52 @@
+Source: rust-rfd-0.16
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-ashpd-0.11-dev <!nocheck>,
+ librust-block2-dev <!nocheck>,
+ librust-dispatch2-dev <!nocheck>,
+ librust-js-sys-0.3-dev <!nocheck>,
+ librust-log-dev <!nocheck>,
+ librust-objc2-app-kit-0.3-dev <!nocheck>,
+ librust-objc2-core-foundation-dev <!nocheck>,
+ librust-objc2-dev <!nocheck>,
+ librust-objc2-foundation-dev <!nocheck>,
+ librust-pollster-dev <!nocheck>,
+ librust-raw-window-handle-dev <!nocheck>,
+ librust-urlencoding-dev <!nocheck>,
+ librust-wasm-bindgen-0.2-dev <!nocheck>,
+ librust-wasm-bindgen-futures-0.4-dev <!nocheck>,
+ librust-web-sys-0.3-dev <!nocheck>,
+ librust-windows-sys-0.60-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/PolyMeilex/rfd
+X-Cargo-Crate: rfd
+X-Cargo-Crate-Version: 0.16.0
+
+Package: librust-rfd-0.16-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-ashpd-0.11-dev,
+ librust-block2-dev,
+ librust-dispatch2-dev,
+ librust-js-sys-0.3-dev,
+ librust-log-dev,
+ librust-objc2-app-kit-0.3-dev,
+ librust-objc2-core-foundation-dev,
+ librust-objc2-dev,
+ librust-objc2-foundation-dev,
+ librust-pollster-dev,
+ librust-raw-window-handle-dev,
+ librust-urlencoding-dev,
+ librust-wasm-bindgen-0.2-dev,
+ librust-wasm-bindgen-futures-0.4-dev,
+ librust-web-sys-0.3-dev,
+ librust-windows-sys-0.60-dev
+Description: Rusty File Dialog
+ This package contains the Rust source code for the Debianized crate
+ "rfd" (0.16.0).

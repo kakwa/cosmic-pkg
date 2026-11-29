@@ -1,0 +1,22 @@
+Source: rust-spdx-0.10
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-smallvec-1-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/EmbarkStudios/spdx
+X-Cargo-Crate: spdx
+X-Cargo-Crate-Version: 0.10.6
+
+Package: librust-spdx-0.10-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-smallvec-1-dev
+Description: SPDX license expression parser - Rust source code
+ This package contains the Rust source code for the Debianized crate
+ "spdx" (0.10.6).

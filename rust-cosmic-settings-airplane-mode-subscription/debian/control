@@ -1,0 +1,30 @@
+Source: rust-cosmic-settings-airplane-mode-subscription
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-futures-dev <!nocheck>,
+ librust-iced-futures-dev <!nocheck>,
+ librust-log-dev <!nocheck>,
+ librust-rustix-dev <!nocheck>,
+ librust-tokio-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/pop-os/cosmic-settings
+X-Cargo-Crate: cosmic-settings-airplane-mode-subscription
+X-Cargo-Crate-Version: 1.11.0
+
+Package: librust-cosmic-settings-airplane-mode-subscription-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-futures-dev,
+ librust-iced-futures-dev,
+ librust-log-dev,
+ librust-rustix-dev,
+ librust-tokio-dev
+Description: COSMIC settings airplane-mode subscription - Rust source code
+ This package contains the Rust source code for the Debianized crate
+ "cosmic-settings-airplane-mode-subscription" (1.11.0).

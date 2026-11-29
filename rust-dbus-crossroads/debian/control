@@ -5,7 +5,7 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-dbus-dev (>= 0.9.3) <!nocheck>
+ librust-dbus-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/dbus-crossroads]
@@ -17,9 +17,8 @@ X-Cargo-Crate-Version: 0.5.3
 Package: librust-dbus-crossroads-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-dbus-dev (>= 0.9.3)
+Depends: ${misc:Depends},
+ librust-dbus-dev
 Provides:
  librust-dbus-crossroadsdev (= ${binary:Version}),
  librust-dbus-crossroads-0-dev (= ${binary:Version}),

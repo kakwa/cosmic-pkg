@@ -5,18 +5,13 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-bitflags-dev (>= 2.9) <!nocheck>,
- librust-wayland-backend-dev (>= 0.3.11) <!nocheck>,
- librust-wayland-client-dev (>= 0.31.11) <!nocheck>,
- librust-wayland-protocols-0.32+client-dev (>= 0.32.9) <!nocheck>,
- librust-wayland-protocols-dev (>= 0.32.9) <!nocheck>,
- librust-wayland-protocols-0.32+server-dev (>= 0.32.9) <!nocheck>,
- librust-wayland-protocols-0.32+staging-dev (>= 0.32.9) <!nocheck>,
- librust-wayland-protocols-wlr-0.3+client-dev (>= 0.3.9) <!nocheck>,
- librust-wayland-protocols-wlr-dev (>= 0.3.9) <!nocheck>,
- librust-wayland-protocols-wlr-0.3+server-dev (>= 0.3.9) <!nocheck>,
- librust-wayland-scanner-dev (>= 0.31.7) <!nocheck>,
- librust-wayland-server-dev (>= 0.31.10) <!nocheck>
+ librust-bitflags-dev <!nocheck>,
+ librust-wayland-backend-dev <!nocheck>,
+ librust-wayland-client-dev <!nocheck>,
+ librust-wayland-protocols-dev <!nocheck>,
+ librust-wayland-protocols-wlr-dev <!nocheck>,
+ librust-wayland-scanner-dev <!nocheck>,
+ librust-wayland-server-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/cosmic-protocols]
@@ -28,20 +23,14 @@ X-Cargo-Crate-Version: 0.2.0
 Package: librust-cosmic-protocols-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-bitflags-dev (>= 2.9),
- librust-wayland-backend-dev (>= 0.3.11),
- librust-wayland-client-dev (>= 0.31.11),
- librust-wayland-protocols-0.32+client-dev (>= 0.32.9),
- librust-wayland-protocols-dev (>= 0.32.9),
- librust-wayland-protocols-0.32+server-dev (>= 0.32.9),
- librust-wayland-protocols-0.32+staging-dev (>= 0.32.9),
- librust-wayland-protocols-wlr-0.3+client-dev (>= 0.3.9),
- librust-wayland-protocols-wlr-dev (>= 0.3.9),
- librust-wayland-protocols-wlr-0.3+server-dev (>= 0.3.9),
- librust-wayland-scanner-dev (>= 0.31.7),
- librust-wayland-server-dev (>= 0.31.10)
+Depends: ${misc:Depends},
+ librust-bitflags-dev,
+ librust-wayland-backend-dev,
+ librust-wayland-client-dev,
+ librust-wayland-protocols-dev,
+ librust-wayland-protocols-wlr-dev,
+ librust-wayland-scanner-dev,
+ librust-wayland-server-dev
 Provides:
  librust-cosmic-protocols+client-dev (= ${binary:Version}),
  librust-cosmic-protocolsdev (= ${binary:Version}),

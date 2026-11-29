@@ -5,36 +5,54 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
-  librust-ahash-dev,
-  librust-bitflags-dev,
-  librust-calloop-dev,
-  librust-cursor-icon-dev,
-  librust-dpi-dev,
-  librust-libc-dev,
-  librust-memmap2-dev,
-  librust-raw-window-handle-dev,
-  librust-rustix-dev,
-  librust-sctk-adwaita-dev,
-  librust-serde-dev,
-  librust-smithay-client-toolkit-dev,
-  librust-smol-str-dev,
-  librust-tracing-dev,
-  librust-wayland-backend-dev,
-  librust-wayland-client-dev,
-  librust-wayland-protocols-dev,
-  librust-wayland-protocols-plasma-dev,
-  librust-winit-common-dev,
-  librust-winit-core-dev
+ librust-bitflags-dev <!nocheck>,
+ librust-calloop-0.14-dev <!nocheck>,
+ librust-cursor-icon-dev <!nocheck>,
+ librust-dpi-dev <!nocheck>,
+ librust-foldhash-dev <!nocheck>,
+ librust-libc-0.2-dev <!nocheck>,
+ librust-memmap2-dev <!nocheck>,
+ librust-percent-encoding-dev <!nocheck>,
+ librust-raw-window-handle-dev <!nocheck>,
+ librust-rustix-dev <!nocheck>,
+ librust-smithay-client-toolkit-0.21-dev <!nocheck>,
+ librust-smol-str-dev <!nocheck>,
+ librust-tracing-dev <!nocheck>,
+ librust-wayland-backend-dev <!nocheck>,
+ librust-wayland-client-dev <!nocheck>,
+ librust-wayland-protocols-dev <!nocheck>,
+ librust-wayland-protocols-plasma-dev <!nocheck>,
+ librust-winit-common-dev <!nocheck>,
+ librust-winit-core-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Homepage: https://github.com/pop-os/winit
 X-Cargo-Crate: winit-wayland
-X-Cargo-Crate-Version: 0.31.0-beta.2
+X-Cargo-Crate-Version: 0.31.0-beta.3
 
 Package: librust-winit-wayland-dev
 Architecture: any
 Multi-Arch: same
-Depends: ${misc:Depends}
+Depends: ${misc:Depends},
+ librust-bitflags-dev,
+ librust-calloop-0.14-dev,
+ librust-cursor-icon-dev,
+ librust-dpi-dev,
+ librust-foldhash-dev,
+ librust-libc-0.2-dev,
+ librust-memmap2-dev,
+ librust-percent-encoding-dev,
+ librust-raw-window-handle-dev,
+ librust-rustix-dev,
+ librust-smithay-client-toolkit-0.21-dev,
+ librust-smol-str-dev,
+ librust-tracing-dev,
+ librust-wayland-backend-dev,
+ librust-wayland-client-dev,
+ librust-wayland-protocols-dev,
+ librust-wayland-protocols-plasma-dev,
+ librust-winit-common-dev,
+ librust-winit-core-dev
 Description: Winit wayland backend - Rust source code
  This package contains the Rust source code for the Debianized crate
- "winit-wayland" (0.31.0-beta.2).
+ "winit-wayland" (0.31.0-beta.3).

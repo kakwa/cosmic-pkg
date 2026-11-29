@@ -1,0 +1,38 @@
+Source: rust-hyper-rustls-0.27
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-http-dev <!nocheck>,
+ librust-hyper-dev <!nocheck>,
+ librust-hyper-util-dev <!nocheck>,
+ librust-log-dev <!nocheck>,
+ librust-rustls-dev <!nocheck>,
+ librust-rustls-native-certs-dev <!nocheck>,
+ librust-tokio-dev <!nocheck>,
+ librust-tokio-rustls-dev <!nocheck>,
+ librust-tower-service-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/rustls/hyper-rustls
+X-Cargo-Crate: hyper-rustls
+X-Cargo-Crate-Version: 0.27.10
+
+Package: librust-hyper-rustls-0.27-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-http-dev,
+ librust-hyper-dev,
+ librust-hyper-util-dev,
+ librust-log-dev,
+ librust-rustls-dev,
+ librust-rustls-native-certs-dev,
+ librust-tokio-dev,
+ librust-tokio-rustls-dev,
+ librust-tower-service-dev
+Description: Rustls+hyper integration for pure rust HTTPS
+ This package contains the Rust source code for the Debianized crate
+ "hyper-rustls" (0.27.10).

@@ -5,19 +5,24 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-cosmic-config-dev,
- librust-input-dev,
- librust-serde-dev
+ librust-cosmic-config-dev <!nocheck>,
+ librust-input-dev <!nocheck>,
+ librust-serde-dev <!nocheck>,
+ librust-tracing-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Homepage: https://github.com/pop-os/cosmic-comp
 X-Cargo-Crate: cosmic-comp-config
-X-Cargo-Crate-Version: 0.1.0
+X-Cargo-Crate-Version: 1.0.0
 
 Package: librust-cosmic-comp-config-dev
 Architecture: any
 Multi-Arch: same
-Depends: ${misc:Depends}
-Description: COSMIC compositor config types - Rust source code
+Depends: ${misc:Depends},
+ librust-cosmic-config-dev,
+ librust-input-dev,
+ librust-serde-dev,
+ librust-tracing-dev
+Description: COSMIC compositor configuration - Rust source code
  This package contains the Rust source code for the Debianized crate
- "cosmic-comp-config" (0.1.0).
+ "cosmic-comp-config" (1.0.0).

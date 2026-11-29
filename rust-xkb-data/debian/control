@@ -5,9 +5,8 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-serde-dev (>= 1.0.197) <!nocheck>,
- librust-serde-1+derive-dev (>= 1.0.197) <!nocheck>,
- librust-serde-xml-rs-dev <!nocheck>
+ librust-serde-dev <!nocheck>,
+ librust-serde-xml-rs-0.6-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/xkb-data]
@@ -19,11 +18,9 @@ X-Cargo-Crate-Version: 0.2.2
 Package: librust-xkb-data-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-serde-dev (>= 1.0.197),
- librust-serde-1+derive-dev (>= 1.0.197),
- librust-serde-xml-rs-dev
+Depends: ${misc:Depends},
+ librust-serde-dev,
+ librust-serde-xml-rs-0.6-dev
 Provides:
  librust-xkb-datadev (= ${binary:Version}),
  librust-xkb-data-0-dev (= ${binary:Version}),

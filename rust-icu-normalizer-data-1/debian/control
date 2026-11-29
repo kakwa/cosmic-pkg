@@ -1,0 +1,20 @@
+Source: rust-icu-normalizer-data-1
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/unicode-org/icu4x
+X-Cargo-Crate: icu_normalizer_data
+X-Cargo-Crate-Version: 1.5.1
+
+Package: librust-icu-normalizer-data-1-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}
+Description: Data for the icu_normalizer crate
+ This package contains the Rust source code for the Debianized crate
+ "icu_normalizer_data" (1.5.1).

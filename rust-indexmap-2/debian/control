@@ -1,0 +1,24 @@
+Source: rust-indexmap-2
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-equivalent-dev <!nocheck>,
+ librust-hashbrown-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/indexmap-rs/indexmap
+X-Cargo-Crate: indexmap
+X-Cargo-Crate-Version: 2.11.4
+
+Package: librust-indexmap-2-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-equivalent-dev,
+ librust-hashbrown-dev
+Description: A hash table with consistent order and fast iteration.
+ This package contains the Rust source code for the Debianized crate
+ "indexmap" (2.11.4).

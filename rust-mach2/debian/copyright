@@ -1,0 +1,7 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: mach2
+Source: https://github.com/JohnTitor/mach2
+
+Files: *
+Copyright: FIXME kakwa <carpentier.pf@gmail.com>
+License: BSD-2-Clause OR MIT OR Apache-2.0

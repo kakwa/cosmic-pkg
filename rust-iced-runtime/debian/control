@@ -5,7 +5,7 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-bytes-dev (>= 1.6) <!nocheck>,
+ librust-bytes-dev <!nocheck>,
  librust-iced-core-dev <!nocheck>,
  librust-iced-futures-dev <!nocheck>,
  librust-raw-window-handle-dev <!nocheck>,
@@ -21,9 +21,8 @@ X-Cargo-Crate-Version: 0.14.0
 Package: librust-iced-runtime-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-bytes-dev (>= 1.6),
+Depends: ${misc:Depends},
+ librust-bytes-dev,
  librust-iced-core-dev,
  librust-iced-futures-dev,
  librust-raw-window-handle-dev,

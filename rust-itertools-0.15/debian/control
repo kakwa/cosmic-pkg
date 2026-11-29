@@ -1,0 +1,22 @@
+Source: rust-itertools-0.15
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-either-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/rust-itertools/itertools
+X-Cargo-Crate: itertools
+X-Cargo-Crate-Version: 0.15.0
+
+Package: librust-itertools-0.15-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-either-dev
+Description: Extra iterator adaptors, iterator methods, free functions, and macros.
+ This package contains the Rust source code for the Debianized crate
+ "itertools" (0.15.0).

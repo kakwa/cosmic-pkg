@@ -1,0 +1,22 @@
+Source: rust-lru-0.7
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-hashbrown-0.12-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/jeromefroe/lru-rs.git
+X-Cargo-Crate: lru
+X-Cargo-Crate-Version: 0.7.8
+
+Package: librust-lru-0.7-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-hashbrown-0.12-dev
+Description: A LRU cache implementation
+ This package contains the Rust source code for the Debianized crate
+ "lru" (0.7.8).

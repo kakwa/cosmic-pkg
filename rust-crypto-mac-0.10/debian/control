@@ -1,0 +1,24 @@
+Source: rust-crypto-mac-0.10
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-generic-array-0.14-dev <!nocheck>,
+ librust-subtle-2-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/RustCrypto/traits
+X-Cargo-Crate: crypto-mac
+X-Cargo-Crate-Version: 0.10.1
+
+Package: librust-crypto-mac-0.10-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-generic-array-0.14-dev,
+ librust-subtle-2-dev
+Description: Trait for Message Authentication Code (MAC) algorithms
+ This package contains the Rust source code for the Debianized crate
+ "crypto-mac" (0.10.1).

@@ -5,7 +5,7 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.85) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-derive-pod-dev (>= 0.1.3) <!nocheck>
+ librust-derive-pod-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/dataview]
@@ -17,9 +17,8 @@ X-Cargo-Crate-Version: 1.1.0
 Package: librust-dataview-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-derive-pod-dev (>= 0.1.3)
+Depends: ${misc:Depends},
+ librust-derive-pod-dev
 Provides:
  librust-dataviewdev (= ${binary:Version}),
  librust-dataview+derive-pod-dev (= ${binary:Version}),

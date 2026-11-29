@@ -1,0 +1,28 @@
+Source: rust-yoke-derive-0.7
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-proc-macro2-dev <!nocheck>,
+ librust-quote-dev <!nocheck>,
+ librust-syn-2-dev <!nocheck>,
+ librust-synstructure-0.13-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/unicode-org/icu4x
+X-Cargo-Crate: yoke-derive
+X-Cargo-Crate-Version: 0.7.5
+
+Package: librust-yoke-derive-0.7-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-proc-macro2-dev,
+ librust-quote-dev,
+ librust-syn-2-dev,
+ librust-synstructure-0.13-dev
+Description: Custom derive for the yoke crate
+ This package contains the Rust source code for the Debianized crate
+ "yoke-derive" (0.7.5).

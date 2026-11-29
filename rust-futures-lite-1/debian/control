@@ -1,0 +1,34 @@
+Source: rust-futures-lite-1
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-fastrand-1-dev <!nocheck>,
+ librust-futures-core-dev <!nocheck>,
+ librust-futures-io-dev <!nocheck>,
+ librust-memchr-dev <!nocheck>,
+ librust-parking-dev <!nocheck>,
+ librust-pin-project-lite-dev <!nocheck>,
+ librust-waker-fn-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/smol-rs/futures-lite
+X-Cargo-Crate: futures-lite
+X-Cargo-Crate-Version: 1.13.0
+
+Package: librust-futures-lite-1-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-fastrand-1-dev,
+ librust-futures-core-dev,
+ librust-futures-io-dev,
+ librust-memchr-dev,
+ librust-parking-dev,
+ librust-pin-project-lite-dev,
+ librust-waker-fn-dev
+Description: Futures, streams, and async I/O combinators
+ This package contains the Rust source code for the Debianized crate
+ "futures-lite" (1.13.0).

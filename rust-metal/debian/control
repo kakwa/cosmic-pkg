@@ -1,0 +1,34 @@
+Source: rust-metal
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-bitflags-dev <!nocheck>,
+ librust-block-dev <!nocheck>,
+ librust-core-graphics-types-0.2-dev <!nocheck>,
+ librust-foreign-types-dev <!nocheck>,
+ librust-log-dev <!nocheck>,
+ librust-objc-dev <!nocheck>,
+ librust-paste-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/gfx-rs/metal-rs
+X-Cargo-Crate: metal
+X-Cargo-Crate-Version: 0.32.0
+
+Package: librust-metal-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-bitflags-dev,
+ librust-block-dev,
+ librust-core-graphics-types-0.2-dev,
+ librust-foreign-types-dev,
+ librust-log-dev,
+ librust-objc-dev,
+ librust-paste-dev
+Description: Rust bindings for Metal
+ This package contains the Rust source code for the Debianized crate
+ "metal" (0.32.0).

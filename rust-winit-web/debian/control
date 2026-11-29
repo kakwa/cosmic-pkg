@@ -5,32 +5,46 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
-  librust-atomic-waker-dev,
-  librust-bitflags-dev,
-  librust-concurrent-queue-dev,
-  librust-cursor-icon-dev,
-  librust-dpi-dev,
-  librust-js-sys-dev,
-  librust-pin-project-dev,
-  librust-raw-window-handle-dev,
-  librust-serde-dev,
-  librust-smol-str-dev,
-  librust-tracing-dev,
-  librust-wasm-bindgen-dev,
-  librust-wasm-bindgen-futures-dev,
-  librust-web-sys-dev,
-  librust-web-time-dev,
-  librust-winit-core-dev
+ librust-atomic-waker-dev <!nocheck>,
+ librust-bitflags-dev <!nocheck>,
+ librust-concurrent-queue-dev <!nocheck>,
+ librust-cursor-icon-dev <!nocheck>,
+ librust-dpi-dev <!nocheck>,
+ librust-js-sys-0.3-dev <!nocheck>,
+ librust-pin-project-dev <!nocheck>,
+ librust-raw-window-handle-dev <!nocheck>,
+ librust-smol-str-dev <!nocheck>,
+ librust-tracing-dev <!nocheck>,
+ librust-wasm-bindgen-0.2-dev <!nocheck>,
+ librust-wasm-bindgen-futures-0.4-dev <!nocheck>,
+ librust-web-sys-0.3-dev <!nocheck>,
+ librust-web-time-dev <!nocheck>,
+ librust-winit-core-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Homepage: https://github.com/pop-os/winit
 X-Cargo-Crate: winit-web
-X-Cargo-Crate-Version: 0.31.0-beta.2
+X-Cargo-Crate-Version: 0.31.0-beta.3
 
 Package: librust-winit-web-dev
 Architecture: any
 Multi-Arch: same
-Depends: ${misc:Depends}
+Depends: ${misc:Depends},
+ librust-atomic-waker-dev,
+ librust-bitflags-dev,
+ librust-concurrent-queue-dev,
+ librust-cursor-icon-dev,
+ librust-dpi-dev,
+ librust-js-sys-0.3-dev,
+ librust-pin-project-dev,
+ librust-raw-window-handle-dev,
+ librust-smol-str-dev,
+ librust-tracing-dev,
+ librust-wasm-bindgen-0.2-dev,
+ librust-wasm-bindgen-futures-0.4-dev,
+ librust-web-sys-0.3-dev,
+ librust-web-time-dev,
+ librust-winit-core-dev
 Description: Winit web backend - Rust source code
  This package contains the Rust source code for the Debianized crate
- "winit-web" (0.31.0-beta.2).
+ "winit-web" (0.31.0-beta.3).

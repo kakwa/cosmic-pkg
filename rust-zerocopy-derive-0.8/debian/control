@@ -1,0 +1,26 @@
+Source: rust-zerocopy-derive-0.8
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-proc-macro2-dev <!nocheck>,
+ librust-quote-dev <!nocheck>,
+ librust-syn-2-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/google/zerocopy
+X-Cargo-Crate: zerocopy-derive
+X-Cargo-Crate-Version: 0.8.63
+
+Package: librust-zerocopy-derive-0.8-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-proc-macro2-dev,
+ librust-quote-dev,
+ librust-syn-2-dev
+Description: Custom derive for traits from the zerocopy crate
+ This package contains the Rust source code for the Debianized crate
+ "zerocopy-derive" (0.8.63).

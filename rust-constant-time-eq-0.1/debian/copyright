@@ -1,0 +1,7 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: constant_time_eq
+Source: https://github.com/cesarb/constant_time_eq
+
+Files: *
+Copyright: FIXME kakwa <carpentier.pf@gmail.com>
+License: CC0-1.0

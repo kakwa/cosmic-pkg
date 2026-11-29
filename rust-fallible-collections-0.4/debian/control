@@ -1,0 +1,22 @@
+Source: rust-fallible-collections-0.4
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-hashbrown-0.13-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/vcombey/fallible_collections.git
+X-Cargo-Crate: fallible_collections
+X-Cargo-Crate-Version: 0.4.9
+
+Package: librust-fallible-collections-0.4-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-hashbrown-0.13-dev
+Description: a crate which adds fallible allocation api to std collections
+ This package contains the Rust source code for the Debianized crate
+ "fallible_collections" (0.4.9).

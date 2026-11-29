@@ -1,0 +1,7 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: subtle
+Source: https://github.com/dalek-cryptography/subtle
+
+Files: *
+Copyright: FIXME kakwa <carpentier.pf@gmail.com>
+License: BSD-3-Clause

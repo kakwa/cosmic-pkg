@@ -1,0 +1,30 @@
+Source: rust-png-0.17
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-bitflags-1-dev <!nocheck>,
+ librust-crc32fast-dev <!nocheck>,
+ librust-fdeflate-dev <!nocheck>,
+ librust-flate2-dev <!nocheck>,
+ librust-miniz-oxide-0.8-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/image-rs/image-png
+X-Cargo-Crate: png
+X-Cargo-Crate-Version: 0.17.16
+
+Package: librust-png-0.17-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-bitflags-1-dev,
+ librust-crc32fast-dev,
+ librust-fdeflate-dev,
+ librust-flate2-dev,
+ librust-miniz-oxide-0.8-dev
+Description: PNG decoding and encoding library in pure Rust
+ This package contains the Rust source code for the Debianized crate
+ "png" (0.17.16).

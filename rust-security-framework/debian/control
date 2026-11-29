@@ -1,0 +1,30 @@
+Source: rust-security-framework
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-bitflags-dev <!nocheck>,
+ librust-core-foundation-0.10-dev <!nocheck>,
+ librust-core-foundation-sys-dev <!nocheck>,
+ librust-libc-0.2-dev <!nocheck>,
+ librust-security-framework-sys-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/kornelski/rust-security-framework
+X-Cargo-Crate: security-framework
+X-Cargo-Crate-Version: 3.7.0
+
+Package: librust-security-framework-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-bitflags-dev,
+ librust-core-foundation-0.10-dev,
+ librust-core-foundation-sys-dev,
+ librust-libc-0.2-dev,
+ librust-security-framework-sys-dev
+Description: Security.framework bindings for macOS and iOS
+ This package contains the Rust source code for the Debianized crate
+ "security-framework" (3.7.0).

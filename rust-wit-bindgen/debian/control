@@ -1,0 +1,23 @@
+Source: rust-wit-bindgen
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-bitflags-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/bytecodealliance/wit-bindgen
+X-Cargo-Crate: wit-bindgen
+X-Cargo-Crate-Version: 0.57.1
+
+Package: librust-wit-bindgen-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-bitflags-dev
+Description: Rust bindings generator and runtime support for WIT and the component model.
+ Used when compiling Rust programs to the component model.
+ This package contains the Rust source code for the Debianized crate
+ "wit-bindgen" (0.57.1).

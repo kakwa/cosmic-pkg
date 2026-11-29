@@ -1,0 +1,20 @@
+Source: rust-weezl-0.1
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/image-rs/weezl
+X-Cargo-Crate: weezl
+X-Cargo-Crate-Version: 0.1.12
+
+Package: librust-weezl-0.1-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}
+Description: Fast LZW compression and decompression.
+ This package contains the Rust source code for the Debianized crate
+ "weezl" (0.1.12).

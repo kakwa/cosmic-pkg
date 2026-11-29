@@ -1,0 +1,20 @@
+Source: rust-matchit
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/ibraheemdev/matchit
+X-Cargo-Crate: matchit
+X-Cargo-Crate-Version: 0.8.4
+
+Package: librust-matchit-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}
+Description: A high performance, zero-copy URL router.
+ This package contains the Rust source code for the Debianized crate
+ "matchit" (0.8.4).

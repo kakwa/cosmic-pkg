@@ -1,0 +1,25 @@
+Source: rust-socket2-0.4
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-libc-0.2-dev <!nocheck>,
+ librust-winapi-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/rust-lang/socket2
+X-Cargo-Crate: socket2
+X-Cargo-Crate-Version: 0.4.10
+
+Package: librust-socket2-0.4-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-libc-0.2-dev,
+ librust-winapi-dev
+Description: Utilities for handling networking sockets with a maximal amount of configuration
+ possible intended.
+ This package contains the Rust source code for the Debianized crate
+ "socket2" (0.4.10).

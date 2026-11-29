@@ -5,7 +5,7 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-libc-dev (>= 0.2.175) <!nocheck>
+ librust-libc-0.2-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/compio-buf]
@@ -17,14 +17,8 @@ X-Cargo-Crate-Version: 0.8.3
 Package: librust-compio-buf-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-arrayvec-dev (>= 0.7.4),
- librust-bumpalo-dev (>= 3.14.0),
- librust-bytes-dev (>= 1.7.1),
- librust-libc-dev (>= 0.2.175),
- librust-memmap2-dev (>= 0.9.9),
- librust-smallvec-dev (>= 1.13.2)
+Depends: ${misc:Depends},
+ librust-libc-0.2-dev
 Provides:
  librust-compio-buf+allocator-api-dev (= ${binary:Version}),
  librust-compio-buf+arrayvec-dev (= ${binary:Version}),

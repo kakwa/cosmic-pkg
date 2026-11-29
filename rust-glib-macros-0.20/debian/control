@@ -1,0 +1,30 @@
+Source: rust-glib-macros-0.20
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-heck-dev <!nocheck>,
+ librust-proc-macro-crate-dev <!nocheck>,
+ librust-proc-macro2-dev <!nocheck>,
+ librust-quote-dev <!nocheck>,
+ librust-syn-2-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/gtk-rs/gtk-rs-core
+X-Cargo-Crate: glib-macros
+X-Cargo-Crate-Version: 0.20.12
+
+Package: librust-glib-macros-0.20-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-heck-dev,
+ librust-proc-macro-crate-dev,
+ librust-proc-macro2-dev,
+ librust-quote-dev,
+ librust-syn-2-dev
+Description: Rust bindings for the GLib library, proc macros crate
+ This package contains the Rust source code for the Debianized crate
+ "glib-macros" (0.20.12).

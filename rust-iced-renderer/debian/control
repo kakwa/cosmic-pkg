@@ -19,10 +19,8 @@ X-Cargo-Crate-Version: 0.14.0
 Package: librust-iced-renderer-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
+Depends: ${misc:Depends},
  librust-iced-graphics-dev,
- librust-iced-tiny-skia-dev,
  librust-log-dev,
  librust-thiserror-dev
 Provides:

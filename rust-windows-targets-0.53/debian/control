@@ -1,0 +1,38 @@
+Source: rust-windows-targets-0.53
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-windows-aarch64-gnullvm-0.53-dev <!nocheck>,
+ librust-windows-aarch64-msvc-0.53-dev <!nocheck>,
+ librust-windows-i686-gnu-0.53-dev <!nocheck>,
+ librust-windows-i686-gnullvm-0.53-dev <!nocheck>,
+ librust-windows-i686-msvc-0.53-dev <!nocheck>,
+ librust-windows-link-dev <!nocheck>,
+ librust-windows-x86-64-gnu-0.53-dev <!nocheck>,
+ librust-windows-x86-64-gnullvm-0.53-dev <!nocheck>,
+ librust-windows-x86-64-msvc-0.53-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/microsoft/windows-rs
+X-Cargo-Crate: windows-targets
+X-Cargo-Crate-Version: 0.53.5
+
+Package: librust-windows-targets-0.53-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-windows-aarch64-gnullvm-0.53-dev,
+ librust-windows-aarch64-msvc-0.53-dev,
+ librust-windows-i686-gnu-0.53-dev,
+ librust-windows-i686-gnullvm-0.53-dev,
+ librust-windows-i686-msvc-0.53-dev,
+ librust-windows-link-dev,
+ librust-windows-x86-64-gnu-0.53-dev,
+ librust-windows-x86-64-gnullvm-0.53-dev,
+ librust-windows-x86-64-msvc-0.53-dev
+Description: Import libs for Windows
+ This package contains the Rust source code for the Debianized crate
+ "windows-targets" (0.53.5).

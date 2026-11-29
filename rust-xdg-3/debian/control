@@ -1,0 +1,20 @@
+Source: rust-xdg-3
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/whitequark/rust-xdg
+X-Cargo-Crate: xdg
+X-Cargo-Crate-Version: 3.0.0
+
+Package: librust-xdg-3-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}
+Description: A library for storing and retrieving files according to XDG Base Directory specification
+ This package contains the Rust source code for the Debianized crate
+ "xdg" (3.0.0).

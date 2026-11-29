@@ -5,14 +5,10 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-compio-buf-0.8+arrayvec-dev <!nocheck>,
- librust-compio-buf-0.8+bytes-dev <!nocheck>,
  librust-compio-buf-dev <!nocheck>,
- librust-futures-util-dev (>= 0.3.29) <!nocheck>,
- librust-futures-util-0.3+sink-dev (>= 0.3.29) <!nocheck>,
- librust-paste-dev (>= 1.0.14) <!nocheck>,
- librust-synchrony-0.1+bilock-dev (>= 0.1.1) <!nocheck>,
- librust-synchrony-dev (>= 0.1.1) <!nocheck>
+ librust-futures-util-dev <!nocheck>,
+ librust-paste-dev <!nocheck>,
+ librust-synchrony-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/compio-io]
@@ -24,22 +20,11 @@ X-Cargo-Crate-Version: 0.9.1
 Package: librust-compio-io-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-compio-buf-0.8+allocator-api-dev,
- librust-compio-buf-0.8+arrayvec-dev,
- librust-compio-buf-0.8+bytes-dev,
+Depends: ${misc:Depends},
  librust-compio-buf-dev,
- librust-compio-buf-0.8+read-buf-dev,
- librust-futures-util-dev (>= 0.3.29),
- librust-futures-util-0.3+io-dev (>= 0.3.29),
- librust-futures-util-0.3+sink-dev (>= 0.3.29),
- librust-paste-dev (>= 1.0.14),
- librust-serde-dev (>= 1.0.219),
- librust-serde-json-dev (>= 1.0.140),
- librust-synchrony-0.1+bilock-dev (>= 0.1.1),
- librust-synchrony-dev (>= 0.1.1),
- librust-thiserror-dev (>= 2.0.3)
+ librust-futures-util-dev,
+ librust-paste-dev,
+ librust-synchrony-dev
 Provides:
  librust-compio-io+allocator-api-dev (= ${binary:Version}),
  librust-compio-io+codec-serde-json-dev (= ${binary:Version}),

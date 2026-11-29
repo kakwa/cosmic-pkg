@@ -1,0 +1,34 @@
+Source: rust-ddc-macos
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-core-foundation-0.10-dev <!nocheck>,
+ librust-core-foundation-sys-dev <!nocheck>,
+ librust-core-graphics-0.24-dev <!nocheck>,
+ librust-ddc-dev <!nocheck>,
+ librust-io-kit-sys-dev <!nocheck>,
+ librust-mach2-dev <!nocheck>,
+ librust-thiserror-1-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/haimgel/ddc-macos-rs
+X-Cargo-Crate: ddc-macos
+X-Cargo-Crate-Version: 0.2.2
+
+Package: librust-ddc-macos-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-core-foundation-0.10-dev,
+ librust-core-foundation-sys-dev,
+ librust-core-graphics-0.24-dev,
+ librust-ddc-dev,
+ librust-io-kit-sys-dev,
+ librust-mach2-dev,
+ librust-thiserror-1-dev
+Description: DDC/CI monitor control on MacOS
+ This package contains the Rust source code for the Debianized crate
+ "ddc-macos" (0.2.2).

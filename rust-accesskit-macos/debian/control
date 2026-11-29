@@ -5,6 +5,10 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>
+ librust-hashbrown-dev <!nocheck>,
+ librust-objc2-0.5-dev <!nocheck>,
+ librust-objc2-app-kit-0.2-dev <!nocheck>,
+ librust-objc2-foundation-0.2-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Homepage: https://github.com/wash2/accesskit
@@ -14,7 +18,11 @@ X-Cargo-Crate-Version: 0.23.0
 Package: librust-accesskit-macos-dev
 Architecture: any
 Multi-Arch: same
-Depends: ${misc:Depends}
+Depends: ${misc:Depends},
+ librust-hashbrown-dev,
+ librust-objc2-0.5-dev,
+ librust-objc2-app-kit-0.2-dev,
+ librust-objc2-foundation-0.2-dev
 Description: Accessibility API for macOS - Rust source code
  This package contains the Rust source code for the Debianized crate
  "accesskit_macos" (0.23.0).

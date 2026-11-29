@@ -1,0 +1,7 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: objc2-core-video
+Source: https://github.com/madsmtm/objc2
+
+Files: *
+Copyright: FIXME kakwa <carpentier.pf@gmail.com>
+License: Zlib OR Apache-2.0 OR MIT

@@ -6,7 +6,7 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.87.0) <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-log-dev <!nocheck>,
- librust-zune-core-dev (>= 0.5.1) <!nocheck>
+ librust-zune-core-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/zune-bmp]
@@ -18,12 +18,9 @@ X-Cargo-Crate-Version: 0.5.2
 Package: librust-zune-bmp-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
+Depends: ${misc:Depends},
  librust-log-dev,
- librust-zune-core-dev (>= 0.5.1),
- librust-zune-core-0.5+log-dev (>= 0.5.1),
- librust-zune-core-0.5+std-dev (>= 0.5.1)
+ librust-zune-core-dev
 Provides:
  librust-zune-bmpdev (= ${binary:Version}),
  librust-zune-bmp+log-dev (= ${binary:Version}),

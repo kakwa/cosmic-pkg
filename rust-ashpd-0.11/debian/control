@@ -1,0 +1,38 @@
+Source: rust-ashpd-0.11
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-enumflags2-dev <!nocheck>,
+ librust-futures-channel-dev <!nocheck>,
+ librust-futures-util-dev <!nocheck>,
+ librust-rand-0.9-dev <!nocheck>,
+ librust-serde-dev <!nocheck>,
+ librust-serde-repr-dev <!nocheck>,
+ librust-tokio-dev <!nocheck>,
+ librust-url-2-dev <!nocheck>,
+ librust-zbus-5-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/bilelmoussaoui/ashpd
+X-Cargo-Crate: ashpd
+X-Cargo-Crate-Version: 0.11.1
+
+Package: librust-ashpd-0.11-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-enumflags2-dev,
+ librust-futures-channel-dev,
+ librust-futures-util-dev,
+ librust-rand-0.9-dev,
+ librust-serde-dev,
+ librust-serde-repr-dev,
+ librust-tokio-dev,
+ librust-url-2-dev,
+ librust-zbus-5-dev
+Description: XDG portals wrapper in Rust using zbus
+ This package contains the Rust source code for the Debianized crate
+ "ashpd" (0.11.1).

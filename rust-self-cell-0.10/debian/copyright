@@ -1,0 +1,7 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: self_cell
+Source: https://github.com/Voultapher/self_cell
+
+Files: *
+Copyright: FIXME kakwa <carpentier.pf@gmail.com>
+License: Apache-2.0

@@ -1,0 +1,19 @@
+Description: Use packaged crates for offline chroot build
+ The source is extracted from the upstream git repository. This patch
+ de-gits and de-workspaces the dependencies so the crates can be built
+ using only packaged (Debian) dependencies.
+
+Author: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Last-Update: 2026-11-25
+---
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -5,7 +5,7 @@
+ license = "MPL-2.0"
+ 
+ [dependencies]
+-zbus.workspace = true
++zbus = { version = "5.14", default-features = false }
+ 
+ [dev-dependencies]
+ tokio = { version = "1", features = ["full"] }

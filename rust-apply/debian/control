@@ -16,8 +16,7 @@ X-Cargo-Crate-Version: 0.3.0
 Package: librust-apply-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends}
+Depends: ${misc:Depends}
 Provides:
  librust-applydev (= ${binary:Version}),
  librust-apply-0-dev (= ${binary:Version}),

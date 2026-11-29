@@ -1,0 +1,24 @@
+Source: rust-freedesktop-entry-parser-2.0
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-indexmap-dev <!nocheck>,
+ librust-nom-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://git.sr.ht/~zethra/freedesktop_entry_parser
+X-Cargo-Crate: freedesktop_entry_parser
+X-Cargo-Crate-Version: 2.0.0
+
+Package: librust-freedesktop-entry-parser-2.0-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-indexmap-dev,
+ librust-nom-dev
+Description: A library for parsing FreeDesktop entry files and Systemd unit files - Rust source code
+ This package contains the Rust source code for the Debianized crate
+ "freedesktop_entry_parser" (2.0.0).

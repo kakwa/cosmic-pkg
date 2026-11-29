@@ -1,0 +1,20 @@
+Source: rust-ndk-context
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/rust-windowing/android-ndk-rs
+X-Cargo-Crate: ndk-context
+X-Cargo-Crate-Version: 0.1.1
+
+Package: librust-ndk-context-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}
+Description: Handles for accessing Android APIs
+ This package contains the Rust source code for the Debianized crate
+ "ndk-context" (0.1.1).

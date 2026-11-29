@@ -1,0 +1,24 @@
+Source: rust-phf-generator-0.13
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-fastrand-dev <!nocheck>,
+ librust-phf-shared-0.13-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/rust-phf/rust-phf
+X-Cargo-Crate: phf_generator
+X-Cargo-Crate-Version: 0.13.1
+
+Package: librust-phf-generator-0.13-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-fastrand-dev,
+ librust-phf-shared-0.13-dev
+Description: PHF generation logic
+ This package contains the Rust source code for the Debianized crate
+ "phf_generator" (0.13.1).

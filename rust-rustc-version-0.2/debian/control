@@ -1,0 +1,22 @@
+Source: rust-rustc-version-0.2
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-semver-0.9-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/Kimundi/rustc-version-rs
+X-Cargo-Crate: rustc_version
+X-Cargo-Crate-Version: 0.2.3
+
+Package: librust-rustc-version-0.2-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-semver-0.9-dev
+Description: A library for querying the version of a installed rustc compiler
+ This package contains the Rust source code for the Debianized crate
+ "rustc_version" (0.2.3).

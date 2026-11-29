@@ -1,0 +1,32 @@
+Source: rust-quinn-udp-0.5
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-libc-0.2-dev <!nocheck>,
+ librust-log-dev <!nocheck>,
+ librust-once-cell-dev <!nocheck>,
+ librust-socket2-dev <!nocheck>,
+ librust-tracing-dev <!nocheck>,
+ librust-windows-sys-0.61-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/quinn-rs/quinn
+X-Cargo-Crate: quinn-udp
+X-Cargo-Crate-Version: 0.5.16
+
+Package: librust-quinn-udp-0.5-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-libc-0.2-dev,
+ librust-log-dev,
+ librust-once-cell-dev,
+ librust-socket2-dev,
+ librust-tracing-dev,
+ librust-windows-sys-0.61-dev
+Description: UDP sockets with ECN information for the QUIC transport protocol
+ This package contains the Rust source code for the Debianized crate
+ "quinn-udp" (0.5.16).

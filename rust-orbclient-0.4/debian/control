@@ -1,0 +1,24 @@
+Source: rust-orbclient-0.4
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-libc-0.2-dev <!nocheck>,
+ librust-libredox-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://gitlab.redox-os.org/redox-os/orbclient
+X-Cargo-Crate: orbclient
+X-Cargo-Crate-Version: 0.4.6
+
+Package: librust-orbclient-0.4-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-libc-0.2-dev,
+ librust-libredox-dev
+Description: The Orbital Client Library
+ This package contains the Rust source code for the Debianized crate
+ "orbclient" (0.4.6).

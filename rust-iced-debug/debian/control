@@ -19,10 +19,7 @@ X-Cargo-Crate-Version: 0.14.0
 Package: librust-iced-debug-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-cargo-hot-protocol-dev,
- librust-iced-beacon-dev,
+Depends: ${misc:Depends},
  librust-iced-core-dev,
  librust-iced-futures-dev,
  librust-log-dev

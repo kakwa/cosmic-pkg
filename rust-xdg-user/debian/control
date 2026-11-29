@@ -6,7 +6,7 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-home-dev <!nocheck>,
- librust-libc-dev <!nocheck>
+ librust-libc-0.2-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/xdg-user]
@@ -18,10 +18,9 @@ X-Cargo-Crate-Version: 0.2.1
 Package: librust-xdg-user-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
+Depends: ${misc:Depends},
  librust-home-dev,
- librust-libc-dev
+ librust-libc-0.2-dev
 Provides:
  librust-xdg-userdev (= ${binary:Version}),
  librust-xdg-user-0-dev (= ${binary:Version}),

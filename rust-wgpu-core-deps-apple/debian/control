@@ -1,0 +1,22 @@
+Source: rust-wgpu-core-deps-apple
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-wgpu-hal-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/gfx-rs/wgpu
+X-Cargo-Crate: wgpu-core-deps-apple
+X-Cargo-Crate-Version: 27.0.0
+
+Package: librust-wgpu-core-deps-apple-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-wgpu-hal-dev
+Description: Feature unification helper crate for Apple platforms
+ This package contains the Rust source code for the Debianized crate
+ "wgpu-core-deps-apple" (27.0.0).

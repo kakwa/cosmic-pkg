@@ -16,11 +16,7 @@ X-Cargo-Crate-Version: 0.1.2
 Package: librust-dpi-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-mint-0.5+default-dev (>= 0.5.6),
- librust-serde-1+default-dev,
- librust-serde-1+serde-derive-dev
+Depends: ${misc:Depends}
 Provides:
  librust-dpi+default-dev (= ${binary:Version}),
  librust-dpi+mint-dev (= ${binary:Version}),

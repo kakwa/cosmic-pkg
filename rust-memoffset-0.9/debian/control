@@ -5,7 +5,6 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-autocfg-1+default-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/memoffset-0.9]
@@ -17,9 +16,7 @@ X-Cargo-Crate-Version: 0.9.1
 Package: librust-memoffset-0.9-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-autocfg-1+default-dev
+Depends: ${misc:Depends}
 Provides:
  librust-memoffset-0-dev (= ${binary:Version}),
  librust-memoffset-0+default-dev (= ${binary:Version}),

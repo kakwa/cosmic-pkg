@@ -1,0 +1,24 @@
+Source: rust-guillotiere-0.6
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-euclid-dev <!nocheck>,
+ librust-svg-fmt-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/nical/guillotiere
+X-Cargo-Crate: guillotiere
+X-Cargo-Crate-Version: 0.6.2
+
+Package: librust-guillotiere-0.6-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-euclid-dev,
+ librust-svg-fmt-dev
+Description: A dynamic 2D texture atlas allocator with fast deallocation.
+ This package contains the Rust source code for the Debianized crate
+ "guillotiere" (0.6.2).

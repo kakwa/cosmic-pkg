@@ -1,0 +1,22 @@
+Source: rust-form-urlencoded-1
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-percent-encoding-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/servo/rust-url
+X-Cargo-Crate: form_urlencoded
+X-Cargo-Crate-Version: 1.2.2
+
+Package: librust-form-urlencoded-1-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-percent-encoding-dev
+Description: Parser and serializer for the application/x-www-form-urlencoded syntax, as used by HTML forms.
+ This package contains the Rust source code for the Debianized crate
+ "form_urlencoded" (1.2.2).

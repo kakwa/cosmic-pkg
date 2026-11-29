@@ -1,0 +1,25 @@
+Source: rust-fluent-0.16
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-fluent-bundle-0.15-dev <!nocheck>,
+ librust-unic-langid-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/projectfluent/fluent-rs
+X-Cargo-Crate: fluent
+X-Cargo-Crate-Version: 0.16.1
+
+Package: librust-fluent-0.16-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-fluent-bundle-0.15-dev,
+ librust-unic-langid-dev
+Description: A localization system designed to unleash the entire expressive power of
+ natural language translations.
+ This package contains the Rust source code for the Debianized crate
+ "fluent" (0.16.1).

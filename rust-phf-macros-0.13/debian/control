@@ -1,0 +1,30 @@
+Source: rust-phf-macros-0.13
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-phf-generator-0.13-dev <!nocheck>,
+ librust-phf-shared-0.13-dev <!nocheck>,
+ librust-proc-macro2-dev <!nocheck>,
+ librust-quote-dev <!nocheck>,
+ librust-syn-2-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/rust-phf/rust-phf
+X-Cargo-Crate: phf_macros
+X-Cargo-Crate-Version: 0.13.1
+
+Package: librust-phf-macros-0.13-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-phf-generator-0.13-dev,
+ librust-phf-shared-0.13-dev,
+ librust-proc-macro2-dev,
+ librust-quote-dev,
+ librust-syn-2-dev
+Description: Macros to generate types in the phf crate
+ This package contains the Rust source code for the Debianized crate
+ "phf_macros" (0.13.1).

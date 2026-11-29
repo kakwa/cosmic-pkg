@@ -1,0 +1,24 @@
+Source: rust-read-fonts-0.37
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-bytemuck-dev <!nocheck>,
+ librust-font-types-0.11-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/googlefonts/fontations
+X-Cargo-Crate: read-fonts
+X-Cargo-Crate-Version: 0.37.0
+
+Package: librust-read-fonts-0.37-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-bytemuck-dev,
+ librust-font-types-0.11-dev
+Description: Reading OpenType font files.
+ This package contains the Rust source code for the Debianized crate
+ "read-fonts" (0.37.0).

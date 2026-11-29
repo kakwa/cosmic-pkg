@@ -1,0 +1,52 @@
+Source: rust-av-scenechange-0.14
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-aligned-dev <!nocheck>,
+ librust-anyhow-dev <!nocheck>,
+ librust-arg-enum-proc-macro-dev <!nocheck>,
+ librust-arrayvec-dev <!nocheck>,
+ librust-clap-4-dev <!nocheck>,
+ librust-libc-0.2-dev <!nocheck>,
+ librust-log-dev <!nocheck>,
+ librust-num-rational-dev <!nocheck>,
+ librust-num-traits-dev <!nocheck>,
+ librust-pastey-0.1-dev <!nocheck>,
+ librust-rayon-dev <!nocheck>,
+ librust-serde-dev <!nocheck>,
+ librust-serde-json-dev <!nocheck>,
+ librust-thiserror-dev <!nocheck>,
+ librust-v-frame-0.3-dev <!nocheck>,
+ librust-y4m-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/rust-av/av-scenechange
+X-Cargo-Crate: av-scenechange
+X-Cargo-Crate-Version: 0.14.1
+
+Package: librust-av-scenechange-0.14-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-aligned-dev,
+ librust-anyhow-dev,
+ librust-arg-enum-proc-macro-dev,
+ librust-arrayvec-dev,
+ librust-clap-4-dev,
+ librust-libc-0.2-dev,
+ librust-log-dev,
+ librust-num-rational-dev,
+ librust-num-traits-dev,
+ librust-pastey-0.1-dev,
+ librust-rayon-dev,
+ librust-serde-dev,
+ librust-serde-json-dev,
+ librust-thiserror-dev,
+ librust-v-frame-0.3-dev,
+ librust-y4m-dev
+Description: Estimates frames in a video where a scenecut would be ideal
+ This package contains the Rust source code for the Debianized crate
+ "av-scenechange" (0.14.1).

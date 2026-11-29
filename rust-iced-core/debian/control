@@ -6,15 +6,15 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-bitflags-dev <!nocheck>,
- librust-bytes-dev (>= 1.6) <!nocheck>,
- librust-glam-dev <!nocheck>,
+ librust-bytes-dev <!nocheck>,
+ librust-glam-0.25-dev <!nocheck>,
  librust-lilt-dev <!nocheck>,
  librust-log-dev <!nocheck>,
  librust-num-traits-dev <!nocheck>,
  librust-rustc-hash-dev <!nocheck>,
- librust-smol-str-dev <!nocheck>,
+ librust-smol-str-0.2-dev <!nocheck>,
  librust-thiserror-dev <!nocheck>,
- librust-web-time-dev (>= 1.1) <!nocheck>
+ librust-web-time-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/iced-core]
@@ -26,20 +26,17 @@ X-Cargo-Crate-Version: 0.14.0
 Package: librust-iced-core-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
+Depends: ${misc:Depends},
  librust-bitflags-dev,
- librust-bytes-dev (>= 1.6),
- librust-glam-dev,
+ librust-bytes-dev,
+ librust-glam-0.25-dev,
  librust-lilt-dev,
  librust-log-dev,
  librust-num-traits-dev,
  librust-rustc-hash-dev,
- librust-serde-dev,
- librust-serde-1+derive-dev,
- librust-smol-str-dev,
+ librust-smol-str-0.2-dev,
  librust-thiserror-dev,
- librust-web-time-dev (>= 1.1)
+ librust-web-time-dev
 Provides:
  librust-iced-core+advanced-dev (= ${binary:Version}),
  librust-iced-core+advanced-shaping-dev (= ${binary:Version}),

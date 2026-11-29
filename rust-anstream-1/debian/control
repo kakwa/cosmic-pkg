@@ -1,0 +1,34 @@
+Source: rust-anstream-1
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-anstyle-dev <!nocheck>,
+ librust-anstyle-parse-1-dev <!nocheck>,
+ librust-anstyle-query-dev <!nocheck>,
+ librust-anstyle-wincon-dev <!nocheck>,
+ librust-colorchoice-dev <!nocheck>,
+ librust-is-terminal-polyfill-dev <!nocheck>,
+ librust-utf8parse-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/rust-cli/anstyle.git
+X-Cargo-Crate: anstream
+X-Cargo-Crate-Version: 1.0.0
+
+Package: librust-anstream-1-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-anstyle-dev,
+ librust-anstyle-parse-1-dev,
+ librust-anstyle-query-dev,
+ librust-anstyle-wincon-dev,
+ librust-colorchoice-dev,
+ librust-is-terminal-polyfill-dev,
+ librust-utf8parse-dev
+Description: IO stream adapters for writing colored text that will gracefully degrade according to your terminal's capabilities.
+ This package contains the Rust source code for the Debianized crate
+ "anstream" (1.0.0).

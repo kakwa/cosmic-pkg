@@ -1,0 +1,22 @@
+Source: rust-wasip2
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-wit-bindgen-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/bytecodealliance/wasi-rs
+X-Cargo-Crate: wasip2
+X-Cargo-Crate-Version: 1.0.4+wasi-0.2.12
+
+Package: librust-wasip2-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-wit-bindgen-dev
+Description: WASIp2 API bindings for Rust
+ This package contains the Rust source code for the Debianized crate
+ "wasip2" (1.0.4+wasi-0.2.12).

@@ -1,0 +1,22 @@
+Source: rust-ndk-sys
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-jni-sys-0.3-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/rust-mobile/ndk
+X-Cargo-Crate: ndk-sys
+X-Cargo-Crate-Version: 0.6.0+11769913
+
+Package: librust-ndk-sys-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-jni-sys-0.3-dev
+Description: FFI bindings for the Android NDK
+ This package contains the Rust source code for the Debianized crate
+ "ndk-sys" (0.6.0+11769913).

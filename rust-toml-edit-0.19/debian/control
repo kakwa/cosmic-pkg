@@ -1,0 +1,26 @@
+Source: rust-toml-edit-0.19
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-indexmap-dev <!nocheck>,
+ librust-toml-datetime-0.6-dev <!nocheck>,
+ librust-winnow-0.5-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/toml-rs/toml
+X-Cargo-Crate: toml_edit
+X-Cargo-Crate-Version: 0.19.15
+
+Package: librust-toml-edit-0.19-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-indexmap-dev,
+ librust-toml-datetime-0.6-dev,
+ librust-winnow-0.5-dev
+Description: Yet another format-preserving TOML parser.
+ This package contains the Rust source code for the Debianized crate
+ "toml_edit" (0.19.15).

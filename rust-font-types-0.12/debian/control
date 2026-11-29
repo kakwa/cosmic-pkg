@@ -1,0 +1,20 @@
+Source: rust-font-types-0.12
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/googlefonts/fontations
+X-Cargo-Crate: font-types
+X-Cargo-Crate-Version: 0.12.7
+
+Package: librust-font-types-0.12-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}
+Description: Scalar types used in fonts.
+ This package contains the Rust source code for the Debianized crate
+ "font-types" (0.12.7).

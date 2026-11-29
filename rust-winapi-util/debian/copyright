@@ -1,0 +1,7 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: winapi-util
+Source: https://github.com/BurntSushi/winapi-util
+
+Files: *
+Copyright: FIXME kakwa <carpentier.pf@gmail.com>
+License: Unlicense OR MIT

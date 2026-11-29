@@ -1,0 +1,22 @@
+Source: rust-objc
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-malloc-buf-0.0-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: http://github.com/SSheldon/rust-objc
+X-Cargo-Crate: objc
+X-Cargo-Crate-Version: 0.2.7
+
+Package: librust-objc-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-malloc-buf-0.0-dev
+Description: Objective-C Runtime bindings and wrapper for Rust.
+ This package contains the Rust source code for the Debianized crate
+ "objc" (0.2.7).

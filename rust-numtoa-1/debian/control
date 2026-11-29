@@ -1,0 +1,20 @@
+Source: rust-numtoa-1
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/mmstick/numtoa
+X-Cargo-Crate: numtoa
+X-Cargo-Crate-Version: 1.0.1
+
+Package: librust-numtoa-1-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}
+Description: Convert numbers into stack-allocated byte arrays
+ This package contains the Rust source code for the Debianized crate
+ "numtoa" (1.0.1).

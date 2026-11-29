@@ -5,11 +5,9 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-dirs-dev <!nocheck>,
  librust-enquote-dev <!nocheck>,
- librust-rust-ini-dev <!nocheck>,
+ librust-rust-ini-0.12-dev <!nocheck>,
  librust-winapi-dev <!nocheck>,
- librust-winapi-0.3+winuser-dev <!nocheck>,
  librust-winreg-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
@@ -22,15 +20,10 @@ X-Cargo-Crate-Version: 3.2.0
 Package: librust-wallpaper-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-dirs-dev,
+Depends: ${misc:Depends},
  librust-enquote-dev,
- librust-reqwest-0.11+blocking-dev,
- librust-reqwest-dev,
- librust-rust-ini-dev,
+ librust-rust-ini-0.12-dev,
  librust-winapi-dev,
- librust-winapi-0.3+winuser-dev,
  librust-winreg-dev
 Provides:
  librust-wallpaperdev (= ${binary:Version}),

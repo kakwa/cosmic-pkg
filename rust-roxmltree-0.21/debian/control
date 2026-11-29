@@ -1,0 +1,22 @@
+Source: rust-roxmltree-0.21
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-memchr-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/RazrFalcon/roxmltree
+X-Cargo-Crate: roxmltree
+X-Cargo-Crate-Version: 0.21.1
+
+Package: librust-roxmltree-0.21-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-memchr-dev
+Description: Represent an XML as a read-only tree.
+ This package contains the Rust source code for the Debianized crate
+ "roxmltree" (0.21.1).

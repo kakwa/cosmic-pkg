@@ -5,9 +5,9 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-chrono-dev (>= 0.4.19) <!nocheck>,
- librust-nom-dev (>= 7.1.0) <!nocheck>,
- librust-nom-locate-dev <!nocheck>
+ librust-chrono-dev <!nocheck>,
+ librust-nom-7-dev <!nocheck>,
+ librust-nom-locate-4-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/patch]
@@ -19,11 +19,10 @@ X-Cargo-Crate-Version: 0.7.0
 Package: librust-patch-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-chrono-dev (>= 0.4.19),
- librust-nom-dev (>= 7.1.0),
- librust-nom-locate-dev
+Depends: ${misc:Depends},
+ librust-chrono-dev,
+ librust-nom-7-dev,
+ librust-nom-locate-4-dev
 Provides:
  librust-patchdev (= ${binary:Version}),
  librust-patch-0-dev (= ${binary:Version}),

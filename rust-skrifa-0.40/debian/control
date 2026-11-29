@@ -1,0 +1,24 @@
+Source: rust-skrifa-0.40
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-bytemuck-dev <!nocheck>,
+ librust-read-fonts-0.37-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/googlefonts/fontations
+X-Cargo-Crate: skrifa
+X-Cargo-Crate-Version: 0.40.0
+
+Package: librust-skrifa-0.40-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-bytemuck-dev,
+ librust-read-fonts-0.37-dev
+Description: Metadata reader and glyph scaler for OpenType fonts.
+ This package contains the Rust source code for the Debianized crate
+ "skrifa" (0.40.0).

@@ -1,0 +1,39 @@
+# Name of the package
+NAME = rust-redox-event
+
+# Version
+VERSION = 0.4.8
+
+# Revision number
+RELEASE = 1
+
+# URL of the project
+URL = https://gitlab.redox-os.org/redox-os/event
+
+# URL of the upstream source archive
+URL_SRC = https://static.crates.io/crates/redox_event/redox_event-0.4.8.crate
+
+# short summary of what the package provides
+SUMMARY = A Rust library to use Redox I/O events
+
+# Long version of the summary
+DESCRIPTION = Source code for Debianized Rust crate "redox_event"
+
+# License of the upstream project
+LICENSE = MIT
+
+# NIST Vulnerability Database CPE pattern
+#NVD_CPE_PATTERN=cpe:2.3:*:*:rust-redox-event:*:*:*:*:*
+
+###############################################################################
+# Rule #
+###############################################################################
+
+include buildenv/Makefile.common
+
+# Recover the upstream sources from crates.io.
+$(SOURCE_ARCHIVE): $(SOURCE_DIR) $(CACHE) Makefile MANIFEST
+	@$(WGS) -u $(URL_SRC) -O $(notdir $(URL_SRC))
+	@tar -xf $(CACHE_DIR)/$(notdir $(URL_SRC)) -C $(SOURCE_DIR) --strip-components=1
+	@$(SOURCE_TAR_CMD)
+

@@ -1,0 +1,32 @@
+Source: rust-sysinfo-0.38
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-libc-0.2-dev <!nocheck>,
+ librust-memchr-dev <!nocheck>,
+ librust-ntapi-dev <!nocheck>,
+ librust-objc2-core-foundation-dev <!nocheck>,
+ librust-objc2-io-kit-0.3-dev <!nocheck>,
+ librust-windows-0.62-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/GuillaumeGomez/sysinfo
+X-Cargo-Crate: sysinfo
+X-Cargo-Crate-Version: 0.38.0
+
+Package: librust-sysinfo-0.38-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-libc-0.2-dev,
+ librust-memchr-dev,
+ librust-ntapi-dev,
+ librust-objc2-core-foundation-dev,
+ librust-objc2-io-kit-0.3-dev,
+ librust-windows-0.62-dev
+Description: System information retrieval - Rust source code
+ This package contains the Rust source code for the Debianized crate
+ "sysinfo" (0.38.0).

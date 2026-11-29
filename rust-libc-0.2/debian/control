@@ -1,0 +1,20 @@
+Source: rust-libc-0.2
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/rust-lang/libc
+X-Cargo-Crate: libc
+X-Cargo-Crate-Version: 0.2.191
+
+Package: librust-libc-0.2-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}
+Description: Raw FFI bindings to platform libraries like libc.
+ This package contains the Rust source code for the Debianized crate
+ "libc" (0.2.191).

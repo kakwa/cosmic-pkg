@@ -1,0 +1,46 @@
+Source: rust-bindgen-0.69
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-bitflags-dev <!nocheck>,
+ librust-cexpr-dev <!nocheck>,
+ librust-clang-sys-1-dev <!nocheck>,
+ librust-itertools-0.12-dev <!nocheck>,
+ librust-lazy-static-dev <!nocheck>,
+ librust-lazycell-dev <!nocheck>,
+ librust-log-dev <!nocheck>,
+ librust-proc-macro2-dev <!nocheck>,
+ librust-quote-dev <!nocheck>,
+ librust-regex-dev <!nocheck>,
+ librust-rustc-hash-1-dev <!nocheck>,
+ librust-shlex-dev <!nocheck>,
+ librust-syn-2-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/rust-lang/rust-bindgen
+X-Cargo-Crate: bindgen
+X-Cargo-Crate-Version: 0.69.5
+
+Package: librust-bindgen-0.69-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-bitflags-dev,
+ librust-cexpr-dev,
+ librust-clang-sys-1-dev,
+ librust-itertools-0.12-dev,
+ librust-lazy-static-dev,
+ librust-lazycell-dev,
+ librust-log-dev,
+ librust-proc-macro2-dev,
+ librust-quote-dev,
+ librust-regex-dev,
+ librust-rustc-hash-1-dev,
+ librust-shlex-dev,
+ librust-syn-2-dev
+Description: Automatically generates Rust FFI bindings to C and C++ libraries.
+ This package contains the Rust source code for the Debianized crate
+ "bindgen" (0.69.5).

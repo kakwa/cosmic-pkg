@@ -1,0 +1,28 @@
+Source: rust-schemars-0.9
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-dyn-clone-dev <!nocheck>,
+ librust-ref-cast-dev <!nocheck>,
+ librust-serde-dev <!nocheck>,
+ librust-serde-json-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/GREsau/schemars
+X-Cargo-Crate: schemars
+X-Cargo-Crate-Version: 0.9.0
+
+Package: librust-schemars-0.9-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-dyn-clone-dev,
+ librust-ref-cast-dev,
+ librust-serde-dev,
+ librust-serde-json-dev
+Description: Generate JSON Schemas from Rust code
+ This package contains the Rust source code for the Debianized crate
+ "schemars" (0.9.0).

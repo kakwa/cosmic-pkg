@@ -16,7 +16,7 @@ override_dh_auto_build:
 	dh_auto_build --buildsystem=cargo -N$(DERIVE_PKG)
 
 override_dh_auto_test:
-	dh_auto_test --buildsystem=cargo -N$(DERIVE_PKG) -- test --all; true
+	true
 
 override_dh_auto_install:
 	dh_auto_install --buildsystem=cargo -N$(DERIVE_PKG)

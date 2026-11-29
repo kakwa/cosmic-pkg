@@ -5,7 +5,6 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.71) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-cc-dev (>= 1.0.80) <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/objc2-exception-helper]
@@ -17,8 +16,7 @@ X-Cargo-Crate-Version: 0.1.1
 Package: librust-objc2-exception-helper-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends}
+Depends: ${misc:Depends}
 Provides:
  librust-objc2-exception-helperdev (= ${binary:Version}),
  librust-objc2-exception-helper-0-dev (= ${binary:Version}),

@@ -17,8 +17,7 @@ X-Cargo-Crate-Version: 0.2.2
 Package: librust-ddc-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
+Depends: ${misc:Depends},
  librust-mccs-dev
 Provides:
  librust-ddcdev (= ${binary:Version}),

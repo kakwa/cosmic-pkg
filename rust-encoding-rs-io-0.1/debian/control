@@ -1,0 +1,22 @@
+Source: rust-encoding-rs-io-0.1
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-encoding-rs-0.8-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/BurntSushi/encoding_rs_io
+X-Cargo-Crate: encoding_rs_io
+X-Cargo-Crate-Version: 0.1.8
+
+Package: librust-encoding-rs-io-0.1-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-encoding-rs-0.8-dev
+Description: Streaming transcoding for encoding_rs
+ This package contains the Rust source code for the Debianized crate
+ "encoding_rs_io" (0.1.8).

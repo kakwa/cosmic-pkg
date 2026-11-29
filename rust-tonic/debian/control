@@ -1,0 +1,73 @@
+Source: rust-tonic
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native (>= 1.88) <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-async-trait-dev <!nocheck>,
+ librust-axum-dev <!nocheck>,
+ librust-base64-dev <!nocheck>,
+ librust-bytes-dev <!nocheck>,
+ librust-h2-dev <!nocheck>,
+ librust-http-body-1-dev <!nocheck>,
+ librust-http-body-util-dev <!nocheck>,
+ librust-http-dev <!nocheck>,
+ librust-hyper-dev <!nocheck>,
+ librust-hyper-timeout-dev <!nocheck>,
+ librust-hyper-util-dev <!nocheck>,
+ librust-percent-encoding-dev <!nocheck>,
+ librust-pin-project-dev <!nocheck>,
+ librust-socket2-dev <!nocheck>,
+ librust-sync-wrapper-dev <!nocheck>,
+ librust-tokio-dev <!nocheck>,
+ librust-tokio-stream-dev <!nocheck>,
+ librust-tower-dev <!nocheck>,
+ librust-tower-layer-dev <!nocheck>,
+ librust-tower-service-dev <!nocheck>,
+ librust-tracing-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/tonic]
+Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/tonic
+Homepage: https://github.com/hyperium/tonic
+X-Cargo-Crate: tonic
+X-Cargo-Crate-Version: 0.14.6
+
+Package: librust-tonic-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-async-trait-dev,
+ librust-axum-dev,
+ librust-base64-dev,
+ librust-bytes-dev,
+ librust-h2-dev,
+ librust-http-body-1-dev,
+ librust-http-body-util-dev,
+ librust-http-dev,
+ librust-hyper-dev,
+ librust-hyper-timeout-dev,
+ librust-hyper-util-dev,
+ librust-percent-encoding-dev,
+ librust-pin-project-dev,
+ librust-socket2-dev,
+ librust-sync-wrapper-dev,
+ librust-tokio-dev,
+ librust-tokio-stream-dev,
+ librust-tower-dev,
+ librust-tower-layer-dev,
+ librust-tower-service-dev,
+ librust-tracing-dev
+Provides:
+ librust-tonicdev (= ${binary:Version}),
+ librust-tonic-0-dev (= ${binary:Version}),
+ librust-tonic-dev (= ${binary:Version}),
+ librust-tonic-0.14-dev (= ${binary:Version}),
+ librust-tonic-dev (= ${binary:Version}),
+ librust-tonic-0.14.6-dev (= ${binary:Version}),
+ librust-tonic-dev (= ${binary:Version})
+Breaks:
+ rustc (<< 1.88~)
+Description: A gRPC over HTTP/2 implementation focused on high performance, interoperability, and flexibility. - Rust source code
+ Source code for Debianized Rust crate "tonic"

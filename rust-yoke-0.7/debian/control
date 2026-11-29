@@ -1,0 +1,26 @@
+Source: rust-yoke-0.7
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-serde-dev <!nocheck>,
+ librust-stable-deref-trait-dev <!nocheck>,
+ librust-zerofrom-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/unicode-org/icu4x
+X-Cargo-Crate: yoke
+X-Cargo-Crate-Version: 0.7.5
+
+Package: librust-yoke-0.7-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-serde-dev,
+ librust-stable-deref-trait-dev,
+ librust-zerofrom-dev
+Description: Abstraction allowing borrowed data to be carried along with the backing data it borrows from
+ This package contains the Rust source code for the Debianized crate
+ "yoke" (0.7.5).

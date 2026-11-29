@@ -1,0 +1,20 @@
+Source: rust-hermit-abi-0.3
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/hermit-os/hermit-rs
+X-Cargo-Crate: hermit-abi
+X-Cargo-Crate-Version: 0.3.9
+
+Package: librust-hermit-abi-0.3-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}
+Description: Hermit system calls definitions.
+ This package contains the Rust source code for the Debianized crate
+ "hermit-abi" (0.3.9).

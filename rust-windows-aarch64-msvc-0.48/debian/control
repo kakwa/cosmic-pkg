@@ -1,0 +1,20 @@
+Source: rust-windows-aarch64-msvc-0.48
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/microsoft/windows-rs
+X-Cargo-Crate: windows_aarch64_msvc
+X-Cargo-Crate-Version: 0.48.5
+
+Package: librust-windows-aarch64-msvc-0.48-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}
+Description: Import lib for Windows
+ This package contains the Rust source code for the Debianized crate
+ "windows_aarch64_msvc" (0.48.5).

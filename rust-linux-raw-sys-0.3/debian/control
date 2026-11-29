@@ -1,0 +1,20 @@
+Source: rust-linux-raw-sys-0.3
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/sunfishcode/linux-raw-sys
+X-Cargo-Crate: linux-raw-sys
+X-Cargo-Crate-Version: 0.3.8
+
+Package: librust-linux-raw-sys-0.3-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}
+Description: Generated bindings for Linux's userspace API
+ This package contains the Rust source code for the Debianized crate
+ "linux-raw-sys" (0.3.8).

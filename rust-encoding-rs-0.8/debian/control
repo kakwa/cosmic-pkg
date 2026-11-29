@@ -1,0 +1,30 @@
+Source: rust-encoding-rs-0.8
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-cfg-if-dev <!nocheck>,
+ librust-core-detect-dev <!nocheck>,
+ librust-multiversion-no-op-dev <!nocheck>,
+ librust-scopeguard-dev <!nocheck>,
+ librust-simdutf8-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/hsivonen/encoding_rs
+X-Cargo-Crate: encoding_rs
+X-Cargo-Crate-Version: 0.8.42
+
+Package: librust-encoding-rs-0.8-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-cfg-if-dev,
+ librust-core-detect-dev,
+ librust-multiversion-no-op-dev,
+ librust-scopeguard-dev,
+ librust-simdutf8-dev
+Description: A Gecko-oriented implementation of the Encoding Standard
+ This package contains the Rust source code for the Debianized crate
+ "encoding_rs" (0.8.42).

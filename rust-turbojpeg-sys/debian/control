@@ -5,10 +5,7 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-anyhow-dev <!nocheck>,
- librust-cmake-dev <!nocheck>,
- librust-libc-dev <!nocheck>,
- librust-pkg-config-dev <!nocheck>
+ librust-libc-0.2-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/turbojpeg-sys]
@@ -20,13 +17,8 @@ X-Cargo-Crate-Version: 1.2.0
 Package: librust-turbojpeg-sys-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-anyhow-dev,
- librust-bindgen-dev,
- librust-cmake-dev,
- librust-libc-dev,
- librust-pkg-config-dev
+Depends: ${misc:Depends},
+ librust-libc-0.2-dev
 Provides:
  librust-turbojpeg-sys+bindgen-dev (= ${binary:Version}),
  librust-turbojpeg-sys+cmake-dev (= ${binary:Version}),

@@ -1,0 +1,28 @@
+Source: rust-zvariant-4
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-endi-dev <!nocheck>,
+ librust-serde-dev <!nocheck>,
+ librust-static-assertions-dev <!nocheck>,
+ librust-zvariant-derive-4-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/dbus2/zbus/
+X-Cargo-Crate: zvariant
+X-Cargo-Crate-Version: 4.2.0
+
+Package: librust-zvariant-4-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-endi-dev,
+ librust-serde-dev,
+ librust-static-assertions-dev,
+ librust-zvariant-derive-4-dev
+Description: D-Bus & GVariant encoding & decoding
+ This package contains the Rust source code for the Debianized crate
+ "zvariant" (4.2.0).

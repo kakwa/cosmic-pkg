@@ -5,8 +5,7 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-rand-0.8+std-dev <!nocheck>,
- librust-rand-0.8+std-rng-dev <!nocheck>
+ librust-rand-0.8-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/hex-color]
@@ -18,13 +17,8 @@ X-Cargo-Crate-Version: 3.0.0
 Package: librust-hex-color-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-arrayvec-0.7-dev,
- librust-rand-0.8+std-dev,
- librust-rand-0.8+std-rng-dev,
- librust-rand-0.8-dev,
- librust-serde-1-dev
+Depends: ${misc:Depends},
+ librust-rand-0.8-dev
 Provides:
  librust-hex-colordev (= ${binary:Version}),
  librust-hex-color+rand-dev (= ${binary:Version}),

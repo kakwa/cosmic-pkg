@@ -1,0 +1,22 @@
+Source: rust-xmltree-0.12
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-xml-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/eminence/xmltree-rs
+X-Cargo-Crate: xmltree
+X-Cargo-Crate-Version: 0.12.0
+
+Package: librust-xmltree-0.12-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-xml-dev
+Description: Parse an XML file into a simple tree-like structure
+ This package contains the Rust source code for the Debianized crate
+ "xmltree" (0.12.0).

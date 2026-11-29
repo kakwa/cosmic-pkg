@@ -1,0 +1,27 @@
+Source: rust-test-log-0.2
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-env-logger-dev <!nocheck>,
+ librust-test-log-macros-0.2-dev <!nocheck>,
+ librust-tracing-subscriber-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/d-e-s-o/test-log.git
+X-Cargo-Crate: test-log
+X-Cargo-Crate-Version: 0.2.21
+
+Package: librust-test-log-0.2-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-env-logger-dev,
+ librust-test-log-macros-0.2-dev,
+ librust-tracing-subscriber-dev
+Description: A replacement of the #[test] attribute that initializes logging and/or
+ tracing infrastructure before running tests.
+ This package contains the Rust source code for the Debianized crate
+ "test-log" (0.2.21).

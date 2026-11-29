@@ -1,0 +1,26 @@
+Source: rust-objc-foundation
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-block-dev <!nocheck>,
+ librust-objc-dev <!nocheck>,
+ librust-objc-id-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: http://github.com/SSheldon/rust-objc-foundation
+X-Cargo-Crate: objc-foundation
+X-Cargo-Crate-Version: 0.1.1
+
+Package: librust-objc-foundation-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-block-dev,
+ librust-objc-dev,
+ librust-objc-id-dev
+Description: Rust wrapper for Objective-C's Foundation framework.
+ This package contains the Rust source code for the Debianized crate
+ "objc-foundation" (0.1.1).

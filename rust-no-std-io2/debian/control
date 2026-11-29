@@ -5,7 +5,7 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.81) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-memchr-2-dev <!nocheck>
+ librust-memchr-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/no-std-io2]
@@ -17,9 +17,8 @@ X-Cargo-Crate-Version: 0.9.4
 Package: librust-no-std-io2-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-memchr-2-dev
+Depends: ${misc:Depends},
+ librust-memchr-dev
 Provides:
  librust-no-std-io2+alloc-dev (= ${binary:Version}),
  librust-no-std-iodev (= ${binary:Version}),

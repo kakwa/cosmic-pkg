@@ -1,0 +1,22 @@
+Source: rust-miniz-oxide-0.8
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-adler2-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide
+X-Cargo-Crate: miniz_oxide
+X-Cargo-Crate-Version: 0.8.9
+
+Package: librust-miniz-oxide-0.8-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-adler2-dev
+Description: DEFLATE compression and decompression library rewritten in Rust based on miniz
+ This package contains the Rust source code for the Debianized crate
+ "miniz_oxide" (0.8.9).

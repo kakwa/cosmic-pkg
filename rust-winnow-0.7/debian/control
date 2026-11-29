@@ -5,7 +5,7 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.65.0) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-memchr-2+std-dev (>= 2.7) <!nocheck>
+ librust-memchr-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/winnow-0.7]
@@ -17,14 +17,8 @@ X-Cargo-Crate-Version: 0.7.15
 Package: librust-winnow-0.7-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-anstream-0.6+default-dev (>= 0.6.15),
- librust-anstyle-1+default-dev (>= 1.0.8),
- librust-is-terminal-polyfill-1+default-dev (>= 1.48.1),
- librust-memchr-2+std-dev (>= 2.7),
- librust-memchr-2-dev (>= 2.7),
- librust-terminal-size-0.4+default-dev (>= 0.4.3)
+Depends: ${misc:Depends},
+ librust-memchr-dev
 Provides:
  librust-winnow-0-dev (= ${binary:Version}),
  librust-winnow-0+alloc-dev (= ${binary:Version}),

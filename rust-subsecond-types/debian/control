@@ -5,8 +5,7 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-serde-1+default-dev (>= 1.0.219) <!nocheck>,
- librust-serde-1+derive-dev (>= 1.0.219) <!nocheck>
+ librust-serde-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/subsecond-types]
@@ -18,10 +17,8 @@ X-Cargo-Crate-Version: 0.7.2
 Package: librust-subsecond-types-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-serde-1+default-dev (>= 1.0.219),
- librust-serde-1+derive-dev (>= 1.0.219)
+Depends: ${misc:Depends},
+ librust-serde-dev
 Provides:
  librust-subsecond-types+default-dev (= ${binary:Version}),
  librust-subsecond-types-0-dev (= ${binary:Version}),

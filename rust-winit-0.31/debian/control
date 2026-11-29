@@ -1,0 +1,56 @@
+Source: rust-winit-0.31
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-bitflags-dev <!nocheck>,
+ librust-cursor-icon-dev <!nocheck>,
+ librust-dpi-dev <!nocheck>,
+ librust-libc-0.2-dev <!nocheck>,
+ librust-raw-window-handle-dev <!nocheck>,
+ librust-rustix-dev <!nocheck>,
+ librust-smol-str-dev <!nocheck>,
+ librust-tracing-dev <!nocheck>,
+ librust-winit-android-dev <!nocheck>,
+ librust-winit-appkit-dev <!nocheck>,
+ librust-winit-common-dev <!nocheck>,
+ librust-winit-core-dev <!nocheck>,
+ librust-winit-orbital-dev <!nocheck>,
+ librust-winit-uikit-dev <!nocheck>,
+ librust-winit-wayland-dev <!nocheck>,
+ librust-winit-web-dev <!nocheck>,
+ librust-winit-win32-dev <!nocheck>,
+ librust-winit-x11-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/rust-windowing/winit
+X-Cargo-Crate: winit
+X-Cargo-Crate-Version: 0.31.0-beta.3
+
+Package: librust-winit-0.31-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-bitflags-dev,
+ librust-cursor-icon-dev,
+ librust-dpi-dev,
+ librust-libc-0.2-dev,
+ librust-raw-window-handle-dev,
+ librust-rustix-dev,
+ librust-smol-str-dev,
+ librust-tracing-dev,
+ librust-winit-android-dev,
+ librust-winit-appkit-dev,
+ librust-winit-common-dev,
+ librust-winit-core-dev,
+ librust-winit-orbital-dev,
+ librust-winit-uikit-dev,
+ librust-winit-wayland-dev,
+ librust-winit-web-dev,
+ librust-winit-win32-dev,
+ librust-winit-x11-dev
+Description: Cross-platform window creation library.
+ This package contains the Rust source code for the Debianized crate
+ "winit" (0.31.0-beta.3).

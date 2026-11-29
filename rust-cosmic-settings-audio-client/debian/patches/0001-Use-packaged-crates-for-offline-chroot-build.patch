@@ -1,0 +1,48 @@
+Description: Use packaged crates for offline chroot build
+ The source is extracted from the upstream git repository. This patch
+ de-gits and de-workspaces the dependencies so the crates can be built
+ using only packaged (Debian) dependencies.
+
+Author: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Last-Update: 2026-11-25
+---
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -9,7 +9,7 @@
+ codec = ["dep:futures-util", "dep:ron", "dep:tokio", "tokio/net", "tokio-util/codec"]
+ 
+ [dependencies]
+-cosmic-settings-audio-core = { path = "../audio-core" }
++cosmic-settings-audio-core = { version = "1.11.0" }
+ dirs = "6.0.0"
+ futures-util = { version = "0.3", optional = true}
+ tokio = { version = "1.0", default-features = false, optional = true}
+@@ -19,17 +19,5 @@
+ # Needed by zlink
+ tracing = "0.1.44"
+ 
+-[dependencies.zlink]
+-workspace = true
+-default-features = false
+-features = ["proxy", "tokio", "tracing"]
++zlink = { version = "0.5.0", default-features = false, features = ["proxy", "tokio", "tracing"] }
+ 
+-[dev-dependencies]
+-cosmic-settings-audio-client = { path = ".", features = ["codec"] }
+-cosmic-settings-audio-core = { path = "../audio-core" }
+-tokio = { version = "1.49.0", features = ["full"] }
+-zlink = { workspace = true, features = ["idl", "introspection", "tokio", "tracing", "server", "service"] }
+-tracing-subscriber = { version = "0.3.22", features = ["env-filter"] }
+-tracing = "0.1.44"
+-futures-util = "0.3.32"
+-serde = "1.0.228"
+--- a/audio-core/Cargo.toml
++++ b/audio-core/Cargo.toml
+@@ -10,6 +10,4 @@
+ ron = "0.12.0"
+ serde = { version = "1.0.228", features = ["derive"] }
+ 
+-[dependencies.zlink]
+-workspace = true
+-features = ["introspection"]
++zlink = { version = "0.5.0", features = ["introspection"] }

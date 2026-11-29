@@ -1,0 +1,7 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: wasm-bindgen-macro-support
+Source: https://github.com/wasm-bindgen/wasm-bindgen/tree/main/crates/macro-support
+
+Files: *
+Copyright: FIXME kakwa <carpentier.pf@gmail.com>
+License: MIT OR Apache-2.0

@@ -5,8 +5,7 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-serde-1+derive-dev (>= 1.0.219) <!nocheck>,
- librust-serde-1+std-dev (>= 1.0.219) <!nocheck>
+ librust-serde-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/dnd]
@@ -18,10 +17,8 @@ X-Cargo-Crate-Version: 0.1.0
 Package: librust-dnd-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-serde-1+derive-dev (>= 1.0.219),
- librust-serde-1+std-dev (>= 1.0.219)
+Depends: ${misc:Depends},
+ librust-serde-dev
 Provides:
  librust-dnddev (= ${binary:Version}),
  librust-dnd+serde-dev (= ${binary:Version}),

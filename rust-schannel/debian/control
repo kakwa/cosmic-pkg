@@ -1,0 +1,22 @@
+Source: rust-schannel
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-windows-sys-0.61-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/steffengy/schannel-rs
+X-Cargo-Crate: schannel
+X-Cargo-Crate-Version: 0.1.30
+
+Package: librust-schannel-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-windows-sys-0.61-dev
+Description: Schannel bindings for rust, allowing SSL/TLS (e.g. https) without openssl
+ This package contains the Rust source code for the Debianized crate
+ "schannel" (0.1.30).

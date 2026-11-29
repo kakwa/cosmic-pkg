@@ -1,0 +1,23 @@
+Description: Use packaged crates for offline chroot build
+ The source is extracted from the upstream git repository. This patch
+ de-gits and de-workspaces the dependencies so the crates can be built
+ using only packaged (Debian) dependencies.
+
+Author: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Last-Update: 2026-11-25
+---
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -4,10 +4,9 @@
+ edition = "2024"
+ 
+ [dependencies]
+-cosmic-config.workspace = true
++cosmic-config = { version = "1.0.0" }
+ serde = { version = "1.0", features = ["derive"] }
+-cosmic-theme.workspace = true
+-cosmic-theme.optional = true
++cosmic-theme = { version = "1.0.0", optional = true }
+ 
+ [features]
+ default = []

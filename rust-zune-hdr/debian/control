@@ -5,7 +5,7 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.77.0) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-zune-core-0.5+std-dev (>= 0.5.1) <!nocheck>
+ librust-zune-core-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/zune-hdr]
@@ -17,10 +17,8 @@ X-Cargo-Crate-Version: 0.5.2
 Package: librust-zune-hdr-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-zune-core-0.5+log-dev (>= 0.5.1),
- librust-zune-core-0.5+std-dev (>= 0.5.1)
+Depends: ${misc:Depends},
+ librust-zune-core-dev
 Provides:
  librust-zune-hdrdev (= ${binary:Version}),
  librust-zune-hdr+log-dev (= ${binary:Version}),

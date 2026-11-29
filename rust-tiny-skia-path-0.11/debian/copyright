@@ -1,0 +1,7 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: tiny-skia-path
+Source: https://github.com/RazrFalcon/tiny-skia/tree/master/path
+
+Files: *
+Copyright: FIXME kakwa <carpentier.pf@gmail.com>
+License: BSD-3-Clause

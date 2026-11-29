@@ -1,0 +1,7 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: av1-grain
+Source: https://github.com/rust-av/av1-grain
+
+Files: *
+Copyright: FIXME kakwa <carpentier.pf@gmail.com>
+License: BSD-2-Clause

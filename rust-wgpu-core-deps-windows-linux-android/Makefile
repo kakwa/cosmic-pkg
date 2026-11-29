@@ -2,7 +2,7 @@
 NAME = rust-wgpu-core-deps-windows-linux-android
 
 # Version
-VERSION = 28.0.0
+VERSION = 27.0.0
 
 # Revision number 
 RELEASE = 1
@@ -11,7 +11,7 @@ RELEASE = 1
 URL = https://crates.io/crates/wgpu-core-deps-windows-linux-android
 
 # URL of the upstream source archive
-URL_SRC = https://static.crates.io/crates/wgpu-core-deps-windows-linux-android/wgpu-core-deps-windows-linux-android-28.0.0.crate
+URL_SRC = https://static.crates.io/crates/wgpu-core-deps-windows-linux-android/wgpu-core-deps-windows-linux-android-27.0.0.crate
 
 # short summary of what the package provides
 SUMMARY = Feature unification helper crate for the Windows/Linux/Android platforms - Rust source code

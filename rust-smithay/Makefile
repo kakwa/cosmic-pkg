@@ -8,10 +8,10 @@ VERSION = 0.7.0
 RELEASE = 1
 
 # URL of the project 
-URL = https://crates.io/crates/smithay
+URL = https://github.com/Smithay/smithay
 
 # URL of the upstream source archive
-URL_SRC = https://static.crates.io/crates/smithay/smithay-0.7.0.crate
+URL_SRC = https://github.com/Smithay/smithay/archive/8a270232f1bfc416c781273c98a3f52a812a0bba.tar.gz
 
 # short summary of what the package provides
 SUMMARY = Writing wayland compositors - Rust source code

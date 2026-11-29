@@ -1,0 +1,30 @@
+Source: rust-ron-0.11
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-base64-dev <!nocheck>,
+ librust-bitflags-dev <!nocheck>,
+ librust-serde-derive-dev <!nocheck>,
+ librust-serde-dev <!nocheck>,
+ librust-unicode-ident-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/ron-rs/ron
+X-Cargo-Crate: ron
+X-Cargo-Crate-Version: 0.11.0
+
+Package: librust-ron-0.11-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-base64-dev,
+ librust-bitflags-dev,
+ librust-serde-derive-dev,
+ librust-serde-dev,
+ librust-unicode-ident-dev
+Description: Rusty Object Notation
+ This package contains the Rust source code for the Debianized crate
+ "ron" (0.11.0).

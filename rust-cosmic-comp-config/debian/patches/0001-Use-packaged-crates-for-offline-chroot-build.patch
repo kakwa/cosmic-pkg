@@ -1,26 +1,21 @@
+Description: Use packaged crates for offline chroot build
+ The source is extracted from the upstream git repository. This patch
+ de-gits and de-workspaces the dependencies so the crates can be built
+ using only packaged (Debian) dependencies.
+
+Author: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Last-Update: 2026-11-25
+---
 --- a/Cargo.toml
 +++ b/Cargo.toml
-@@ -1,21 +1,12 @@
- [package]
- name = "cosmic-comp-config"
--version = "1.0.0"
-+version = "0.1.0"
+@@ -4,8 +4,8 @@
  edition = "2024"
  
  [dependencies]
 -cosmic-config = { git = "https://github.com/pop-os/libcosmic/" }
 -cosmic-randr-shell = { git = "https://github.com/pop-os/cosmic-randr/", optional = true }
-+cosmic-config = "1.0.0"
++cosmic-config = { version = "1.0.0" }
++cosmic-randr-shell = { version = "1.11.0", optional = true }
  input = "0.10.0"
--libdisplay-info = { version = "0.3.0", optional = true }
+ libdisplay-info = { version = "0.3.0", optional = true }
  serde = { version = "1", features = ["derive"] }
--ron = { version = "0.12", optional = true }
--tracing = { version = "0.1.44", features = [
--    "max_level_debug",
--    "release_max_level_info",
--], optional = true }
- 
- [features]
- default = []
--output = ["ron", "tracing"]
--randr = ["cosmic-randr-shell", "output"]

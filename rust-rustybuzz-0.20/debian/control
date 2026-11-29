@@ -1,0 +1,40 @@
+Source: rust-rustybuzz-0.20
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-bitflags-dev <!nocheck>,
+ librust-bytemuck-dev <!nocheck>,
+ librust-core-maths-dev <!nocheck>,
+ librust-log-dev <!nocheck>,
+ librust-smallvec-1-dev <!nocheck>,
+ librust-ttf-parser-dev <!nocheck>,
+ librust-unicode-bidi-mirroring-dev <!nocheck>,
+ librust-unicode-ccc-dev <!nocheck>,
+ librust-unicode-properties-dev <!nocheck>,
+ librust-unicode-script-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/harfbuzz/rustybuzz
+X-Cargo-Crate: rustybuzz
+X-Cargo-Crate-Version: 0.20.1
+
+Package: librust-rustybuzz-0.20-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-bitflags-dev,
+ librust-bytemuck-dev,
+ librust-core-maths-dev,
+ librust-log-dev,
+ librust-smallvec-1-dev,
+ librust-ttf-parser-dev,
+ librust-unicode-bidi-mirroring-dev,
+ librust-unicode-ccc-dev,
+ librust-unicode-properties-dev,
+ librust-unicode-script-dev
+Description: A complete harfbuzz shaping algorithm port to Rust.
+ This package contains the Rust source code for the Debianized crate
+ "rustybuzz" (0.20.1).

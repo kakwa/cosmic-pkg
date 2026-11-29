@@ -5,7 +5,7 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-chrono-0.4-dev <!nocheck>
+ librust-chrono-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/sunrise]
@@ -17,10 +17,8 @@ X-Cargo-Crate-Version: 3.0.0
 Package: librust-sunrise-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-chrono-0.4-dev,
- librust-libm-dev
+Depends: ${misc:Depends},
+ librust-chrono-dev
 Provides:
  librust-sunrisedev (= ${binary:Version}),
  librust-sunrise+libm-dev (= ${binary:Version}),

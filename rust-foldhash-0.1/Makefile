@@ -2,7 +2,7 @@
 NAME = rust-foldhash-0.1
 
 # Version
-VERSION = 0.1.2
+VERSION = 0.1.5
 
 # Revision number 
 RELEASE = 1
@@ -11,7 +11,7 @@ RELEASE = 1
 URL = https://crates.io/crates/foldhash
 
 # URL of the upstream source archive
-URL_SRC = https://static.crates.io/crates/foldhash/foldhash-0.1.2.crate
+URL_SRC = https://static.crates.io/crates/foldhash/foldhash-0.1.5.crate
 
 # short summary of what the package provides
 SUMMARY = Fast, non-cryptographic, minimally DoS-resistant hashing algorithm

@@ -1,0 +1,42 @@
+Source: rust-async-io-1
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-async-lock-2-dev <!nocheck>,
+ librust-concurrent-queue-dev <!nocheck>,
+ librust-futures-lite-1-dev <!nocheck>,
+ librust-libc-0.2-dev <!nocheck>,
+ librust-log-dev <!nocheck>,
+ librust-parking-dev <!nocheck>,
+ librust-polling-2-dev <!nocheck>,
+ librust-slab-dev <!nocheck>,
+ librust-socket2-0.4-dev <!nocheck>,
+ librust-waker-fn-dev <!nocheck>,
+ librust-windows-sys-0.42-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/smol-rs/async-io
+X-Cargo-Crate: async-io
+X-Cargo-Crate-Version: 1.12.0
+
+Package: librust-async-io-1-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-async-lock-2-dev,
+ librust-concurrent-queue-dev,
+ librust-futures-lite-1-dev,
+ librust-libc-0.2-dev,
+ librust-log-dev,
+ librust-parking-dev,
+ librust-polling-2-dev,
+ librust-slab-dev,
+ librust-socket2-0.4-dev,
+ librust-waker-fn-dev,
+ librust-windows-sys-0.42-dev
+Description: Async I/O and timers
+ This package contains the Rust source code for the Debianized crate
+ "async-io" (1.12.0).

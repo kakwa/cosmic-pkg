@@ -1,0 +1,22 @@
+Source: rust-known-folders
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-windows-sys-0.61-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/artichoke/known-folders-rs
+X-Cargo-Crate: known-folders
+X-Cargo-Crate-Version: 1.4.2
+
+Package: librust-known-folders-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-windows-sys-0.61-dev
+Description: A safe wrapper around the Known Folders API on Windows
+ This package contains the Rust source code for the Debianized crate
+ "known-folders" (1.4.2).

@@ -7,7 +7,7 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-cosmic-text-dev <!nocheck>,
  librust-etagere-dev <!nocheck>,
- librust-lru-0.16-dev <!nocheck>,
+ librust-lru-dev <!nocheck>,
  librust-rustc-hash-dev <!nocheck>,
  librust-wgpu-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
@@ -21,13 +21,12 @@ X-Cargo-Crate-Version: 0.1.0
 Package: librust-cryoglyph-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
+Depends: ${misc:Depends},
  librust-cosmic-text-dev,
  librust-etagere-dev,
- librust-lru-0.16-dev,
+ librust-lru-dev,
  librust-rustc-hash-dev,
- librust-wgpu-28+wgsl-dev
+ librust-wgpu-dev
 Provides:
  librust-cryoglyphdev (= ${binary:Version}),
  librust-cryoglyph-0-dev (= ${binary:Version}),

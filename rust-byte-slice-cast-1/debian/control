@@ -1,0 +1,20 @@
+Source: rust-byte-slice-cast-1
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/sdroege/bytes-num-slice-cast
+X-Cargo-Crate: byte-slice-cast
+X-Cargo-Crate-Version: 1.2.3
+
+Package: librust-byte-slice-cast-1-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}
+Description: Safely cast bytes slices from/to slices of built-in fundamental numeric types
+ This package contains the Rust source code for the Debianized crate
+ "byte-slice-cast" (1.2.3).

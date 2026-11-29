@@ -1,0 +1,20 @@
+Source: rust-rustls-platform-verifier-android
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/rustls/rustls-platform-verifier
+X-Cargo-Crate: rustls-platform-verifier-android
+X-Cargo-Crate-Version: 0.2.0
+
+Package: librust-rustls-platform-verifier-android-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}
+Description: The internal JVM support component of the rustls-platform-verifier crate. You shouldn't depend on this directly.
+ This package contains the Rust source code for the Debianized crate
+ "rustls-platform-verifier-android" (0.2.0).

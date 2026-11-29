@@ -1,0 +1,38 @@
+Source: rust-gio-0.21
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-futures-channel-dev <!nocheck>,
+ librust-futures-core-dev <!nocheck>,
+ librust-futures-io-dev <!nocheck>,
+ librust-futures-util-dev <!nocheck>,
+ librust-gio-sys-0.21-dev <!nocheck>,
+ librust-glib-0.21-dev <!nocheck>,
+ librust-libc-0.2-dev <!nocheck>,
+ librust-pin-project-lite-dev <!nocheck>,
+ librust-smallvec-1-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/gtk-rs/gtk-rs-core
+X-Cargo-Crate: gio
+X-Cargo-Crate-Version: 0.21.5
+
+Package: librust-gio-0.21-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-futures-channel-dev,
+ librust-futures-core-dev,
+ librust-futures-io-dev,
+ librust-futures-util-dev,
+ librust-gio-sys-0.21-dev,
+ librust-glib-0.21-dev,
+ librust-libc-0.2-dev,
+ librust-pin-project-lite-dev,
+ librust-smallvec-1-dev
+Description: Rust bindings for the Gio library
+ This package contains the Rust source code for the Debianized crate
+ "gio" (0.21.5).

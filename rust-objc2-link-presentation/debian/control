@@ -1,0 +1,28 @@
+Source: rust-objc2-link-presentation
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-block2-0.5-dev <!nocheck>,
+ librust-objc2-0.5-dev <!nocheck>,
+ librust-objc2-app-kit-0.2-dev <!nocheck>,
+ librust-objc2-foundation-0.2-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/madsmtm/objc2
+X-Cargo-Crate: objc2-link-presentation
+X-Cargo-Crate-Version: 0.2.2
+
+Package: librust-objc2-link-presentation-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-block2-0.5-dev,
+ librust-objc2-0.5-dev,
+ librust-objc2-app-kit-0.2-dev,
+ librust-objc2-foundation-0.2-dev
+Description: Bindings to the LinkPresentation framework
+ This package contains the Rust source code for the Debianized crate
+ "objc2-link-presentation" (0.2.2).

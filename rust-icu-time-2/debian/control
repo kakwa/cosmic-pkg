@@ -1,0 +1,38 @@
+Source: rust-icu-time-2
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-calendrical-calculations-dev <!nocheck>,
+ librust-displaydoc-0.2-dev <!nocheck>,
+ librust-icu-calendar-2-dev <!nocheck>,
+ librust-icu-locale-core-2-dev <!nocheck>,
+ librust-icu-provider-2-dev <!nocheck>,
+ librust-icu-time-data-2-dev <!nocheck>,
+ librust-ixdtf-0.6-dev <!nocheck>,
+ librust-zerotrie-dev <!nocheck>,
+ librust-zerovec-0.11-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/unicode-org/icu4x
+X-Cargo-Crate: icu_time
+X-Cargo-Crate-Version: 2.3.0
+
+Package: librust-icu-time-2-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-calendrical-calculations-dev,
+ librust-displaydoc-0.2-dev,
+ librust-icu-calendar-2-dev,
+ librust-icu-locale-core-2-dev,
+ librust-icu-provider-2-dev,
+ librust-icu-time-data-2-dev,
+ librust-ixdtf-0.6-dev,
+ librust-zerotrie-dev,
+ librust-zerovec-0.11-dev
+Description: Processing of dates, times, and time zones with a focus on i18n and interop
+ This package contains the Rust source code for the Debianized crate
+ "icu_time" (2.3.0).

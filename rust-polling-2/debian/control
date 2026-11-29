@@ -1,0 +1,34 @@
+Source: rust-polling-2
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-bitflags-1-dev <!nocheck>,
+ librust-cfg-if-dev <!nocheck>,
+ librust-concurrent-queue-dev <!nocheck>,
+ librust-libc-0.2-dev <!nocheck>,
+ librust-log-dev <!nocheck>,
+ librust-pin-project-lite-dev <!nocheck>,
+ librust-windows-sys-0.48-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/smol-rs/polling
+X-Cargo-Crate: polling
+X-Cargo-Crate-Version: 2.8.0
+
+Package: librust-polling-2-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-bitflags-1-dev,
+ librust-cfg-if-dev,
+ librust-concurrent-queue-dev,
+ librust-libc-0.2-dev,
+ librust-log-dev,
+ librust-pin-project-lite-dev,
+ librust-windows-sys-0.48-dev
+Description: Portable interface to epoll, kqueue, event ports, and IOCP
+ This package contains the Rust source code for the Debianized crate
+ "polling" (2.8.0).

@@ -1,0 +1,26 @@
+Source: rust-io-lifetimes-1
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-hermit-abi-0.3-dev <!nocheck>,
+ librust-libc-0.2-dev <!nocheck>,
+ librust-windows-sys-0.48-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/sunfishcode/io-lifetimes
+X-Cargo-Crate: io-lifetimes
+X-Cargo-Crate-Version: 1.0.11
+
+Package: librust-io-lifetimes-1-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-hermit-abi-0.3-dev,
+ librust-libc-0.2-dev,
+ librust-windows-sys-0.48-dev
+Description: A low-level I/O ownership and borrowing library
+ This package contains the Rust source code for the Debianized crate
+ "io-lifetimes" (1.0.11).

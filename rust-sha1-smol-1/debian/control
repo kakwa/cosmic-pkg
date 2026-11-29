@@ -1,0 +1,20 @@
+Source: rust-sha1-smol-1
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/mitsuhiko/sha1-smol
+X-Cargo-Crate: sha1_smol
+X-Cargo-Crate-Version: 1.0.1
+
+Package: librust-sha1-smol-1-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}
+Description: Minimal dependency-free implementation of SHA1 for Rust.
+ This package contains the Rust source code for the Debianized crate
+ "sha1_smol" (1.0.1).

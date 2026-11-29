@@ -1,0 +1,32 @@
+Source: rust-cosmic-dbus-networkmanager
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-bitflags-dev <!nocheck>,
+ librust-derive-builder-dev <!nocheck>,
+ librust-jiff-dev <!nocheck>,
+ librust-procfs-dev <!nocheck>,
+ librust-zbus-5-dev <!nocheck>,
+ librust-zvariant-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/pop-os/dbus-settings-bindings
+X-Cargo-Crate: cosmic-dbus-networkmanager
+X-Cargo-Crate-Version: 0.1.0
+
+Package: librust-cosmic-dbus-networkmanager-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-bitflags-dev,
+ librust-derive-builder-dev,
+ librust-jiff-dev,
+ librust-procfs-dev,
+ librust-zbus-5-dev,
+ librust-zvariant-dev
+Description: NetworkManager dbus bindings for COSMIC - Rust source code
+ This package contains the Rust source code for the Debianized crate
+ "cosmic-dbus-networkmanager" (0.1.0).

@@ -1,0 +1,26 @@
+Source: rust-cfb-0.7
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-byteorder-dev <!nocheck>,
+ librust-fnv-dev <!nocheck>,
+ librust-uuid-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/mdsteele/rust-cfb
+X-Cargo-Crate: cfb
+X-Cargo-Crate-Version: 0.7.3
+
+Package: librust-cfb-0.7-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-byteorder-dev,
+ librust-fnv-dev,
+ librust-uuid-dev
+Description: Read/write Compound File Binary (structured storage) files
+ This package contains the Rust source code for the Debianized crate
+ "cfb" (0.7.3).

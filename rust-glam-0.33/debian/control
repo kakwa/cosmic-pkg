@@ -1,0 +1,20 @@
+Source: rust-glam-0.33
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/bitshifter/glam-rs
+X-Cargo-Crate: glam
+X-Cargo-Crate-Version: 0.33.12
+
+Package: librust-glam-0.33-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}
+Description: A simple and fast 3D math library for games and graphics
+ This package contains the Rust source code for the Debianized crate
+ "glam" (0.33.12).

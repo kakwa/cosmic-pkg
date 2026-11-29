@@ -1,0 +1,28 @@
+Source: rust-redox-users-0.5
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-getrandom-0.4-dev <!nocheck>,
+ librust-libredox-dev <!nocheck>,
+ librust-thiserror-dev <!nocheck>,
+ librust-zeroize-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://gitlab.redox-os.org/redox-os/users
+X-Cargo-Crate: redox_users
+X-Cargo-Crate-Version: 0.5.3
+
+Package: librust-redox-users-0.5-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-getrandom-0.4-dev,
+ librust-libredox-dev,
+ librust-thiserror-dev,
+ librust-zeroize-dev
+Description: A Rust library to access Redox users and groups functionality
+ This package contains the Rust source code for the Debianized crate
+ "redox_users" (0.5.3).

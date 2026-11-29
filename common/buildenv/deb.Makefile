@@ -90,6 +90,16 @@ $(DEB_CONTENT_OUT): $(DEB_CONTENT_IN)
 		cp -f $$f $@; \
 	fi
 
+# Quote $(1) for safe embedding as the RHS of a sed 's|..|..|' expression
+# that the shell sees inside single quotes. Escapes, in order:
+#   \  -> \\   (sed backslash, must go first)
+#   &  -> \&   (sed RHS literal)
+#   |  -> \|   (sed delimiter)
+#   '  -> '\'' (shell single-quote escape)
+define sedq
+$(subst ','\'',$(subst |,\|,$(subst &,\&,$(subst \,\\,$(1)))))
+endef
+
 # Process control files with variable substitution
 $(DEB_CONTROL_RULE_COPYRIGHT): $(DEB_CONTROL_IN) $(DEB_RULE_IN) $(DEB_COPYRIGHT_IN) Makefile
 	@f=$(subst $(BUILD_DIR)/deb.$(DIST)/$(PKGNAME)-$(VERSION)/,,$@); \
@@ -98,16 +108,16 @@ $(DEB_CONTROL_RULE_COPYRIGHT): $(DEB_CONTROL_IN) $(DEB_RULE_IN) $(DEB_COPYRIGHT_
 	else \
 		cp -rf $$f $@; \
 	fi
-	@sed -i 's|@NAME@|$(PKGNAME)|'                      $@ || (rm -f $@; exit 1)
-	@sed -i 's|@VERSION@|$(VERSION)|'                   $@ || (rm -f $@; exit 1)
-	@sed -i 's|@LICENSE@|$(LICENSE)|'                   $@ || (rm -f $@; exit 1)
-	@sed -i 's|@RELEASE@|$(RELEASE)|'                   $@ || (rm -f $@; exit 1)
-	@sed -i 's|@DESCRIPTION@|$(DESCRIPTION)|'           $@ || (rm -f $@; exit 1)
-	@sed -i 's|@SUMMARY@|$(SUMMARY)|'                   $@ || (rm -f $@; exit 1)
-	@sed -i 's|@URL@|$(URL)|'                           $@ || (rm -f $@; exit 1)
-	@sed -i 's|@MAINTAINER@|$(MAINTAINER)|'             $@ || (rm -f $@; exit 1)
-	@sed -i 's|@MAINTAINER_EMAIL@|$(MAINTAINER_EMAIL)|' $@ || (rm -f $@; exit 1)
-	@sed -i 's|@FULL_VERSION_DEB@|$(FULL_VERSION_DEB)|' $@ || (rm -f $@; exit 1)
+	@sed -i 's|@NAME@|$(call sedq,$(PKGNAME))|'                      $@ || (rm -f $@; exit 1)
+	@sed -i 's|@VERSION@|$(call sedq,$(VERSION))|'                   $@ || (rm -f $@; exit 1)
+	@sed -i 's|@LICENSE@|$(call sedq,$(LICENSE))|'                   $@ || (rm -f $@; exit 1)
+	@sed -i 's|@RELEASE@|$(call sedq,$(RELEASE))|'                   $@ || (rm -f $@; exit 1)
+	@sed -i 's|@DESCRIPTION@|$(call sedq,$(DESCRIPTION))|'           $@ || (rm -f $@; exit 1)
+	@sed -i 's|@SUMMARY@|$(call sedq,$(SUMMARY))|'                   $@ || (rm -f $@; exit 1)
+	@sed -i 's|@URL@|$(call sedq,$(URL))|'                           $@ || (rm -f $@; exit 1)
+	@sed -i 's|@MAINTAINER@|$(call sedq,$(MAINTAINER))|'             $@ || (rm -f $@; exit 1)
+	@sed -i 's|@MAINTAINER_EMAIL@|$(call sedq,$(MAINTAINER_EMAIL))|' $@ || (rm -f $@; exit 1)
+	@sed -i 's|@FULL_VERSION_DEB@|$(call sedq,$(FULL_VERSION_DEB))|' $@ || (rm -f $@; exit 1)
 
 # Generate Debian changelog file
 $(DEB_CHANGELOG): ./debian/changelog

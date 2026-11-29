@@ -1,0 +1,30 @@
+Source: rust-objc2-user-notifications
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-bitflags-dev <!nocheck>,
+ librust-block2-0.5-dev <!nocheck>,
+ librust-objc2-0.5-dev <!nocheck>,
+ librust-objc2-core-location-dev <!nocheck>,
+ librust-objc2-foundation-0.2-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/madsmtm/objc2
+X-Cargo-Crate: objc2-user-notifications
+X-Cargo-Crate-Version: 0.2.2
+
+Package: librust-objc2-user-notifications-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-bitflags-dev,
+ librust-block2-0.5-dev,
+ librust-objc2-0.5-dev,
+ librust-objc2-core-location-dev,
+ librust-objc2-foundation-0.2-dev
+Description: Bindings to the UserNotifications framework
+ This package contains the Rust source code for the Debianized crate
+ "objc2-user-notifications" (0.2.2).

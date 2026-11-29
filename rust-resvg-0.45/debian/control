@@ -1,0 +1,38 @@
+Source: rust-resvg-0.45
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-gif-0.13-dev <!nocheck>,
+ librust-image-webp-dev <!nocheck>,
+ librust-log-dev <!nocheck>,
+ librust-pico-args-dev <!nocheck>,
+ librust-rgb-dev <!nocheck>,
+ librust-svgtypes-dev <!nocheck>,
+ librust-tiny-skia-0.11-dev <!nocheck>,
+ librust-usvg-0.45-dev <!nocheck>,
+ librust-zune-jpeg-0.4-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/linebender/resvg
+X-Cargo-Crate: resvg
+X-Cargo-Crate-Version: 0.45.1
+
+Package: librust-resvg-0.45-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-gif-0.13-dev,
+ librust-image-webp-dev,
+ librust-log-dev,
+ librust-pico-args-dev,
+ librust-rgb-dev,
+ librust-svgtypes-dev,
+ librust-tiny-skia-0.11-dev,
+ librust-usvg-0.45-dev,
+ librust-zune-jpeg-0.4-dev
+Description: An SVG rendering library.
+ This package contains the Rust source code for the Debianized crate
+ "resvg" (0.45.1).

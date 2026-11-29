@@ -18,11 +18,8 @@ X-Cargo-Crate-Version: 0.2.15
 Package: librust-etagere-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
+Depends: ${misc:Depends},
  librust-euclid-dev,
- librust-euclid-0.22+serde-dev,
- librust-serde-dev,
  librust-svg-fmt-dev
 Provides:
  librust-etagere+checks-dev (= ${binary:Version}),

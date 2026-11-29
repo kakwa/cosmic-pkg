@@ -5,11 +5,9 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.69) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-bitflags-2+default-dev (>= 2.3.3) <!nocheck>,
- librust-cfg-aliases-0.2+default-dev (>= 0.2.1) <!nocheck>,
- librust-cfg-if-1+default-dev <!nocheck>,
- librust-libc-0.2+default-dev (>= 0.2.186) <!nocheck>,
- librust-libc-0.2+extra-traits-dev (>= 0.2.186) <!nocheck>
+ librust-bitflags-dev <!nocheck>,
+ librust-cfg-if-dev <!nocheck>,
+ librust-libc-0.2-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/nix-0.31]
@@ -21,15 +19,10 @@ X-Cargo-Crate-Version: 0.31.3
 Package: librust-nix-0.31-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-bitflags-2+default-dev (>= 2.3.3),
- librust-cfg-aliases-0.2+default-dev (>= 0.2.1),
- librust-cfg-if-1+default-dev,
- librust-libc-0.2+default-dev (>= 0.2.186),
- librust-libc-0.2+extra-traits-dev (>= 0.2.186),
- librust-memoffset-0.9+default-dev,
- librust-pin-utils-0.1+default-dev
+Depends: ${misc:Depends},
+ librust-bitflags-dev,
+ librust-cfg-if-dev,
+ librust-libc-0.2-dev
 Provides:
  librust-nix-0-dev (= ${binary:Version}),
  librust-nix-0+acct-dev (= ${binary:Version}),

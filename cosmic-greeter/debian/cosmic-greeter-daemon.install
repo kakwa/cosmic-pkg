@@ -1,2 +1,1 @@
-target/release/cosmic-greeter-daemon usr/bin
 dbus/com.system76.CosmicGreeter.conf share/dbus-1/system.d/

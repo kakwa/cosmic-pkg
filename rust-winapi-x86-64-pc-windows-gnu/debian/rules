@@ -3,4 +3,7 @@
 	dh $@ --buildsystem cargo
 
 override_dh_auto_test:
-	dh_auto_test -- test --all;true
+	true
+
+override_dh_strip:
+	true

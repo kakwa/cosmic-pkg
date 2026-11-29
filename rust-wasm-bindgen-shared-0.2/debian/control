@@ -1,0 +1,23 @@
+Source: rust-wasm-bindgen-shared-0.2
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-unicode-ident-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/shared
+X-Cargo-Crate: wasm-bindgen-shared
+X-Cargo-Crate-Version: 0.2.129
+
+Package: librust-wasm-bindgen-shared-0.2-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-unicode-ident-dev
+Description: Shared support between wasm-bindgen and wasm-bindgen cli, an internal
+ dependency.
+ This package contains the Rust source code for the Debianized crate
+ "wasm-bindgen-shared" (0.2.129).

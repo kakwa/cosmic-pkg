@@ -5,16 +5,12 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.67) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-displaydoc-0.2-dev (>= 0.2.3) <!nocheck>,
- librust-icu-locid-1+zerovec-dev (<< 1.6) <!nocheck>,
- librust-icu-locid-1+zerovec-dev (>= 1.5.0) <!nocheck>,
- librust-icu-locid-transform-data-1-dev (<< 1.6) <!nocheck>,
- librust-icu-locid-transform-data-1-dev (>= 1.5.0) <!nocheck>,
- librust-icu-provider-1+macros-dev (<< 1.6) <!nocheck>,
- librust-icu-provider-1+macros-dev (>= 1.5.0) <!nocheck>,
- librust-tinystr-0.7+alloc-dev (>= 0.7.5) <!nocheck>,
- librust-tinystr-0.7+zerovec-dev (>= 0.7.5) <!nocheck>,
- librust-zerovec-0.10+yoke-dev (>= 0.10.2) <!nocheck>
+ librust-displaydoc-0.2-dev <!nocheck>,
+ librust-icu-locid-dev <!nocheck>,
+ librust-icu-locid-transform-data-dev <!nocheck>,
+ librust-icu-provider-1-dev <!nocheck>,
+ librust-tinystr-0.7-dev <!nocheck>,
+ librust-zerovec-0.10-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/icu-locid-transform]
@@ -26,31 +22,13 @@ X-Cargo-Crate-Version: 1.5.0
 Package: librust-icu-locid-transform-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-databake-0.1+derive-dev (>= 0.1.8),
- librust-displaydoc-0.2-dev (>= 0.2.3),
- librust-icu-locid-1+databake-dev (<< 1.6),
- librust-icu-locid-1+databake-dev (>= 1.5.0),
- librust-icu-locid-1+serde-dev (<< 1.6),
- librust-icu-locid-1+serde-dev (>= 1.5.0),
- librust-icu-locid-1+zerovec-dev (<< 1.6),
- librust-icu-locid-1+zerovec-dev (>= 1.5.0),
- librust-icu-locid-transform-data-1-dev (<< 1.6),
- librust-icu-locid-transform-data-1-dev (>= 1.5.0),
- librust-icu-provider-1+macros-dev (<< 1.6),
- librust-icu-provider-1+macros-dev (>= 1.5.0),
- librust-icu-provider-1+serde-dev (<< 1.6),
- librust-icu-provider-1+serde-dev (>= 1.5.0),
- librust-serde-1+alloc-dev (>= 1.0.110),
- librust-serde-1+derive-dev (>= 1.0.110),
- librust-tinystr-0.7+alloc-dev (>= 0.7.5),
- librust-tinystr-0.7+databake-dev (>= 0.7.5),
- librust-tinystr-0.7+serde-dev (>= 0.7.5),
- librust-tinystr-0.7+zerovec-dev (>= 0.7.5),
- librust-zerovec-0.10+databake-dev (>= 0.10.2),
- librust-zerovec-0.10+serde-dev (>= 0.10.2),
- librust-zerovec-0.10+yoke-dev (>= 0.10.2)
+Depends: ${misc:Depends},
+ librust-displaydoc-0.2-dev,
+ librust-icu-locid-dev,
+ librust-icu-locid-transform-data-dev,
+ librust-icu-provider-1-dev,
+ librust-tinystr-0.7-dev,
+ librust-zerovec-0.10-dev
 Provides:
  librust-icu-locid-transform+bench-dev (= ${binary:Version}),
  librust-icu-locid-transform+compiled-data-dev (= ${binary:Version}),

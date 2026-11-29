@@ -12,42 +12,37 @@ Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/wgpu-core-dep
 Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/wgpu-core-deps-windows-linux-android
 Homepage: https://wgpu.rs/
 X-Cargo-Crate: wgpu-core-deps-windows-linux-android
-X-Cargo-Crate-Version: 28.0.0
+X-Cargo-Crate-Version: 27.0.0
 
 Package: librust-wgpu-core-deps-windows-linux-android-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-wgpu-hal-dev,
- librust-wgpu-hal-28+dx12-dev,
- librust-wgpu-hal-28+gles-dev,
- librust-wgpu-hal-28+renderdoc-dev,
- librust-wgpu-hal-28+vulkan-dev
+Depends: ${misc:Depends},
+ librust-wgpu-hal-dev
 Provides:
  librust-wgpu-core-deps-windows-linux-androiddev (= ${binary:Version}),
  librust-wgpu-core-deps-windows-linux-android+dx12-dev (= ${binary:Version}),
  librust-wgpu-core-deps-windows-linux-android+gles-dev (= ${binary:Version}),
  librust-wgpu-core-deps-windows-linux-android+renderdoc-dev (= ${binary:Version}),
  librust-wgpu-core-deps-windows-linux-android+vulkan-dev (= ${binary:Version}),
- librust-wgpu-core-deps-windows-linux-android-28-dev (= ${binary:Version}),
+ librust-wgpu-core-deps-windows-linux-android-27-dev (= ${binary:Version}),
  librust-wgpu-core-deps-windows-linux-android-dev (= ${binary:Version}),
- librust-wgpu-core-deps-windows-linux-android-28+dx12-dev (= ${binary:Version}),
- librust-wgpu-core-deps-windows-linux-android-28+gles-dev (= ${binary:Version}),
- librust-wgpu-core-deps-windows-linux-android-28+renderdoc-dev (= ${binary:Version}),
- librust-wgpu-core-deps-windows-linux-android-28+vulkan-dev (= ${binary:Version}),
- librust-wgpu-core-deps-windows-linux-android-28.0-dev (= ${binary:Version}),
+ librust-wgpu-core-deps-windows-linux-android-27+dx12-dev (= ${binary:Version}),
+ librust-wgpu-core-deps-windows-linux-android-27+gles-dev (= ${binary:Version}),
+ librust-wgpu-core-deps-windows-linux-android-27+renderdoc-dev (= ${binary:Version}),
+ librust-wgpu-core-deps-windows-linux-android-27+vulkan-dev (= ${binary:Version}),
+ librust-wgpu-core-deps-windows-linux-android-27.0-dev (= ${binary:Version}),
  librust-wgpu-core-deps-windows-linux-android-dev (= ${binary:Version}),
- librust-wgpu-core-deps-windows-linux-android-28.0+dx12-dev (= ${binary:Version}),
- librust-wgpu-core-deps-windows-linux-android-28.0+gles-dev (= ${binary:Version}),
- librust-wgpu-core-deps-windows-linux-android-28.0+renderdoc-dev (= ${binary:Version}),
- librust-wgpu-core-deps-windows-linux-android-28.0+vulkan-dev (= ${binary:Version}),
- librust-wgpu-core-deps-windows-linux-android-28.0.0-dev (= ${binary:Version}),
+ librust-wgpu-core-deps-windows-linux-android-27.0+dx12-dev (= ${binary:Version}),
+ librust-wgpu-core-deps-windows-linux-android-27.0+gles-dev (= ${binary:Version}),
+ librust-wgpu-core-deps-windows-linux-android-27.0+renderdoc-dev (= ${binary:Version}),
+ librust-wgpu-core-deps-windows-linux-android-27.0+vulkan-dev (= ${binary:Version}),
+ librust-wgpu-core-deps-windows-linux-android-27.0.0-dev (= ${binary:Version}),
  librust-wgpu-core-deps-windows-linux-android-dev (= ${binary:Version}),
- librust-wgpu-core-deps-windows-linux-android-28.0.0+dx12-dev (= ${binary:Version}),
- librust-wgpu-core-deps-windows-linux-android-28.0.0+gles-dev (= ${binary:Version}),
- librust-wgpu-core-deps-windows-linux-android-28.0.0+renderdoc-dev (= ${binary:Version}),
- librust-wgpu-core-deps-windows-linux-android-28.0.0+vulkan-dev (= ${binary:Version})
+ librust-wgpu-core-deps-windows-linux-android-27.0.0+dx12-dev (= ${binary:Version}),
+ librust-wgpu-core-deps-windows-linux-android-27.0.0+gles-dev (= ${binary:Version}),
+ librust-wgpu-core-deps-windows-linux-android-27.0.0+renderdoc-dev (= ${binary:Version}),
+ librust-wgpu-core-deps-windows-linux-android-27.0.0+vulkan-dev (= ${binary:Version})
 Breaks:
  rustc (<< 1.76~)
 Description: Feature unification helper crate for the Windows/Linux/Android platforms - Rust source code

@@ -1,0 +1,30 @@
+Source: rust-mac-notification-sys
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-log-dev <!nocheck>,
+ librust-objc2-dev <!nocheck>,
+ librust-objc2-foundation-dev <!nocheck>,
+ librust-time-dev <!nocheck>,
+ librust-uuid-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/h4llow3En/mac-notification-sys
+X-Cargo-Crate: mac-notification-sys
+X-Cargo-Crate-Version: 0.6.15
+
+Package: librust-mac-notification-sys-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-log-dev,
+ librust-objc2-dev,
+ librust-objc2-foundation-dev,
+ librust-time-dev,
+ librust-uuid-dev
+Description: Thin wrapper around macOS Notifications.
+ This package contains the Rust source code for the Debianized crate
+ "mac-notification-sys" (0.6.15).

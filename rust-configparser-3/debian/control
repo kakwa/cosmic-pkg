@@ -1,0 +1,20 @@
+Source: rust-configparser-3
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/QEDK/configparser-rs
+X-Cargo-Crate: configparser
+X-Cargo-Crate-Version: 3.3.0
+
+Package: librust-configparser-3-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}
+Description: A simple configuration parsing utility with no dependencies that allows you to parse INI and ini-style syntax. You can use this to write Rust programs which can be customized by end users easily.
+ This package contains the Rust source code for the Debianized crate
+ "configparser" (3.3.0).

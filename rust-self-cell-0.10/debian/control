@@ -1,0 +1,22 @@
+Source: rust-self-cell-0.10
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-self-cell-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/Voultapher/self_cell
+X-Cargo-Crate: self_cell
+X-Cargo-Crate-Version: 0.10.3
+
+Package: librust-self-cell-0.10-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-self-cell-dev
+Description: Safe-to-use proc-macro-free self-referential structs in stable Rust.
+ This package contains the Rust source code for the Debianized crate
+ "self_cell" (0.10.3).

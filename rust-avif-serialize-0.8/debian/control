@@ -1,0 +1,22 @@
+Source: rust-avif-serialize-0.8
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-arrayvec-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/kornelski/avif-serialize
+X-Cargo-Crate: avif-serialize
+X-Cargo-Crate-Version: 0.8.9
+
+Package: librust-avif-serialize-0.8-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-arrayvec-dev
+Description: Minimal writer for AVIF header structure (MPEG/HEIF/MIAF/ISO-BMFF)
+ This package contains the Rust source code for the Debianized crate
+ "avif-serialize" (0.8.9).

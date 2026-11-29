@@ -5,12 +5,9 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.67) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-serde-1+alloc-dev <!nocheck>,
- librust-serde-1+derive-dev <!nocheck>,
- librust-serde-1+std-dev <!nocheck>,
- librust-termcolor-1+default-dev (>= 1.0.4) <!nocheck>,
- librust-unicode-width+default-dev (<< 0.3) <!nocheck>,
- librust-unicode-width+default-dev (>= 0.1) <!nocheck>
+ librust-serde-dev <!nocheck>,
+ librust-termcolor-dev <!nocheck>,
+ librust-unicode-width-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/codespan-reporting-0.12]
@@ -22,14 +19,10 @@ X-Cargo-Crate-Version: 0.12.0
 Package: librust-codespan-reporting-0.12-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-serde-1+alloc-dev,
- librust-serde-1+derive-dev,
- librust-serde-1+std-dev,
- librust-termcolor-1+default-dev (>= 1.0.4),
- librust-unicode-width+default-dev (<< 0.3),
- librust-unicode-width+default-dev (>= 0.1)
+Depends: ${misc:Depends},
+ librust-serde-dev,
+ librust-termcolor-dev,
+ librust-unicode-width-dev
 Provides:
  librust-codespan-reporting-0-dev (= ${binary:Version}),
  librust-codespan-reporting-0+ascii-only-dev (= ${binary:Version}),

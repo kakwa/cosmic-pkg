@@ -1,0 +1,30 @@
+Source: rust-core-graphics-0.24
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-bitflags-dev <!nocheck>,
+ librust-core-foundation-0.10-dev <!nocheck>,
+ librust-core-graphics-types-0.2-dev <!nocheck>,
+ librust-foreign-types-dev <!nocheck>,
+ librust-libc-0.2-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/servo/core-foundation-rs
+X-Cargo-Crate: core-graphics
+X-Cargo-Crate-Version: 0.24.0
+
+Package: librust-core-graphics-0.24-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-bitflags-dev,
+ librust-core-foundation-0.10-dev,
+ librust-core-graphics-types-0.2-dev,
+ librust-foreign-types-dev,
+ librust-libc-0.2-dev
+Description: Bindings to Core Graphics for macOS
+ This package contains the Rust source code for the Debianized crate
+ "core-graphics" (0.24.0).

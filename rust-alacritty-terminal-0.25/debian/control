@@ -1,0 +1,54 @@
+Source: rust-alacritty-terminal-0.25
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-base64-dev <!nocheck>,
+ librust-bitflags-dev <!nocheck>,
+ librust-home-dev <!nocheck>,
+ librust-libc-0.2-dev <!nocheck>,
+ librust-log-dev <!nocheck>,
+ librust-miow-dev <!nocheck>,
+ librust-parking-lot-dev <!nocheck>,
+ librust-piper-dev <!nocheck>,
+ librust-polling-dev <!nocheck>,
+ librust-regex-automata-dev <!nocheck>,
+ librust-rustix-dev <!nocheck>,
+ librust-rustix-openpty-dev <!nocheck>,
+ librust-serde-dev <!nocheck>,
+ librust-signal-hook-0.3-dev <!nocheck>,
+ librust-unicode-width-dev <!nocheck>,
+ librust-vte-dev <!nocheck>,
+ librust-windows-sys-0.59-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/alacritty/alacritty
+X-Cargo-Crate: alacritty_terminal
+X-Cargo-Crate-Version: 0.25.1
+
+Package: librust-alacritty-terminal-0.25-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-base64-dev,
+ librust-bitflags-dev,
+ librust-home-dev,
+ librust-libc-0.2-dev,
+ librust-log-dev,
+ librust-miow-dev,
+ librust-parking-lot-dev,
+ librust-piper-dev,
+ librust-polling-dev,
+ librust-regex-automata-dev,
+ librust-rustix-dev,
+ librust-rustix-openpty-dev,
+ librust-serde-dev,
+ librust-signal-hook-0.3-dev,
+ librust-unicode-width-dev,
+ librust-vte-dev,
+ librust-windows-sys-0.59-dev
+Description: Library for writing terminal emulators
+ This package contains the Rust source code for the Debianized crate
+ "alacritty_terminal" (0.25.1).

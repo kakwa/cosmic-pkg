@@ -1,0 +1,7 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: idna_adapter
+Source: https://github.com/hsivonen/idna_adapter
+
+Files: *
+Copyright: FIXME kakwa <carpentier.pf@gmail.com>
+License: Apache-2.0 OR MIT

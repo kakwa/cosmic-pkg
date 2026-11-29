@@ -198,7 +198,12 @@ deb_chroot_ordered:
 		export TMPDIR=/tmp/; \
 		$(SUDO) $(BUILDER) --update $(COWBUILDER_UPDATE_ARGS); \
 	fi
-	
+
+	# Install apt pins into the base chroot: for package names provided by
+	# both the local repo and sid, apt must select the local (locked) version.
+	$(SUDO) install -d -m 755 $(COW_BASEPATH)/etc/apt/preferences.d
+	$(SUDO) install -m 644 $(BUILDENV_DIR)/apt-local-pins.pref $(COW_BASEPATH)/etc/apt/preferences.d/cosmic-pkg-local.pref
+
 	# Build packages sequentially, in the order given by deb.ordering:
 	# after each package, update the local repo and the chroot so that
 	# the next build can see the newly built packages

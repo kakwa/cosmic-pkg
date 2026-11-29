@@ -1,0 +1,26 @@
+Source: rust-anstyle-wincon
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-anstyle-dev <!nocheck>,
+ librust-once-cell-polyfill-dev <!nocheck>,
+ librust-windows-sys-0.61-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/rust-cli/anstyle.git
+X-Cargo-Crate: anstyle-wincon
+X-Cargo-Crate-Version: 3.0.11
+
+Package: librust-anstyle-wincon-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-anstyle-dev,
+ librust-once-cell-polyfill-dev,
+ librust-windows-sys-0.61-dev
+Description: Styling legacy Windows terminals
+ This package contains the Rust source code for the Debianized crate
+ "anstyle-wincon" (3.0.11).

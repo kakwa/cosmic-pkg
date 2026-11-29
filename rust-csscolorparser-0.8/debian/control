@@ -1,0 +1,28 @@
+Source: rust-csscolorparser-0.8
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-num-traits-dev <!nocheck>,
+ librust-phf-0.13-dev <!nocheck>,
+ librust-serde-dev <!nocheck>,
+ librust-uncased-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/mazznoer/csscolorparser-rs
+X-Cargo-Crate: csscolorparser
+X-Cargo-Crate-Version: 0.8.4
+
+Package: librust-csscolorparser-0.8-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-num-traits-dev,
+ librust-phf-0.13-dev,
+ librust-serde-dev,
+ librust-uncased-dev
+Description: CSS color parser library
+ This package contains the Rust source code for the Debianized crate
+ "csscolorparser" (0.8.4).

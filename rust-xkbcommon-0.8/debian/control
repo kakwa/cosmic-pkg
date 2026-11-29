@@ -5,9 +5,9 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-libc-0.2+default-dev (>= 0.2.148) <!nocheck>,
- librust-memmap2-0.9+default-dev <!nocheck>,
- librust-xkeysym-0.2+default-dev <!nocheck>
+ librust-libc-0.2-dev <!nocheck>,
+ librust-memmap2-dev <!nocheck>,
+ librust-xkeysym-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/xkbcommon-0.8]
@@ -19,12 +19,10 @@ X-Cargo-Crate-Version: 0.8.0
 Package: librust-xkbcommon-0.8-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-as-raw-xcb-connection-1+default-dev,
- librust-libc-0.2+default-dev (>= 0.2.148),
- librust-memmap2-0.9+default-dev,
- librust-xkeysym-0.2+default-dev
+Depends: ${misc:Depends},
+ librust-libc-0.2-dev,
+ librust-memmap2-dev,
+ librust-xkeysym-dev
 Provides:
  librust-xkbcommon-0-dev (= ${binary:Version}),
  librust-xkbcommon-0+as-raw-xcb-connection-dev (= ${binary:Version}),

@@ -5,10 +5,9 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-lazy-static-dev (>= 1.4) <!nocheck>,
- librust-lru-dev <!nocheck>,
- librust-memoize-inner-dev <!nocheck>,
- librust-memoize-inner-0.5+full-dev <!nocheck>
+ librust-lazy-static-dev <!nocheck>,
+ librust-lru-0.7-dev <!nocheck>,
+ librust-memoize-inner-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/memoize]
@@ -20,12 +19,10 @@ X-Cargo-Crate-Version: 0.5.1
 Package: librust-memoize-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-lazy-static-dev (>= 1.4),
- librust-lru-dev,
- librust-memoize-inner-dev,
- librust-memoize-inner-0.5+full-dev
+Depends: ${misc:Depends},
+ librust-lazy-static-dev,
+ librust-lru-0.7-dev,
+ librust-memoize-inner-dev
 Provides:
  librust-memoizedev (= ${binary:Version}),
  librust-memoize+full-dev (= ${binary:Version}),

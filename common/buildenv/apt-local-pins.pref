@@ -1,0 +1,30 @@
+# Cosmic-pkg local-repo version pins.
+#
+# The build chroot sees two apt repos: the local (per-run) repo built from
+# this source tree, and Debian sid.  For a few librust-* package names both
+# repos provide the name, and apt would select the HIGHER version (sid),
+# while the app Cargo.lock files require the EXACT local version.  These
+# pins force the local version, which is the one the locks need.
+#
+# Pin: version is an EXACT string match, so it must be the full deb
+# version, i.e. "<crate-version>-<release>~amk+deb15".  Keep in sync with
+# the local packages' versions.
+#
+# (toml needs no pin: local package is librust-toml-1.1-dev, sid's is
+# librust-toml-dev — different names, no conflict.)
+
+Package: librust-naga-dev
+Pin: version 27.0.3-1~amk+deb15
+Pin-Priority: 1001
+
+Package: librust-wgpu-types-dev
+Pin: version 27.0.1-1~amk+deb15
+Pin-Priority: 1001
+
+Package: librust-matchit-dev
+Pin: version 0.8.4-1~amk+deb15
+Pin-Priority: 1001
+
+Package: librust-generic-array-0.14-dev
+Pin: version 0.14.7-1~amk+deb15
+Pin-Priority: 1001

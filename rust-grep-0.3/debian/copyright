@@ -1,0 +1,7 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: grep
+Source: https://github.com/BurntSushi/ripgrep/tree/master/crates/grep
+
+Files: *
+Copyright: FIXME kakwa <carpentier.pf@gmail.com>
+License: Unlicense OR MIT

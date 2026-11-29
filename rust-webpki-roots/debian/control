@@ -1,0 +1,22 @@
+Source: rust-webpki-roots
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-rustls-pki-types-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/rustls/webpki-roots
+X-Cargo-Crate: webpki-roots
+X-Cargo-Crate-Version: 1.0.2
+
+Package: librust-webpki-roots-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-rustls-pki-types-dev
+Description: Mozilla's CA root certificates for use with webpki
+ This package contains the Rust source code for the Debianized crate
+ "webpki-roots" (1.0.2).

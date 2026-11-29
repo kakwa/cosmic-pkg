@@ -5,10 +5,11 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-clipboard-wayland-dev (>= 0.2.2) <!nocheck>,
- librust-clipboard-x11-dev (>= 0.4.2) <!nocheck>,
+ librust-clipboard-macos-dev <!nocheck>,
+ librust-clipboard-wayland-dev <!nocheck>,
+ librust-clipboard-win-dev <!nocheck>,
+ librust-clipboard-x11-dev <!nocheck>,
  librust-raw-window-handle-dev <!nocheck>,
- librust-raw-window-handle-0.6+std-dev <!nocheck>,
  librust-thiserror-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
@@ -21,12 +22,12 @@ X-Cargo-Crate-Version: 0.5.1
 Package: librust-window-clipboard-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-clipboard-wayland-dev (>= 0.2.2),
- librust-clipboard-x11-dev (>= 0.4.2),
+Depends: ${misc:Depends},
+ librust-clipboard-macos-dev,
+ librust-clipboard-wayland-dev,
+ librust-clipboard-win-dev,
+ librust-clipboard-x11-dev,
  librust-raw-window-handle-dev,
- librust-raw-window-handle-0.6+std-dev,
  librust-thiserror-dev
 Provides:
  librust-window-clipboarddev (= ${binary:Version}),

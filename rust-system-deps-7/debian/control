@@ -1,0 +1,30 @@
+Source: rust-system-deps-7
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-cfg-expr-dev <!nocheck>,
+ librust-heck-dev <!nocheck>,
+ librust-pkg-config-dev <!nocheck>,
+ librust-toml-dev <!nocheck>,
+ librust-version-compare-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/gdesmott/system-deps
+X-Cargo-Crate: system-deps
+X-Cargo-Crate-Version: 7.0.8
+
+Package: librust-system-deps-7-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-cfg-expr-dev,
+ librust-heck-dev,
+ librust-pkg-config-dev,
+ librust-toml-dev,
+ librust-version-compare-dev
+Description: Discover and configure system dependencies from declarative dependencies in Cargo.toml
+ This package contains the Rust source code for the Debianized crate
+ "system-deps" (7.0.8).

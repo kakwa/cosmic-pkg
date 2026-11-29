@@ -5,11 +5,8 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.77.2) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-accesskit-dev <!nocheck>,
- librust-accesskit-consumer-dev <!nocheck>,
- librust-atspi-common-dev <!nocheck>,
  librust-serde-dev <!nocheck>,
- librust-zvariant-5-dev (>= 5.4) <!nocheck>
+ librust-zvariant-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/accesskit-atspi-common]
@@ -21,13 +18,9 @@ X-Cargo-Crate-Version: 0.15.0
 Package: librust-accesskit-atspi-common-dev
 Architecture: any
 Multi-Arch: same
-Depends:
- ${misc:Depends},
- librust-accesskit-dev,
- librust-accesskit-consumer-dev,
- librust-atspi-common-0.13-dev,
+Depends: ${misc:Depends},
  librust-serde-dev,
- librust-zvariant-5-dev (>= 5.4)
+ librust-zvariant-dev
 Provides:
  librust-accesskit-atspi-commondev (= ${binary:Version}),
  librust-accesskit-atspi-common+simplified-api-dev (= ${binary:Version}),
