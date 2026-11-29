@@ -145,6 +145,28 @@ deb_chroot:
 		export TMPDIR=/tmp/; \
 		$(SUDO) rm -rf -- $(COW_BASEPATH); \
 		$(SUDO) $(BUILDER) --create $(COWBUILDER_CREATE_ARGS); \
+		if [ -f $(COW_BASEPATH) ]; then \
+			# cowbuilder --create leaves a tarball, but the rest of the \
+			# workflow (etc/hosts probe, pin install, cp -al COW copies, \
+			# chroot cow-shell) needs a live directory at COW_BASEPATH. \
+			$(SUDO) mv -- $(COW_BASEPATH) $(COW_BASEPATH).tgz; \
+			$(SUDO) mkdir -- $(COW_BASEPATH); \
+			$(SUDO) tar -xzf $(COW_BASEPATH).tgz -C $(COW_BASEPATH); \
+			$(SUDO) rm -f -- $(COW_BASEPATH).tgz; \
+		fi; \
+		if [ "$(BUILDER)" = "cowbuilder" ]; then \
+			# cow-shell + libcowdancer are required INSIDE the base: pbuilder \
+			# runs every chroot command via 'chroot <base> cow-shell'. A \
+			# debootstrapped base does not contain them, so install the \
+			# cowdancer tools from the host. \
+			for f in /usr/bin/cow-shell /usr/bin/cowdancer-ilistcreate \
+			         /usr/bin/cowdancer-ilistdump /usr/lib/cowdancer/libcowdancer.so; do \
+				if [ -f $$f ]; then \
+					$(SUDO) install -D -m 755 $$f $(COW_BASEPATH)$$f 2>/dev/null \
+						|| $(SUDO) install -D -m 644 $$f $(COW_BASEPATH)$$f; \
+				fi; \
+			done; \
+		fi; \
 	else \
 		export TMPDIR=/tmp/; \
 		$(SUDO) $(BUILDER) --update $(COWBUILDER_UPDATE_ARGS); \
@@ -194,6 +216,28 @@ deb_chroot_ordered:
 		export TMPDIR=/tmp/; \
 		$(SUDO) rm -rf -- $(COW_BASEPATH); \
 		$(SUDO) $(BUILDER) --create $(COWBUILDER_CREATE_ARGS); \
+		if [ -f $(COW_BASEPATH) ]; then \
+			# cowbuilder --create leaves a tarball, but the rest of the \
+			# workflow (etc/hosts probe, pin install, cp -al COW copies, \
+			# chroot cow-shell) needs a live directory at COW_BASEPATH. \
+			$(SUDO) mv -- $(COW_BASEPATH) $(COW_BASEPATH).tgz; \
+			$(SUDO) mkdir -- $(COW_BASEPATH); \
+			$(SUDO) tar -xzf $(COW_BASEPATH).tgz -C $(COW_BASEPATH); \
+			$(SUDO) rm -f -- $(COW_BASEPATH).tgz; \
+		fi; \
+		if [ "$(BUILDER)" = "cowbuilder" ]; then \
+			# cow-shell + libcowdancer are required INSIDE the base: pbuilder \
+			# runs every chroot command via 'chroot <base> cow-shell'. A \
+			# debootstrapped base does not contain them, so install the \
+			# cowdancer tools from the host. \
+			for f in /usr/bin/cow-shell /usr/bin/cowdancer-ilistcreate \
+			         /usr/bin/cowdancer-ilistdump /usr/lib/cowdancer/libcowdancer.so; do \
+				if [ -f $$f ]; then \
+					$(SUDO) install -D -m 755 $$f $(COW_BASEPATH)$$f 2>/dev/null \
+						|| $(SUDO) install -D -m 644 $$f $(COW_BASEPATH)$$f; \
+				fi; \
+			done; \
+		fi; \
 	else \
 		export TMPDIR=/tmp/; \
 		$(SUDO) $(BUILDER) --update $(COWBUILDER_UPDATE_ARGS); \
