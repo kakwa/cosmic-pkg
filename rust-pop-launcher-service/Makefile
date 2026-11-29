@@ -11,7 +11,7 @@ RELEASE = 1
 URL = https://github.com/pop-os/cosmic-launcher
 
 # URL of the upstream source archive
-URL_SRC = https://github.com/pop-os/cosmic-launcher/archive/refs/tags/epoch-1.11.0.tar.gz
+URL_SRC = https://github.com/pop-os/launcher/archive/3f35b7f02f93d262be51da62fee7a0f71c1fd54b.tar.gz
 
 # short summary of what the package provides
 SUMMARY = COSMIC launcher service - Rust source code
@@ -34,11 +34,11 @@ include buildenv/Makefile.common
 # This crate is not published on crates.io; its source is a tarball
 # built from the upstream git tree at the revision pinned by the cosmic
 # apps' Cargo.lock files.
-# {'mkey': 'epoch-1.11.0.tar.gz', 'prim': 'service', 'extra': ''}
+# {'mkey': 'launcher-3f35b7f02f93d262be51da62fee7a0f71c1fd54b.tar.gz', 'prim': 'service', 'extra': ''}
 $(SOURCE_ARCHIVE): $(SOURCE_DIR) $(CACHE) Makefile MANIFEST
-	@$(WGS) -u $(URL_SRC) -O epoch-1.11.0.tar.gz
+	@$(WGS) -u $(URL_SRC) -O launcher-3f35b7f02f93d262be51da62fee7a0f71c1fd54b.tar.gz
 	@rm -rf $(SOURCE_DIR)/.crate_extract && mkdir -p $(SOURCE_DIR)/.crate_extract
-	@tar -xzf $(CACHE_DIR)/epoch-1.11.0.tar.gz -C $(SOURCE_DIR)/.crate_extract
+	@tar -xzf $(CACHE_DIR)/launcher-3f35b7f02f93d262be51da62fee7a0f71c1fd54b.tar.gz -C $(SOURCE_DIR)/.crate_extract
 	@cp -a $(SOURCE_DIR)/.crate_extract/*/service/. $(SOURCE_DIR)/
 	@rm -rf $(SOURCE_DIR)/.crate_extract
 	@$(SOURCE_TAR_CMD)

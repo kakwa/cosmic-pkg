@@ -10,7 +10,6 @@ rust-cosmic-panel-config
 rust-cosmic-settings-daemon
 cosmic-randr
 cosmic-session
-xdg-desktop-portal-cosmic
 rust-async-process-1
 rust-cosmic-bg-config
 rust-cosmic-dbus-networkmanager
@@ -47,11 +46,11 @@ rust-winit-appkit
 rust-winit-uikit
 rust-winit-0.31
 cosmic-comp
-rust-xdg-shell-wrapper-config
 cosmic-app-library
 cosmic-store
 cosmic-workspaces-epoch
 rust-zbus-3
+xdg-desktop-portal-cosmic
 rust-hostname1-zbus
 rust-timedate-zbus
 rust-upower-dbus
