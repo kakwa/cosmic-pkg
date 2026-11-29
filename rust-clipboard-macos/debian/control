@@ -4,7 +4,7 @@ Build-Depends: debhelper-compat (= 13),
  dh-sequence-cargo
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
- libstd-rust-dev <!nocheck>
+ libstd-rust-dev <!nocheck>,
  librust-objc-dev <!nocheck>,
  librust-objc-foundation-dev <!nocheck>,
  librust-objc-id-dev <!nocheck>
