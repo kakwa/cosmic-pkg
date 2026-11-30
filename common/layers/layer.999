@@ -40,8 +40,6 @@ rust-compio
 rust-compio-driver
 rust-compio-fs
 rust-compio-runtime
-rust-core-graphics
-rust-core-graphics-types
 rust-cosmic-applets-config
 rust-cosmic-bg-config
 rust-cosmic-comp-config
@@ -111,17 +109,13 @@ rust-objc2-core-data
 rust-objc2-core-graphics
 rust-objc2-core-image
 rust-objc2-core-location
-rust-objc2-core-services
 rust-objc2-core-text
 rust-objc2-core-video
-rust-objc2-foundation
-rust-objc2-io-kit
 rust-objc2-io-surface
 rust-objc2-link-presentation
 rust-objc2-metal
 rust-objc2-open-directory
 rust-objc2-quartz-core
-rust-objc2-security
 rust-objc2-symbols
 rust-objc2-ui-kit
 rust-objc2-uniform-type-identifiers
@@ -148,7 +142,6 @@ rust-upower-dbus
 rust-window-clipboard
 rust-winit-android
 rust-winit-appkit
-rust-winit-orbital
 rust-winit-uikit
 rust-zbus-systemd
 xdg-desktop-portal-cosmic
