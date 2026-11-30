@@ -11,3 +11,7 @@
 # needed for that and is skipped here.
 override_dh_auto_test:
 	true
+
+override_dh_auto_configure:
+	debian/dh_cargo_depin
+	dh_auto_configure --buildsystem=cargo

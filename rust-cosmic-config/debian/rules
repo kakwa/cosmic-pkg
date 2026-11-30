@@ -10,6 +10,7 @@ override_dh_auto_clean:
 	dh_auto_clean --buildsystem=cargo -N$(DERIVE_PKG)
 
 override_dh_auto_configure:
+	debian/dh_cargo_depin
 	dh_auto_configure --buildsystem=cargo -N$(DERIVE_PKG)
 
 override_dh_auto_build:

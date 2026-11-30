@@ -1,0 +1,213 @@
+#!/usr/bin/perl
+
+=head1 NAME
+
+dh_cargo_depin - remove Cargo.lock and strip version pinning from Cargo.toml
+
+=cut
+
+use strict;
+use warnings;
+
+use FindBin ();
+use lib $FindBin::RealBin, "$FindBin::RealBin/../lib", "$FindBin::RealBin/lib";
+
+use Dh::CargoDepin;
+use Debian::Debhelper::Dh_Lib;
+
+our $VERSION = '1.1';
+
+=head1 SYNOPSIS
+
+B<dh_cargo_depin> [S<I<debhelper options>>] [B<--cargo-toml=>I<file>] [B<--lock-file=>I<file>] [B<--no-lock>] [B<--no-toml>] [B<--directory=>I<dir>]
+
+=head1 DESCRIPTION
+
+B<dh_cargo_depin> is a debhelper program that "de-pins" Rust crate
+dependencies so a Debian build can resolve them against packaged crates
+instead of upstream's pinned versions.  It is typically called early,
+before C<dh_auto_configure>, e.g.:
+
+    override_dh_auto_configure:
+        debian/dh_cargo_depin
+        dh_auto_configure
+
+Two actions are performed:
+
+=over 4
+
+=item *
+
+B<Remove Cargo.lock>.  The lock file recording upstream's pinned
+dependency graph is deleted so C<cargo> re-resolves versions against
+whatever crates are available in the build environment.
+
+=item *
+
+B<Remove version requirements from Cargo.toml>.  Every dependency
+version requirement is stripped from the manifest.  A dependency given
+as a bare string (C<name = "1.2.3">) is rewritten as C<name = "*">.
+Inside dependency tables (C<name = { version = "1.2", ... }> and
+C<[dependencies.name] version = "1.2">) the C<version> key is removed,
+including its dotted form C<name.version = "1.2">.  Because C<cargo>
+requires every dependency to name a source, C<version = "*"> (match any
+version) is added back when no other source (C<path>, C<git>,
+C<workspace>, ...) remains.  Dependencies pulled from C<path> or
+C<git>, workspace-inherited dependencies, features, C<optional>,
+C<default-features>, C<package>, C<registry>, C<target>, C<build>,
+C<dev-> and C<build->dependency sections, and C<[target.*]> sections
+are preserved.
+
+=back
+
+The manifest is re-serialised from a parsed data structure (see
+L<Dh::CargoDepin>), so the written file is normalised: comments are
+dropped, keys are sorted and inline tables become their own tables.
+The result is semantically equivalent TOML.
+
+The package's own C<[package] version> is B<not> touched.  Only the
+following dependency sections are rewritten: C<[dependencies]>,
+C<[dev-dependencies]>, C<[build-dependencies]>, their C<[target.*]>
+variants, C<[workspace.dependencies]>, and C<[dependencies.name]>-style
+subtables.  C<[patch.*]> and C<[replace]> are left alone.
+
+=head1 OPTIONS
+
+=over 4
+
+=item B<--cargo-toml=>I<file>
+
+Path to the Cargo manifest to de-pin.  Defaults to F<Cargo.toml> in the
+source root.  May be given multiple times.  (I<debhelper options> are
+accepted as usual.)
+
+=item B<--lock-file=>I<file>
+
+Path to the lock file to remove.  Defaults to F<Cargo.lock> in the
+source root.  May be given multiple times.  With B<--no-lock> no lock
+file is removed.  (B<--lock> re-enables.)
+
+=item B<--no-lock>, B<--no-toml>
+
+Skip removing C<Cargo.lock>, or skip rewriting C<Cargo.toml>,
+respectively.  (B<--lock> / B<--toml> re-enable the default behaviour.)
+
+=item B<--directory=>I<dir>, B<-C>I<dir>
+
+Change to I<dir> before doing anything.
+
+=back
+
+Honours the usual debhelper options such as B<-v>/B<--verbose>,
+B<--no-act> (print what would be done, change nothing) and
+C<DH_NO_ACT>.  C<Cargo.lock> and manifest paths are taken relative to
+the source root (after B<--directory>).
+
+=head1 DEPENDENCIES
+
+L<TOML::Parser> (Debian package F<libtoml-parser-perl>, which depends on
+F<libtoml-perl>), L<Debian::Debhelper::Dh_Lib> (Debian package
+F<libdebhelper-perl>).
+
+=head1 SEE ALSO
+
+L<debhelper(7)>, L<dh(1)>, L<dh-cargo(1)>, L<Dh::CargoDepin(3)>
+
+=cut
+
+# ---------------------------------------------------------------------------
+# Options
+# ---------------------------------------------------------------------------
+
+my $no_lock = 0;
+my $no_toml = 0;
+my @manifests;
+my @lock_files;
+my $directory;
+
+init(
+    options => {
+        'no-lock!'    => \$no_lock,
+        'no-toml!'    => \$no_toml,
+        'cargo-toml=s@' => \@manifests,
+        'lock-file=s@'  => \@lock_files,
+        'directory=s'   => \$directory,
+        'C=s'           => \$directory,
+    },
+);
+
+if (defined $directory && length $directory) {
+    chdir($directory) or error("cannot chdir to $directory: $!");
+}
+
+@manifests  = ('Cargo.toml') unless @manifests;
+@lock_files = ('Cargo.lock') unless @lock_files;
+
+# Expand any Cargo workspace root into its member manifests.
+my @expanded;
+for my $m (@manifests) { push @expanded, Dh::CargoDepin::workspace_manifests($m); }
+{
+    my %seen;
+    @manifests = grep { !$seen{$_}++ } @expanded;
+}
+
+my $no_act = $dh{NO_ACT} ? 1 : 0;
+
+# ---------------------------------------------------------------------------
+# Remove Cargo.lock
+# ---------------------------------------------------------------------------
+
+if (!$no_lock) {
+    for my $lock (@lock_files) {
+        next unless defined $lock && length $lock;
+        if (-e $lock || -l $lock) {
+            verbose_print("removing $lock");
+            if (!$no_act) {
+                unlink($lock) or error("cannot remove $lock: $!");
+            }
+        }
+        else {
+            verbose_print("$lock does not exist, nothing to remove");
+        }
+    }
+}
+
+# ---------------------------------------------------------------------------
+# De-pin Cargo.toml
+# ---------------------------------------------------------------------------
+
+if (!$no_toml) {
+    for my $manifest (@manifests) {
+        next unless defined $manifest && length $manifest;
+        if (!-e $manifest) {
+            warning("$manifest does not exist, skipping");
+            next;
+        }
+
+        open(my $in, '<', $manifest) or error("cannot open $manifest: $!");
+        my $orig = do { local $/; <$in> };
+        close($in);
+        $orig = '' unless defined $orig;
+
+        my $new;
+        eval {
+            $new = Dh::CargoDepin::depin_toml($orig);
+            1;
+        } or error("cannot de-pin $manifest: $@");
+
+        if ($new ne $orig) {
+            verbose_print("removing version pinning from $manifest");
+            if (!$no_act) {
+                open(my $out, '>', $manifest)
+                    or error("cannot write $manifest: $!");
+                print {$out} $new or error("cannot write $manifest: $!");
+                close($out) or error("cannot close $manifest: $!");
+            }
+        }
+        else {
+            verbose_print("no version pinning found in $manifest");
+        }
+    }
+}
+
+exit 0;

@@ -1,7 +1,0 @@
-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: freedesktop_entry_parser
-Source: https://git.sr.ht/~zethra/freedesktop_entry_parser
-
-Files: *
-Copyright: FIXME kakwa <carpentier.pf@gmail.com>
-License: MPL-2.0

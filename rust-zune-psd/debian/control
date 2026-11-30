@@ -1,6 +1,9 @@
 Source: rust-zune-psd
 Section: rust
-Build-Depends: debhelper-compat (= 13),
+Build-Depends: libdebhelper-perl,
+ libtoml-parser-perl,
+ libtoml-perl,
+ debhelper-compat (= 13),
  dh-sequence-cargo
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.70.0) <!nocheck>,
