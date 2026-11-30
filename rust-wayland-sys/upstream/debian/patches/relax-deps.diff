@@ -1,0 +1,14 @@
+Description: Relax memoffset for Debian
+Forwarded: not-needed
+---
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -70,7 +70,7 @@
+ optional = true
+ 
+ [dependencies.memoffset]
+-version = "0.9"
++version = ">= 0.8, < 1.0"
+ optional = true
+ 
+ [dependencies.once_cell]

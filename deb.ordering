@@ -1,3 +1,11 @@
+rust-jiff
+rust-wayland-sys
+rust-wayland-backend
+rust-softbuffer
+rust-winit
+rust-notify
+rust-libheif-rs
+rust-udev-0.2
 rust-clipboard-macos
 rust-window-clipboard
 rust-compio

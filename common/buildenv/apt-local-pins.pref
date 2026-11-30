@@ -38,3 +38,43 @@ Pin-Priority: 1001
 Package: librust-tonic-dev
 Pin: version 0.14.5+dfsg-5
 Pin-Priority: 1001
+
+# The sid debs of these 6 crates ship feature-stripped trees (Cargo.toml
+# features emptied) that the app cargo graphs cannot resolve against.  The
+# local debs (rust-<crate>, version <crate-ver>-1~amk+deb15) carry the
+# Debian-patched trees with the full upstream feature set restored.  Same
+# Package: name AND crate version as sid, local version sorts LOWER
+# (~amk < empty), so pin the local version.
+Package: librust-wayland-sys-dev
+Pin: version 0.31.11-1~amk+deb15
+Pin-Priority: 1001
+
+Package: librust-wayland-backend-dev
+Pin: version 0.3.17-1~amk+deb15
+Pin-Priority: 1001
+
+Package: librust-softbuffer-dev
+Pin: version 0.4.8-1~amk+deb15
+Pin-Priority: 1001
+
+Package: librust-winit-dev
+Pin: version 0.30.9-1~amk+deb15
+Pin-Priority: 1001
+
+Package: librust-notify-dev
+Pin: version 8.2.2-1~amk+deb15
+Pin-Priority: 1001
+
+Package: librust-libheif-rs-dev
+Pin: version 2.7.0-1~amk+deb15
+Pin-Priority: 1001
+
+# sid replaced the jiff family with 1.0.x (librust-jiff-dev 1.0.3-1,
+# librust-jiff-core-dev 1.0.2-1, ...) and dropped the 0.2.43 debs, but sid's
+# librust-zip-dev 9.4.1+ds-1 still Depends: librust-jiff-0.2+default-dev
+# (>= 0.2.4) — unresolvable without the local 0.2.43 deb, which provides the
+# old 0.2 virtuals.  Pin the local version so bare librust-jiff-dev BDAs
+# (e.g. the local jiff-icu deb, app locks requiring jiff 0.2.43) also get it.
+Package: librust-jiff-dev
+Pin: version 0.2.43-1~amk+deb15
+Pin-Priority: 1001

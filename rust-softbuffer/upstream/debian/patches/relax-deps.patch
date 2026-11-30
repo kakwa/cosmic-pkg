@@ -1,0 +1,301 @@
+diff --git a/Cargo.toml b/Cargo.toml
+index 9f02005..c444953 100644
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -58,7 +58,7 @@ default = [
+     "x11",
+     "x11-dlopen",
+     "wayland",
+-    "wayland-dlopen",
++#    "wayland-dlopen",
+ ]
+ kms = [
+     "bytemuck",
+@@ -73,7 +73,7 @@ wayland = [
+     "rustix",
+     "fastrand",
+ ]
+-wayland-dlopen = ["wayland-sys/dlopen"]
++#wayland-dlopen = ["wayland-sys/dlopen"]
+ x11 = [
+     "as-raw-xcb-connection",
+     "bytemuck",
+@@ -91,10 +91,10 @@ x11-dlopen = [
+ name = "softbuffer"
+ path = "src/lib.rs"
+ 
+-[[bench]]
+-name = "buffer_mut"
+-path = "benches/buffer_mut.rs"
+-harness = false
++#[[bench]]
++#name = "buffer_mut"
++#path = "benches/buffer_mut.rs"
++#harness = false
+ 
+ [dependencies.raw_window_handle]
+ version = "0.6"
+@@ -109,14 +109,14 @@ default-features = false
+ version = "1.0.12"
+ 
+ [dev-dependencies.criterion]
+-version = "0.8.1"
++version = "0.5"
+ features = ["cargo_bench_support"]
+ default-features = false
+ 
+ [dev-dependencies.image]
+ version = "0.25.0"
+ features = ["jpeg"]
+-default-features = false
++#default-features = false
+ 
+ [dev-dependencies.web-time]
+ version = "1.0.0"
+@@ -133,7 +133,7 @@ version = "1.12.3"
+ optional = true
+ 
+ [target.'cfg(not(any(target_os = "android", target_vendor = "apple", target_os = "redox", target_family = "wasm", target_os = "windows")))'.dependencies.drm]
+-version = "0.14.1"
++version = "0.15"
+ optional = true
+ default-features = false
+ 
+@@ -186,7 +186,7 @@ version = "1.0.1"
+ features = ["event"]
+ 
+ [target.'cfg(not(target_family = "wasm"))'.dev-dependencies.rayon]
+-version = "1.5.1"
++version = "1"
+ 
+ [target.'cfg(target_family = "wasm")'.dependencies.js-sys]
+ version = "0.3.63"
+@@ -210,73 +210,73 @@ features = [
+ [target.'cfg(target_family = "wasm")'.dev-dependencies.wasm-bindgen-test]
+ version = "0.3"
+ 
+-[target.'cfg(target_os = "android")'.dependencies.bytemuck]
+-version = "1.12.3"
+-
+-[target.'cfg(target_os = "android")'.dependencies.ndk]
+-version = "0.9.0"
+-
+-[target.'cfg(target_os = "android")'.dev-dependencies.android-activity]
+-version = "0.6"
+-
+-[target.'cfg(target_os = "android")'.dev-dependencies.winit]
+-version = "0.30.0"
+-features = ["android-native-activity"]
+-
+-[target.'cfg(target_os = "redox")'.dependencies.redox_syscall]
+-version = "0.5"
+-
+-[target.'cfg(target_os = "windows")'.dependencies.windows-sys]
+-version = "0.61.2"
+-features = [
+-    "Win32_Graphics_Gdi",
+-    "Win32_UI_Shell",
+-    "Win32_UI_WindowsAndMessaging",
+-    "Win32_Foundation",
+-]
+-
+-[target.'cfg(target_vendor = "apple")'.dependencies.objc2]
+-version = "0.6.0"
+-
+-[target.'cfg(target_vendor = "apple")'.dependencies.objc2-core-foundation]
+-version = "0.3.2"
+-features = [
+-    "std",
+-    "CFCGTypes",
+-]
+-default-features = false
+-
+-[target.'cfg(target_vendor = "apple")'.dependencies.objc2-core-graphics]
+-version = "0.3.2"
+-features = [
+-    "std",
+-    "objc2",
+-    "CGColorSpace",
+-    "CGDataProvider",
+-    "CGImage",
+-]
+-default-features = false
+-
+-[target.'cfg(target_vendor = "apple")'.dependencies.objc2-foundation]
+-version = "0.3.2"
+-features = [
+-    "std",
+-    "objc2-core-foundation",
+-    "NSDictionary",
+-    "NSGeometry",
+-    "NSKeyValueObserving",
+-    "NSString",
+-    "NSThread",
+-    "NSValue",
+-]
+-default-features = false
+-
+-[target.'cfg(target_vendor = "apple")'.dependencies.objc2-quartz-core]
+-version = "0.3.2"
+-features = [
+-    "std",
+-    "objc2-core-foundation",
+-    "CALayer",
+-    "CATransaction",
+-]
+-default-features = false
++#[target.'cfg(target_os = "android")'.dependencies.bytemuck]
++#version = "1.12.3"
++
++#[target.'cfg(target_os = "android")'.dependencies.ndk]
++#version = "0.9.0"
++
++#[target.'cfg(target_os = "android")'.dev-dependencies.android-activity]
++#version = "0.6"
++
++#[target.'cfg(target_os = "android")'.dev-dependencies.winit]
++#version = "0.30.0"
++#features = ["android-native-activity"]
++
++#[target.'cfg(target_os = "redox")'.dependencies.redox_syscall]
++#version = "0.5"
++
++#[target.'cfg(target_os = "windows")'.dependencies.windows-sys]
++#version = "0.61.2"
++#features = [
++#    "Win32_Graphics_Gdi",
++#    "Win32_UI_Shell",
++#    "Win32_UI_WindowsAndMessaging",
++#    "Win32_Foundation",
++#]
++
++#[target.'cfg(target_vendor = "apple")'.dependencies.objc2]
++#version = "0.6.0"
++
++#[target.'cfg(target_vendor = "apple")'.dependencies.objc2-core-foundation]
++#version = "0.3.2"
++#features = [
++#    "std",
++#    "CFCGTypes",
++#]
++#default-features = false
++
++#[target.'cfg(target_vendor = "apple")'.dependencies.objc2-core-graphics]
++#version = "0.3.2"
++#features = [
++#    "std",
++#    "objc2",
++#    "CGColorSpace",
++#    "CGDataProvider",
++#    "CGImage",
++#]
++#default-features = false
++
++#[target.'cfg(target_vendor = "apple")'.dependencies.objc2-foundation]
++#version = "0.3.2"
++#features = [
++#    "std",
++#    "objc2-core-foundation",
++#    "NSDictionary",
++#    "NSGeometry",
++#    "NSKeyValueObserving",
++#    "NSString",
++#    "NSThread",
++#    "NSValue",
++#]
++#default-features = false
++
++#[target.'cfg(target_vendor = "apple")'.dependencies.objc2-quartz-core]
++#version = "0.3.2"
++#features = [
++#    "std",
++#    "objc2-core-foundation",
++#    "CALayer",
++#    "CATransaction",
++#]
++#default-features = false
+diff --git a/README.md b/README.md
+index 85faaae..b039e7d 100644
+--- a/README.md
++++ b/README.md
+@@ -67,7 +67,7 @@ To run the Android-specific example on an Android phone: `cargo apk r --example
+ 
+ ## Example
+ 
+-```rust,no_run
++```ignore
+ use std::num::NonZeroU32;
+ use std::rc::Rc;
+ use winit::event::{Event, WindowEvent};
+diff --git a/benches/buffer_mut.rs b/benches/buffer_mut.rs
+deleted file mode 100644
+index e383102..0000000
+--- a/benches/buffer_mut.rs
++++ /dev/null
+@@ -1,66 +0,0 @@
+-#![allow(deprecated)] // TODO
+-
+-use criterion::{criterion_group, criterion_main, Criterion};
+-
+-fn buffer_mut(c: &mut Criterion) {
+-    #[cfg(target_family = "wasm")]
+-    {
+-        // Do nothing.
+-        let _ = c;
+-    }
+-
+-    #[cfg(not(target_family = "wasm"))]
+-    {
+-        use criterion::black_box;
+-        use softbuffer::{Context, Surface};
+-        use std::num::NonZeroU32;
+-        use winit::event_loop::ControlFlow;
+-        use winit::platform::run_on_demand::EventLoopExtRunOnDemand;
+-
+-        let mut evl = winit::event_loop::EventLoop::new().unwrap();
+-        let context = Context::new(evl.owned_display_handle()).unwrap();
+-        let window = evl
+-            .create_window(winit::window::Window::default_attributes().with_visible(false))
+-            .unwrap();
+-
+-        evl.run_on_demand(move |ev, elwt| {
+-            elwt.set_control_flow(ControlFlow::Poll);
+-
+-            if let winit::event::Event::AboutToWait = ev {
+-                elwt.exit();
+-
+-                let mut surface = Surface::new(&context, &window).unwrap();
+-
+-                let size = window.inner_size();
+-                surface
+-                    .resize(
+-                        NonZeroU32::new(size.width).unwrap(),
+-                        NonZeroU32::new(size.height).unwrap(),
+-                    )
+-                    .unwrap();
+-
+-                c.bench_function("buffer_mut()", |b| {
+-                    b.iter(|| {
+-                        for _ in 0..500 {
+-                            black_box(surface.buffer_mut().unwrap());
+-                        }
+-                    });
+-                });
+-
+-                c.bench_function("pixels_mut()", |b| {
+-                    let mut buffer = surface.buffer_mut().unwrap();
+-                    b.iter(|| {
+-                        for _ in 0..500 {
+-                            let x: &mut [u32] = &mut buffer;
+-                            black_box(x);
+-                        }
+-                    });
+-                });
+-            }
+-        })
+-        .unwrap();
+-    }
+-}
+-
+-criterion_group!(benches, buffer_mut);
+-criterion_main!(benches);

@@ -1,0 +1,70 @@
+Source: rust-wayland-backend
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-cc-dev <!nocheck>,
+ librust-downcast-rs-dev <!nocheck>,
+ librust-log-dev <!nocheck>,
+ librust-raw-window-handle-dev <!nocheck>,
+ librust-rustix-dev <!nocheck>,
+ librust-scoped-tls-dev <!nocheck>,
+ librust-smallvec-dev <!nocheck>,
+ librust-wayland-sys-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/smithay/wayland-rs
+X-Cargo-Crate: wayland-backend
+X-Cargo-Crate-Version: 0.3.17
+
+Package: librust-wayland-backend-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-cc-dev,
+ librust-downcast-rs-dev,
+ librust-log-dev,
+ librust-raw-window-handle-dev,
+ librust-rustix-dev,
+ librust-scoped-tls-dev,
+ librust-smallvec-dev,
+ librust-wayland-sys-dev
+Provides: librust-wayland-backend+client-system-dev (= ${binary:Version}),
+ librust-wayland-backend+default-dev (= ${binary:Version}),
+ librust-wayland-backend+libwayland-client-1-23-dev (= ${binary:Version}),
+ librust-wayland-backend+libwayland-server-1-22-dev (= ${binary:Version}),
+ librust-wayland-backend+libwayland-server-1-23-dev (= ${binary:Version}),
+ librust-wayland-backend+log-dev (= ${binary:Version}),
+ librust-wayland-backend+rwh-06-dev (= ${binary:Version}),
+ librust-wayland-backend+server-system-dev (= ${binary:Version}),
+ librust-wayland-backend-0+client-system-dev (= ${binary:Version}),
+ librust-wayland-backend-0+default-dev (= ${binary:Version}),
+ librust-wayland-backend-0+libwayland-client-1-23-dev (= ${binary:Version}),
+ librust-wayland-backend-0+libwayland-server-1-22-dev (= ${binary:Version}),
+ librust-wayland-backend-0+libwayland-server-1-23-dev (= ${binary:Version}),
+ librust-wayland-backend-0+log-dev (= ${binary:Version}),
+ librust-wayland-backend-0+rwh-06-dev (= ${binary:Version}),
+ librust-wayland-backend-0+server-system-dev (= ${binary:Version}),
+ librust-wayland-backend-0-dev (= ${binary:Version}),
+ librust-wayland-backend-0.3+client-system-dev (= ${binary:Version}),
+ librust-wayland-backend-0.3+default-dev (= ${binary:Version}),
+ librust-wayland-backend-0.3+libwayland-client-1-23-dev (= ${binary:Version}),
+ librust-wayland-backend-0.3+libwayland-server-1-22-dev (= ${binary:Version}),
+ librust-wayland-backend-0.3+libwayland-server-1-23-dev (= ${binary:Version}),
+ librust-wayland-backend-0.3+log-dev (= ${binary:Version}),
+ librust-wayland-backend-0.3+rwh-06-dev (= ${binary:Version}),
+ librust-wayland-backend-0.3+server-system-dev (= ${binary:Version}),
+ librust-wayland-backend-0.3-dev (= ${binary:Version}),
+ librust-wayland-backend-0.3.17+client-system-dev (= ${binary:Version}),
+ librust-wayland-backend-0.3.17+default-dev (= ${binary:Version}),
+ librust-wayland-backend-0.3.17+libwayland-client-1-23-dev (= ${binary:Version}),
+ librust-wayland-backend-0.3.17+libwayland-server-1-22-dev (= ${binary:Version}),
+ librust-wayland-backend-0.3.17+libwayland-server-1-23-dev (= ${binary:Version}),
+ librust-wayland-backend-0.3.17+log-dev (= ${binary:Version}),
+ librust-wayland-backend-0.3.17+rwh-06-dev (= ${binary:Version}),
+ librust-wayland-backend-0.3.17+server-system-dev (= ${binary:Version}),
+ librust-wayland-backend-0.3.17-dev (= ${binary:Version})
+Description: Low-level bindings to the Wayland protocol
+ Source code for Debianized Rust crate "wayland-backend"

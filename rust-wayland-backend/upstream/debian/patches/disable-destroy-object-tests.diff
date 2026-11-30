@@ -1,0 +1,14 @@
+Description: Disable destroy_object tests (need generated interfaces)
+Forwarded: not-needed
+---
+--- a/src/test/mod.rs
++++ b/src/test/mod.rs
+@@ -55,7 +55,7 @@
+     );
+ } */
+ 
+-mod destroy_object;
++// mod destroy_object;
+ mod destructors;
+ mod many_args;
+ mod object_args;

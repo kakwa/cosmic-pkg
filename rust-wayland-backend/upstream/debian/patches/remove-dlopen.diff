@@ -1,0 +1,19 @@
+Description: Drop dlopen feature to force dynamic linking of libwayland
+ Propagates wayland-sys's dlopen feature, which loads libwayland at
+ runtime via dlib. Drop it so the crate links against system
+ libwayland with normal ELF NEEDED deps (shlibs/symbols, multiarch).
+ Matches the policy used for rust-wayland-sys.
+Forwarded: not-needed
+---
+
+diff -Nru base/Cargo.toml work/Cargo.toml
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -44,7 +44,6 @@
+     "wayland-sys/client",
+     "dep:scoped-tls",
+ ]
+-dlopen = ["wayland-sys/dlopen"]
+ libwayland_client_1_23 = ["wayland-sys/libwayland_client_1_23"]
+ libwayland_server_1_22 = ["wayland-sys/libwayland_server_1_22"]
+ libwayland_server_1_23 = [

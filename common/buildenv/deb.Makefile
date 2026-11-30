@@ -154,6 +154,11 @@ $(BUILD_DIR)/pkg_built.deb.$(DIST): $(DEB_PREPARE) | $(DIRECTORIES) $(INDIVIDUAL
 
 # Build Debian packages in a clean chroot environment (cowbuilder/pbuilder)
 $(BUILD_DIR)/pkg_built_chroot.deb.$(DIST): $(DEB_PREPARE) | $(DIRECTORIES) $(INDIVIDUAL_DEB_LOCAL_REPO_PATH)/Packages
+	@tar -xf $(DEB_ARCHIVE) -C $(BUILD_DIR)/deb.$(DIST)
+	@cd $(BUILD_DIR)/deb.$(DIST)/$(PKGNAME)-$(VERSION) && \
+	if ls debian/patches/*.patch >/dev/null 2>&1; then \
+		rm -rf .pc; QUILT_PATCHES=debian/patches quilt push -a; \
+	fi
 	@cd $(BUILD_DIR)/deb.$(DIST)/$(PKGNAME)-$(VERSION) && dpkg-source -b ./
 	@$(SUDO) mkdir -p $(COW_DIR)/aptcache/
 	

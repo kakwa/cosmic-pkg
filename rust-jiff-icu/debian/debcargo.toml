@@ -1,7 +1,8 @@
 semver_suffix = false
-# ICU4X 2.x crates (icu_calendar, icu_time, icu_locale_core, icu_provider,
-# tinystr 0.8, zerovec 0.11, potential_utf, databake 0.2, litemap 0.8)
-# are not available in the sid chroot, and no downstream package in this
-# tree consumes jiff-icu (libcosmic and mpris2-zbus only need librust-jiff-dev).
-# Disable building the crate; the source package is kept for provenance.
-disable = true
+# jiff-icu is consumed by cosmic-files / cosmic-greeter (jiff "icu4x" feature)
+# whose Build-Depends include librust-jiff-icu-dev. Its ICU4X 2.x runtime deps
+# (icu_calendar, icu_time, icu_locale_core, icu_provider, tinystr 0.8,
+# zerovec 0.11, potential_utf, writeable, litemap 0.8) are provided by this
+# tree's own local repo (librust-icu-*-2-dev, librust-tinystr-0.8-dev, ...).
+# Build the crate so the source lands in /usr/share/cargo/registry.
+disable = false

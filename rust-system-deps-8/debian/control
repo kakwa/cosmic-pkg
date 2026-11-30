@@ -8,8 +8,16 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  librust-cfg-expr-dev <!nocheck>,
  librust-heck-dev <!nocheck>,
  librust-pkg-config-dev <!nocheck>,
+ librust-serde-spanned-1-dev <!nocheck>,
+ librust-serde-spanned-dev <!nocheck>,
+ librust-toml-1.1-dev <!nocheck>,
+ librust-toml-datetime-1-dev <!nocheck>,
+ librust-toml-datetime-dev <!nocheck>,
  librust-toml-dev <!nocheck>,
- librust-version-compare-dev <!nocheck>
+ librust-toml-parser-dev <!nocheck>,
+ librust-version-compare-dev <!nocheck>,
+ librust-which-dev <!nocheck>,
+ librust-winnow-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Homepage: https://github.com/gdesmott/system-deps

@@ -1,0 +1,4 @@
+auto/auto-remove-targets.patch
+auto/auto-remove-features.patch
+relax-dep.patch
+disable-failing-tests.patch

@@ -1,0 +1,192 @@
+Description: Debian packaging patch disable-tests-missing-testdata.diff
+Forwarded: not-needed
+---
+diff -Nru base/src/test/destructors.rs work/src/test/destructors.rs
+--- a/src/test/destructors.rs
++++ b/src/test/destructors.rs
+@@ -74,7 +74,7 @@
+ impl_client_objectdata!(client_rs);
+ impl_client_objectdata!(client_sys);
+ 
+-expand_test!(destructor_request, {
++/* expand_test!(destructor_request, {
+     let (tx, rx) = std::os::unix::net::UnixStream::pair().unwrap();
+     let mut server = server_backend::Backend::new().unwrap();
+     let _client_id = server.handle().insert_client(rx, Arc::new(())).unwrap();
+@@ -188,7 +188,7 @@
+     server.flush(None).unwrap();
+ 
+     assert!(server_data.0.load(Ordering::Acquire));
+-});
++}); */
+ 
+ struct ServerClientData(AtomicBool);
+ 
+diff -Nru base/src/test/many_args.rs work/src/test/many_args.rs
+--- a/src/test/many_args.rs
++++ b/src/test/many_args.rs
+@@ -122,7 +122,7 @@
+ clientdata_impls!(client_rs);
+ clientdata_impls!(client_sys);
+ 
+-// create a global and send the many_args method
++/* // create a global and send the many_args method
+ expand_test!(many_args, {
+     let (tx, rx) = std::os::unix::net::UnixStream::pair().unwrap();
+     let mut server = server_backend::Backend::new().unwrap();
+@@ -196,4 +196,4 @@
+     server.dispatch_all_clients(&mut ()).unwrap();
+ 
+     assert!(server_data.0.load(Ordering::SeqCst));
+-});
++});*/
+diff -Nru base/src/test/mod.rs work/src/test/mod.rs
+--- a/src/test/mod.rs
++++ b/src/test/mod.rs
+@@ -48,12 +48,12 @@
+     };
+ }
+ 
+-mod interfaces {
++/* mod interfaces {
+     use crate as wayland_backend;
+     wayland_scanner::generate_interfaces!(
+         "../wayland-scanner/tests/scanner_assets/test-protocol.xml"
+     );
+-}
++} */
+ 
+ mod destroy_object;
+ mod destructors;
+diff -Nru base/src/test/object_args.rs work/src/test/object_args.rs
+--- a/src/test/object_args.rs
++++ b/src/test/object_args.rs
+@@ -9,7 +9,7 @@
+ 
+ struct ServerData(AtomicBool);
+ 
+-macro_rules! impl_server_objectdata {
++/* macro_rules! impl_server_objectdata {
+     ($server_backend:tt) => {
+         impl $server_backend::ObjectData<()> for ServerData {
+             fn request(
+@@ -94,7 +94,7 @@
+ }
+ 
+ impl_server_objectdata!(server_rs);
+-impl_server_objectdata!(server_sys);
++impl_server_objectdata!(server_sys);*/
+ 
+ struct ClientData(AtomicBool);
+ 
+@@ -126,7 +126,7 @@
+ impl_client_objectdata!(client_sys);
+ 
+ // create a global and create objects
+-expand_test!(create_objects, {
++/* expand_test!(create_objects, {
+     let (tx, rx) = std::os::unix::net::UnixStream::pair().unwrap();
+     let mut server = server_backend::Backend::new().unwrap();
+     let _client_id = server.handle().insert_client(rx, Arc::new(())).unwrap();
+@@ -487,4 +487,4 @@
+     client.prepare_read().unwrap().read().unwrap();
+ 
+     assert!(server_data.0.load(Ordering::SeqCst));
+-});
++}); */
+diff -Nru base/src/test/protocol_error.rs work/src/test/protocol_error.rs
+--- a/src/test/protocol_error.rs
++++ b/src/test/protocol_error.rs
+@@ -40,7 +40,7 @@
+     }
+ }
+ 
+-expand_test!(protocol_error, {
++/* expand_test!(protocol_error, {
+     let (tx, rx) = std::os::unix::net::UnixStream::pair().unwrap();
+     let mut server = server_backend::Backend::new().unwrap();
+     let _client_id = server.handle().insert_client(rx, Arc::new(())).unwrap();
+@@ -110,7 +110,7 @@
+         }
+         _ => panic!("Bad ret: {ret:?}"),
+     }
+-});
++}); */
+ 
+ expand_test!(client_wrong_id, {
+     let (tx, rx) = std::os::unix::net::UnixStream::pair().unwrap();
+@@ -258,7 +258,7 @@
+     }
+ }
+ 
+-expand_test!(protocol_error_in_request_without_object_init, {
++/* expand_test!(protocol_error_in_request_without_object_init, {
+     let (tx, rx) = std::os::unix::net::UnixStream::pair().unwrap();
+     let mut server = server_backend::Backend::new().unwrap();
+     let _client_id = server.handle().insert_client(rx, Arc::new(())).unwrap();
+@@ -319,7 +319,7 @@
+ 
+     // the server should not panic, and gracefull accept that the user did not provide any object data for
+     // the already destroyed object
+-});
++});*/
+ 
+ expand_test!(protocol_version_check, {
+     let (tx, rx) = std::os::unix::net::UnixStream::pair().unwrap();
+diff -Nru base/src/test/server_created_objects.rs work/src/test/server_created_objects.rs
+--- a/src/test/server_created_objects.rs
++++ b/src/test/server_created_objects.rs
+@@ -9,7 +9,7 @@
+ 
+ struct ServerData;
+ 
+-macro_rules! impl_globalhandler {
++/* macro_rules! impl_globalhandler {
+     ($server_backend:tt) => {
+         impl $server_backend::GlobalHandler<()> for ServerData {
+             fn bind(
+@@ -60,7 +60,7 @@
+ }
+ 
+ impl_globalhandler!(server_rs);
+-impl_globalhandler!(server_sys);
++impl_globalhandler!(server_sys); */
+ 
+ struct ClientData(AtomicU32);
+ 
+@@ -108,7 +108,7 @@
+ impl_client_objectdata!(client_rs);
+ impl_client_objectdata!(client_sys);
+ 
+-expand_test!(server_created_object, {
++/* expand_test!(server_created_object, {
+     let (tx, rx) = std::os::unix::net::UnixStream::pair().unwrap();
+     let mut server = server_backend::Backend::new().unwrap();
+     let _client_id = server.handle().insert_client(rx, Arc::new(())).unwrap();
+@@ -154,4 +154,4 @@
+     client.prepare_read().unwrap().read().unwrap();
+ 
+     assert_eq!(client_data.0.load(Ordering::SeqCst), 2);
+-});
++}); */
+diff -Nru base/src/test/sync.rs work/src/test/sync.rs
+--- a/src/test/sync.rs
++++ b/src/test/sync.rs
+@@ -33,7 +33,7 @@
+     fn destroyed(&self, _: client_sys::ObjectId) {}
+ }
+ 
+-// send a wl_display.sync request and receive the response
++/* // send a wl_display.sync request and receive the response
+ expand_test!(sync, {
+     let (tx, rx) = std::os::unix::net::UnixStream::pair().unwrap();
+     let mut server = server_backend::Backend::new().unwrap();
+@@ -98,7 +98,7 @@
+     assert!(sync_data.0.load(Ordering::SeqCst));
+     // and the sync object should be dead
+     assert!(client.get_data(sync_id).is_err());
+-});
++}); */
+ 
+ expand_test!(panic test_bad_signature, {
+     let (tx, rx) = std::os::unix::net::UnixStream::pair().unwrap();

@@ -1,0 +1,62 @@
+Source: rust-notify
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-crossbeam-channel-dev <!nocheck>,
+ librust-flume-dev <!nocheck>,
+ librust-inotify-dev <!nocheck>,
+ librust-libc-dev <!nocheck>,
+ librust-log-dev <!nocheck>,
+ librust-mio-dev <!nocheck>,
+ librust-notify-types-dev <!nocheck>,
+ librust-walkdir-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/notify-rs/notify
+X-Cargo-Crate: notify
+X-Cargo-Crate-Version: 8.2.2
+
+Package: librust-notify-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-crossbeam-channel-dev,
+ librust-flume-dev,
+ librust-inotify-dev,
+ librust-libc-dev,
+ librust-log-dev,
+ librust-mio-dev,
+ librust-notify-types-dev,
+ librust-walkdir-dev
+Provides: librust-notify+crossbeam-channel-dev (= ${binary:Version}),
+ librust-notify+default-dev (= ${binary:Version}),
+ librust-notify+flume-dev (= ${binary:Version}),
+ librust-notify+fsevent-sys-dev (= ${binary:Version}),
+ librust-notify+serde-dev (= ${binary:Version}),
+ librust-notify+serialization-compat-6-dev (= ${binary:Version}),
+ librust-notify-8+crossbeam-channel-dev (= ${binary:Version}),
+ librust-notify-8+default-dev (= ${binary:Version}),
+ librust-notify-8+flume-dev (= ${binary:Version}),
+ librust-notify-8+fsevent-sys-dev (= ${binary:Version}),
+ librust-notify-8+serde-dev (= ${binary:Version}),
+ librust-notify-8+serialization-compat-6-dev (= ${binary:Version}),
+ librust-notify-8-dev (= ${binary:Version}),
+ librust-notify-8.2+crossbeam-channel-dev (= ${binary:Version}),
+ librust-notify-8.2+default-dev (= ${binary:Version}),
+ librust-notify-8.2+flume-dev (= ${binary:Version}),
+ librust-notify-8.2+fsevent-sys-dev (= ${binary:Version}),
+ librust-notify-8.2+serde-dev (= ${binary:Version}),
+ librust-notify-8.2+serialization-compat-6-dev (= ${binary:Version}),
+ librust-notify-8.2-dev (= ${binary:Version}),
+ librust-notify-8.2.2+crossbeam-channel-dev (= ${binary:Version}),
+ librust-notify-8.2.2+default-dev (= ${binary:Version}),
+ librust-notify-8.2.2+flume-dev (= ${binary:Version}),
+ librust-notify-8.2.2+fsevent-sys-dev (= ${binary:Version}),
+ librust-notify-8.2.2+serde-dev (= ${binary:Version}),
+ librust-notify-8.2.2+serialization-compat-6-dev (= ${binary:Version}),
+ librust-notify-8.2.2-dev (= ${binary:Version})
+Description: Cross-platform filesystem notification library
+ Source code for Debianized Rust crate "notify"

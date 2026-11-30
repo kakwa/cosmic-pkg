@@ -1,0 +1,17 @@
+Description: Debian packaging patch drop-raw-window-handle-0.5.diff
+Forwarded: not-needed
+---
+diff -Nru base/Cargo.toml work/Cargo.toml
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -75,10 +75,6 @@
+ version = "0.4"
+ optional = true
+ 
+-[dependencies.raw-window-handle]
+-version = "0.5.0"
+-optional = true
+-
+ [dependencies.rustix]
+ version = "1.0.2"
+ features = [
