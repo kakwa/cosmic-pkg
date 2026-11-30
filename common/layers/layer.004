@@ -1,0 +1,9 @@
+rust-dbus-crossroads
+rust-freedesktop-desktop-entry
+rust-glutin-wgl-sys
+rust-hermit-abi
+rust-hex-color
+rust-hostname-validator
+rust-i2c
+rust-i2c-linux-sys
+rust-iana-time-zone-haiku
