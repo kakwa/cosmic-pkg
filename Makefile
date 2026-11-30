@@ -57,10 +57,8 @@ endif
 # ----------------------------------------------------------------------------
 ifeq ($(NOCHROOT), true)
 DEB_REPO_DEP := deb
-else ifeq ($(wildcard deb.ordering),)
-DEB_REPO_DEP := deb_chroot
 else
-DEB_REPO_DEP := deb_chroot_ordered
+DEB_REPO_DEP := deb_chroot
 endif
 
 ifeq ($(NOCHROOT), true)
@@ -145,28 +143,6 @@ deb_chroot:
 		export TMPDIR=/tmp/; \
 		$(SUDO) rm -rf -- $(COW_BASEPATH); \
 		$(SUDO) $(BUILDER) --create $(COWBUILDER_CREATE_ARGS); \
-		if [ -f $(COW_BASEPATH) ]; then \
-			# cowbuilder --create leaves a tarball, but the rest of the \
-			# workflow (etc/hosts probe, pin install, cp -al COW copies, \
-			# chroot cow-shell) needs a live directory at COW_BASEPATH. \
-			$(SUDO) mv -- $(COW_BASEPATH) $(COW_BASEPATH).tgz; \
-			$(SUDO) mkdir -- $(COW_BASEPATH); \
-			$(SUDO) tar -xzf $(COW_BASEPATH).tgz -C $(COW_BASEPATH); \
-			$(SUDO) rm -f -- $(COW_BASEPATH).tgz; \
-		fi; \
-		if [ "$(BUILDER)" = "cowbuilder" ]; then \
-			# cow-shell + libcowdancer are required INSIDE the base: pbuilder \
-			# runs every chroot command via 'chroot <base> cow-shell'. A \
-			# debootstrapped base does not contain them, so install the \
-			# cowdancer tools from the host. \
-			for f in /usr/bin/cow-shell /usr/bin/cowdancer-ilistcreate \
-			         /usr/bin/cowdancer-ilistdump /usr/lib/cowdancer/libcowdancer.so; do \
-				if [ -f $$f ]; then \
-					$(SUDO) install -D -m 755 $$f $(COW_BASEPATH)$$f 2>/dev/null \
-						|| $(SUDO) install -D -m 644 $$f $(COW_BASEPATH)$$f; \
-				fi; \
-			done; \
-		fi; \
 	else \
 		export TMPDIR=/tmp/; \
 		$(SUDO) $(BUILDER) --update $(COWBUILDER_UPDATE_ARGS); \
@@ -198,77 +174,6 @@ deb_chroot:
 	# do a last build iteration to make sure every packages are build correctly
 	@$(MAKE) deb_chroot_internal UPDATE_REPO=false \
 		COW_NAME=$(COW_NAME) SKIP_COWBUILDER_SETUP=true
-
-# Debian Build Target (Chroot, ordered)
-deb_chroot_ordered:
-	# Initialize output directory as local repo
-	@mkdir -p $(LOCAL_REPO_PATH)
-	@cd $(LOCAL_REPO_PATH) && dpkg-scanpackages . /dev/null > Packages
-	@$(SUDO) mkdir -p $(COW_DIR)/aptcache/
-	
-	# Initialize or update cowbuilder chroot
-	if [ "$(BUILDER)" = "cowbuilder" ]; then \
-	    TEST_FILE="$(COW_BASEPATH)/etc/hosts"; \
-	else \
-	    TEST_FILE="$(COW_BASEPATH)"; \
-	fi; \
-	if ! [ -f $$TEST_FILE ] || [ $$(( $$(date +%s) - $$(stat -c %Y $$TEST_FILE) )) -gt 86400 ]; then \
-		export TMPDIR=/tmp/; \
-		$(SUDO) rm -rf -- $(COW_BASEPATH); \
-		$(SUDO) $(BUILDER) --create $(COWBUILDER_CREATE_ARGS); \
-		if [ -f $(COW_BASEPATH) ]; then \
-			# cowbuilder --create leaves a tarball, but the rest of the \
-			# workflow (etc/hosts probe, pin install, cp -al COW copies, \
-			# chroot cow-shell) needs a live directory at COW_BASEPATH. \
-			$(SUDO) mv -- $(COW_BASEPATH) $(COW_BASEPATH).tgz; \
-			$(SUDO) mkdir -- $(COW_BASEPATH); \
-			$(SUDO) tar -xzf $(COW_BASEPATH).tgz -C $(COW_BASEPATH); \
-			$(SUDO) rm -f -- $(COW_BASEPATH).tgz; \
-		fi; \
-		if [ "$(BUILDER)" = "cowbuilder" ]; then \
-			# cow-shell + libcowdancer are required INSIDE the base: pbuilder \
-			# runs every chroot command via 'chroot <base> cow-shell'. A \
-			# debootstrapped base does not contain them, so install the \
-			# cowdancer tools from the host. \
-			for f in /usr/bin/cow-shell /usr/bin/cowdancer-ilistcreate \
-			         /usr/bin/cowdancer-ilistdump /usr/lib/cowdancer/libcowdancer.so; do \
-				if [ -f $$f ]; then \
-					$(SUDO) install -D -m 755 $$f $(COW_BASEPATH)$$f 2>/dev/null \
-						|| $(SUDO) install -D -m 644 $$f $(COW_BASEPATH)$$f; \
-				fi; \
-			done; \
-		fi; \
-	else \
-		export TMPDIR=/tmp/; \
-		$(SUDO) $(BUILDER) --update $(COWBUILDER_UPDATE_ARGS); \
-	fi
-
-	# Install apt pins into the base chroot: for package names provided by
-	# both the local repo and sid, apt must select the local (locked) version.
-	$(SUDO) install -d -m 755 $(COW_BASEPATH)/etc/apt/preferences.d
-	$(SUDO) install -m 644 $(BUILDENV_DIR)/apt-local-pins.pref $(COW_BASEPATH)/etc/apt/preferences.d/cosmic-pkg-local.pref
-
-	# Build packages sequentially, in the order given by deb.ordering:
-	# after each package, update the local repo and the chroot so that
-	# the next build can see the newly built packages
-	@while read -r pkg; do \
-		[ -z "$$pkg" ] && continue; \
-		[ -d "$$pkg" ] || continue; \
-		marker="$$pkg/$(BUILD_DIR)/pkg_built_chroot.deb.$(DIST)"; \
-		before=$$(stat -c %Y "$$marker" 2>/dev/null || echo 0); \
-		echo  $(MAKE) -C $$pkg deb_chroot; \
-		$(MAKE) -C $$pkg deb_chroot \
-			UPDATE_REPO=false \
-			COW_NAME=$(COW_NAME) \
-			SKIP_COWBUILDER_SETUP=true || exit 1; \
-		after=$$(stat -c %Y "$$marker" 2>/dev/null || echo 0); \
-		if [ "$$after" = "$$before" ]; then \
-			continue; \
-		fi; \
-		cd $(LOCAL_REPO_PATH) && dpkg-scanpackages . /dev/null > Packages || exit 1; cd - > /dev/null; \
-		export TMPDIR=/tmp/; \
-		$(SUDO) $(BUILDER) --update $(COWBUILDER_UPDATE_ARGS); \
-	done < deb.ordering
 
 # Build Status Reporting
 # ----------------------------------------------------------------------------
@@ -400,7 +305,7 @@ vulncheck: $(vulncheck_PKG)
 .PHONY: $(DEB_REPO_TARGETS) $(RPM_REPO_TARGETS) \
   internal_deb_repo rpm deb deb_repo rpm_repo export_key \
   clean_pkg clean_repo clean_rpm_repo help \
-  deb_chroot deb_chroot_ordered deb_internal deb_chroot_internal deb_get_chroot_path list_dist vulncheck \
+  deb_chroot deb_internal deb_chroot_internal deb_get_chroot_path list_dist vulncheck \
   rpm_repo rpm_chroot_internal rpm_chroot update deb_all_repos rpm_all_repos all_repos github_matrix
 
 # Help Target
@@ -414,7 +319,6 @@ targets:
 * deb_chroot   : Build all .deb in build chroots (using cowbuilder)
                    Parameter "DIST=<code name>" must be specified, for example "make deb_chroot DIST=trixie"
                    Parameter "ARCH=<arch>" is optional (default=native), for example "make deb_chroot DIST=trixie ARCH=arm64"
-* deb_chroot_ordered : Like deb_chroot, but build packages sequentially in the order listed in deb.ordering
 * deb_repo     : Build the complete .deb repo
                    Parameter "DIST=<code name>" must be specified.
                    Parameter "ARCH=<arch>" is optional.

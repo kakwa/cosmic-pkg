@@ -3,21 +3,17 @@
 
 # Find distribution-specific Debian files
 DEB_CONTENT_DIST := $(filter-out debian/control.dist.$(DIST) \
-  debian/rules.dist.$(DIST) \
-  debian/copyright.dist.$(DIST), \
-  $(shell find debian -type f -name '*.dist.$(DIST)' -print) \
+  debian/rules.dist.$(DIST), \
+  $(wildcard debian/*.dist.$(DIST)) \
 )
 
 # Find base Debian files (excluding distribution-specific ones)
-# Use files, not directories, so edits to files inside e.g. debian/patches/
-# are seen by make and copied into the build tree.
-DEB_CONTENT_BASE := $(filter-out \
-  $(shell find debian -type f -name '*.dist.*' -print) \
+DEB_CONTENT_BASE := $(filter-out $(wildcard debian/*.dist.*) \
   debian/changelog \
   debian/control \
   debian/rules \
   debian/copyright, \
-  $(shell find debian -type f -print) \
+  $(wildcard debian/*) \
 )
 
 # Select files to include in package
@@ -59,10 +55,6 @@ DEB_ARCHIVE := $(BUILD_DIR)/deb.$(DIST)/$(PKGNAME)_$(VERSION).orig.tar.gz
 # Full deb version
 FULL_VERSION_DEB := $(VERSION)-$(RELEASE)~$(PKG_ORG)+$(DIST_CODE)$(DIST_TAG)
 
-# Source package produced for this build. Build exactly this .dsc so stale
-# artifacts from an older source version are never picked up by a wildcard.
-DEB_DSC := $(BUILD_DIR)/deb.$(DIST)/$(PKGNAME)_$(FULL_VERSION_DEB).dsc
-
 # Preparation dependencies
 DEB_PREPARE := $(DEB_ARCHIVE) $(DEB_CONTENT_OUT) \
   $(BUILD_DIR)/deb.$(DIST)/$(PKGNAME)-$(VERSION)/debian/changelog \
@@ -82,23 +74,13 @@ DEB_CHANGELOG := \
 
 # Copy Debian packaging files
 $(DEB_CONTENT_OUT): $(DEB_CONTENT_IN)
-	@mkdir -p $(dir $@)
+	@mkdir -p $(BUILD_DIR)/deb.$(DIST)/$(PKGNAME)-$(VERSION)/debian/
 	@f=$(subst $(BUILD_DIR)/deb.$(DIST)/$(PKGNAME)-$(VERSION)/,,$@); \
 	if [ -e $$f.dist.$(DIST) ]; then \
-		cp -f $$f.dist.$(DIST) $@; \
+		cp -rf $$f.dist.$(DIST) $@; \
 	else \
-		cp -f $$f $@; \
+		cp -rf $$f $@; \
 	fi
-
-# Quote $(1) for safe embedding as the RHS of a sed 's|..|..|' expression
-# that the shell sees inside single quotes. Escapes, in order:
-#   \  -> \\   (sed backslash, must go first)
-#   &  -> \&   (sed RHS literal)
-#   |  -> \|   (sed delimiter)
-#   '  -> '\'' (shell single-quote escape)
-define sedq
-$(subst ','\'',$(subst |,\|,$(subst &,\&,$(subst \,\\,$(1)))))
-endef
 
 # Process control files with variable substitution
 $(DEB_CONTROL_RULE_COPYRIGHT): $(DEB_CONTROL_IN) $(DEB_RULE_IN) $(DEB_COPYRIGHT_IN) Makefile
@@ -108,16 +90,16 @@ $(DEB_CONTROL_RULE_COPYRIGHT): $(DEB_CONTROL_IN) $(DEB_RULE_IN) $(DEB_COPYRIGHT_
 	else \
 		cp -rf $$f $@; \
 	fi
-	@sed -i 's|@NAME@|$(call sedq,$(PKGNAME))|'                      $@ || (rm -f $@; exit 1)
-	@sed -i 's|@VERSION@|$(call sedq,$(VERSION))|'                   $@ || (rm -f $@; exit 1)
-	@sed -i 's|@LICENSE@|$(call sedq,$(LICENSE))|'                   $@ || (rm -f $@; exit 1)
-	@sed -i 's|@RELEASE@|$(call sedq,$(RELEASE))|'                   $@ || (rm -f $@; exit 1)
-	@sed -i 's|@DESCRIPTION@|$(call sedq,$(DESCRIPTION))|'           $@ || (rm -f $@; exit 1)
-	@sed -i 's|@SUMMARY@|$(call sedq,$(SUMMARY))|'                   $@ || (rm -f $@; exit 1)
-	@sed -i 's|@URL@|$(call sedq,$(URL))|'                           $@ || (rm -f $@; exit 1)
-	@sed -i 's|@MAINTAINER@|$(call sedq,$(MAINTAINER))|'             $@ || (rm -f $@; exit 1)
-	@sed -i 's|@MAINTAINER_EMAIL@|$(call sedq,$(MAINTAINER_EMAIL))|' $@ || (rm -f $@; exit 1)
-	@sed -i 's|@FULL_VERSION_DEB@|$(call sedq,$(FULL_VERSION_DEB))|' $@ || (rm -f $@; exit 1)
+	@sed -i 's|@NAME@|$(PKGNAME)|'                      $@ || (rm -f $@; exit 1)
+	@sed -i 's|@VERSION@|$(VERSION)|'                   $@ || (rm -f $@; exit 1)
+	@sed -i 's|@LICENSE@|$(LICENSE)|'                   $@ || (rm -f $@; exit 1)
+	@sed -i 's|@RELEASE@|$(RELEASE)|'                   $@ || (rm -f $@; exit 1)
+	@sed -i 's|@DESCRIPTION@|$(DESCRIPTION)|'           $@ || (rm -f $@; exit 1)
+	@sed -i 's|@SUMMARY@|$(SUMMARY)|'                   $@ || (rm -f $@; exit 1)
+	@sed -i 's|@URL@|$(URL)|'                           $@ || (rm -f $@; exit 1)
+	@sed -i 's|@MAINTAINER@|$(MAINTAINER)|'             $@ || (rm -f $@; exit 1)
+	@sed -i 's|@MAINTAINER_EMAIL@|$(MAINTAINER_EMAIL)|' $@ || (rm -f $@; exit 1)
+	@sed -i 's|@FULL_VERSION_DEB@|$(FULL_VERSION_DEB)|' $@ || (rm -f $@; exit 1)
 
 # Generate Debian changelog file
 $(DEB_CHANGELOG): ./debian/changelog
@@ -154,11 +136,6 @@ $(BUILD_DIR)/pkg_built.deb.$(DIST): $(DEB_PREPARE) | $(DIRECTORIES) $(INDIVIDUAL
 
 # Build Debian packages in a clean chroot environment (cowbuilder/pbuilder)
 $(BUILD_DIR)/pkg_built_chroot.deb.$(DIST): $(DEB_PREPARE) | $(DIRECTORIES) $(INDIVIDUAL_DEB_LOCAL_REPO_PATH)/Packages
-	@tar -xf $(DEB_ARCHIVE) -C $(BUILD_DIR)/deb.$(DIST)
-	@cd $(BUILD_DIR)/deb.$(DIST)/$(PKGNAME)-$(VERSION) && \
-	if ls debian/patches/*.patch >/dev/null 2>&1; then \
-		rm -rf .pc; QUILT_PATCHES=debian/patches quilt push -a; \
-	fi
 	@cd $(BUILD_DIR)/deb.$(DIST)/$(PKGNAME)-$(VERSION) && dpkg-source -b ./
 	@$(SUDO) mkdir -p $(COW_DIR)/aptcache/
 	
@@ -187,7 +164,7 @@ $(BUILD_DIR)/pkg_built_chroot.deb.$(DIST): $(DEB_PREPARE) | $(DIRECTORIES) $(IND
 	$(SUDO) $(BUILDER) --build \
 		--buildresult $(shell pwd)/$(OUT_DIR)/ \
 		$(COWBUILDER_BUILD_ARGS) \
-		$(DEB_DSC); \
+		$(BUILD_DIR)/deb.$(DIST)/*.dsc; \
 	if [ $$? -ne 0 ]; then \
 		touch $(BUILD_DIR)/failure.chroot.$(DIST).$(ARCH); \
 		exit 1; \

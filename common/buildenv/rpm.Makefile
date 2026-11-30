@@ -66,15 +66,15 @@ $(RPM_CONTENT_OUT): $(RPM_CONTENT_IN) $(RPM_SPEC)
 $(RPM_SPEC): $(RPM_SPEC_IN) Makefile
 	@mkdir -p $(BUILD_DIR)/rpm.$(DIST)/SPEC
 	@cp $(RPM_SPEC_IN) $(RPM_SPEC)
-	@sed -i 's|@NAME@|$(call sedq,$(PKGNAME))|'                      $(RPM_SPEC) || (rm -f $(RPM_SPEC); exit 1)
-	@sed -i 's|@LICENSE@|$(call sedq,$(LICENSE))|'                   $(RPM_SPEC) || (rm -f $(RPM_SPEC); exit 1)
-	@sed -i 's|@VERSION@|$(call sedq,$(VERSION))|'                   $(RPM_SPEC) || (rm -f $(RPM_SPEC); exit 1)
-	@sed -i 's|@RELEASE@|$(call sedq,$(RELEASE))|'                   $(RPM_SPEC) || (rm -f $(RPM_SPEC); exit 1)
-	@sed -i 's|@DESCRIPTION@|$(call sedq,$(DESCRIPTION))|'           $(RPM_SPEC) || (rm -f $(RPM_SPEC); exit 1)
-	@sed -i 's|@SUMMARY@|$(call sedq,$(SUMMARY))|'                   $(RPM_SPEC) || (rm -f $(RPM_SPEC); exit 1)
-	@sed -i 's|@URL@|$(call sedq,$(URL))|'                           $(RPM_SPEC) || (rm -f $(RPM_SPEC); exit 1)
-	@sed -i 's|@MAINTAINER@|$(call sedq,$(MAINTAINER))|'             $(RPM_SPEC) || (rm -f $(RPM_SPEC); exit 1)
-	@sed -i 's|@MAINTAINER_EMAIL@|$(call sedq,$(MAINTAINER_EMAIL))|' $(RPM_SPEC) || (rm -f $(RPM_SPEC); exit 1)
+	@sed -i 's|@NAME@|$(PKGNAME)|'                      $(RPM_SPEC) || (rm -f $(RPM_SPEC); exit 1)
+	@sed -i 's|@LICENSE@|$(LICENSE)|'                   $(RPM_SPEC) || (rm -f $(RPM_SPEC); exit 1)
+	@sed -i 's|@VERSION@|$(VERSION)|'                   $(RPM_SPEC) || (rm -f $(RPM_SPEC); exit 1)
+	@sed -i 's|@RELEASE@|$(RELEASE)|'                   $(RPM_SPEC) || (rm -f $(RPM_SPEC); exit 1)
+	@sed -i 's|@DESCRIPTION@|$(DESCRIPTION)|'           $(RPM_SPEC) || (rm -f $(RPM_SPEC); exit 1)
+	@sed -i 's|@SUMMARY@|$(SUMMARY)|'                   $(RPM_SPEC) || (rm -f $(RPM_SPEC); exit 1)
+	@sed -i 's|@URL@|$(URL)|'                           $(RPM_SPEC) || (rm -f $(RPM_SPEC); exit 1)
+	@sed -i 's|@MAINTAINER@|$(MAINTAINER)|'             $(RPM_SPEC) || (rm -f $(RPM_SPEC); exit 1)
+	@sed -i 's|@MAINTAINER_EMAIL@|$(MAINTAINER_EMAIL)|' $(RPM_SPEC) || (rm -f $(RPM_SPEC); exit 1)
 
 # Define common rpmbuild options
 define RPMBUILD_OPTIONS
