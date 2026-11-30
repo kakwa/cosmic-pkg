@@ -60,7 +60,7 @@ Last-Update: 2026-11-28
  ]
  x11 = ["iced/x11", "iced_winit/x11"]
  
-@@ -193,7 +189,7 @@
+@@ -176,7 +172,7 @@
  ] }
  iced_runtime = { version = "0.14.0" }
  iced_renderer = { version = "0.14.0" }
