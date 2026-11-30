@@ -25,6 +25,16 @@ Package: librust-matchit-dev
 Pin: version 0.8.4-1~amk+deb15
 Pin-Priority: 1001
 
-Package: librust-generic-array-0.14-dev
-Pin: version 0.14.7-1~amk+deb15
+# sid's +feature chain (sha2/md-5/aes/reqwest -> generic-array-0.14+default)
+# needs the +default virtual, which ONLY the sid 0.14.9-2 deb provides.
+# Local 0.14.7 has bare virtuals only; no BDA names generic-array, so use
+# sid. (Local 0.14.7 deb is not in deb.ordering and never rebuilt.)
+
+# sid librust-console-subscriber-dev 0.5.0-1 unconditionally Depends on
+# librust-tonic-0.14+default-dev.  The local 0.14.6 deb (bare virtuals)
+# would win by version; pin to the sid 0.14.5+dfsg-5 deb, which provides
+# ALL +feature virtuals.  No BDA names tonic, so this is invisible to the
+# local repo.
+Package: librust-tonic-dev
+Pin: version 0.14.5+dfsg-5
 Pin-Priority: 1001

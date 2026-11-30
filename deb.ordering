@@ -26,6 +26,7 @@ rust-pop-launcher-service
 rust-rfd-0.16
 rust-libcosmic
 cosmic-notifications
+rust-system-deps-7
 rust-cosmic-applets-config
 rust-cosmic-files
 cosmic-panel
@@ -35,7 +36,6 @@ cosmic-initial-setup
 cosmic-launcher
 cosmic-monitor
 cosmic-term
-rust-system-deps-7
 cosmic-bg
 cosmic-edit
 cosmic-files
