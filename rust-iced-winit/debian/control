@@ -14,8 +14,8 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  librust-rustc-hash-dev <!nocheck>,
  librust-thiserror-dev <!nocheck>,
  librust-tracing-dev <!nocheck>,
- librust-wasm-bindgen-futures-0.4-dev <!nocheck>,
- librust-web-sys-0.3-dev <!nocheck>,
+ librust-wasm-bindgen-futures-dev <!nocheck>,
+ librust-web-sys-dev <!nocheck>,
  librust-window-clipboard-dev <!nocheck>,
  librust-winit-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
@@ -36,15 +36,15 @@ Depends: ${misc:Depends},
  librust-rustc-hash-dev,
  librust-thiserror-dev,
  librust-tracing-dev,
- librust-wasm-bindgen-futures-0.4-dev,
- librust-web-sys-0.3-dev,
+ librust-wasm-bindgen-futures-dev,
+ librust-web-sys-dev,
  librust-window-clipboard-dev,
  librust-winit-dev
 Provides:
  librust-iced-winitdev (= ${binary:Version}),
- librust-iced-winit-0-dev (= ${binary:Version}),
  librust-iced-winit-dev (= ${binary:Version}),
- librust-iced-winit-0.14-dev (= ${binary:Version}),
- librust-iced-winit-0.14.0-dev (= ${binary:Version})
+ librust-iced-winit-dev (= ${binary:Version}),
+ librust-iced-winit-dev (= ${binary:Version}),
+ librust-iced-winit-dev (= ${binary:Version})
 Description: Winit-based backend for the iced GUI toolkit - Rust source code
  Source code for Debianized Rust crate "iced_winit"

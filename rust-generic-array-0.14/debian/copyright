@@ -1,7 +1,0 @@
-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: generic-array
-Source: https://github.com/fizyk20/generic-array.git
-
-Files: *
-Copyright: FIXME kakwa <carpentier.pf@gmail.com>
-License: MIT

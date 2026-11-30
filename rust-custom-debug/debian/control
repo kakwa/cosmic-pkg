@@ -24,11 +24,11 @@ Depends: ${misc:Depends},
  librust-custom-debug-derive-dev
 Provides:
  librust-custom-debugdev (= ${binary:Version}),
- librust-custom-debug-0-dev (= ${binary:Version}),
  librust-custom-debug-dev (= ${binary:Version}),
- librust-custom-debug-0.6-dev (= ${binary:Version}),
  librust-custom-debug-dev (= ${binary:Version}),
- librust-custom-debug-0.6.2-dev (= ${binary:Version}),
+ librust-custom-debug-dev (= ${binary:Version}),
+ librust-custom-debug-dev (= ${binary:Version}),
+ librust-custom-debug-dev (= ${binary:Version}),
  librust-custom-debug-dev (= ${binary:Version})
 Description: Derive Debug with a custom format per field - Rust source code
  Source code for Debianized Rust crate "custom_debug"

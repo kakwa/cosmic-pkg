@@ -24,11 +24,11 @@ Depends: ${misc:Depends},
  librust-equator-macro-dev
 Provides:
  librust-equatordev (= ${binary:Version}),
- librust-equator-0-dev (= ${binary:Version}),
  librust-equator-dev (= ${binary:Version}),
- librust-equator-0.4-dev (= ${binary:Version}),
  librust-equator-dev (= ${binary:Version}),
- librust-equator-0.4.2-dev (= ${binary:Version}),
+ librust-equator-dev (= ${binary:Version}),
+ librust-equator-dev (= ${binary:Version}),
+ librust-equator-dev (= ${binary:Version}),
  librust-equator-dev (= ${binary:Version})
 Description: Composable assertion library - Rust source code
  Source code for Debianized Rust crate "equator"

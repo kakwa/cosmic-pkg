@@ -8,16 +8,16 @@ Build-Depends: libdebhelper-perl,
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-glib-0.20-dev <!nocheck>,
- librust-gstreamer-0.23-dev <!nocheck>,
- librust-gstreamer-app-0.23-dev <!nocheck>,
- librust-gstreamer-base-0.23-dev <!nocheck>,
- librust-gstreamer-video-0.23-dev <!nocheck>,
+ librust-glib-dev <!nocheck>,
+ librust-gstreamer-dev <!nocheck>,
+ librust-gstreamer-app-dev <!nocheck>,
+ librust-gstreamer-base-dev <!nocheck>,
+ librust-gstreamer-video-dev <!nocheck>,
  librust-iced-dev <!nocheck>,
  librust-iced-wgpu-dev <!nocheck>,
  librust-log-dev <!nocheck>,
  librust-thiserror-1-dev <!nocheck>,
- librust-url-2-dev <!nocheck>
+ librust-url-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/iced-video-player]
@@ -30,23 +30,23 @@ Package: librust-iced-video-player-dev
 Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
- librust-glib-0.20-dev,
- librust-gstreamer-0.23-dev,
- librust-gstreamer-app-0.23-dev,
- librust-gstreamer-base-0.23-dev,
- librust-gstreamer-video-0.23-dev,
+ librust-glib-dev,
+ librust-gstreamer-dev,
+ librust-gstreamer-app-dev,
+ librust-gstreamer-base-dev,
+ librust-gstreamer-video-dev,
  librust-iced-dev,
  librust-iced-wgpu-dev,
  librust-log-dev,
  librust-thiserror-1-dev,
- librust-url-2-dev
+ librust-url-dev
 Provides:
  librust-iced-video-playerdev (= ${binary:Version}),
- librust-iced-video-player-0-dev (= ${binary:Version}),
  librust-iced-video-player-dev (= ${binary:Version}),
- librust-iced-video-player-0.6-dev (= ${binary:Version}),
  librust-iced-video-player-dev (= ${binary:Version}),
- librust-iced-video-player-0.6.0-dev (= ${binary:Version}),
+ librust-iced-video-player-dev (= ${binary:Version}),
+ librust-iced-video-player-dev (= ${binary:Version}),
+ librust-iced-video-player-dev (= ${binary:Version}),
  librust-iced-video-player-dev (= ${binary:Version})
 Description: Convenient video player widget for Iced - Rust source code
  Source code for Debianized Rust crate "iced_video_player"

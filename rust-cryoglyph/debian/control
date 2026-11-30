@@ -32,11 +32,11 @@ Depends: ${misc:Depends},
  librust-wgpu-dev
 Provides:
  librust-cryoglyphdev (= ${binary:Version}),
- librust-cryoglyph-0-dev (= ${binary:Version}),
  librust-cryoglyph-dev (= ${binary:Version}),
- librust-cryoglyph-0.1-dev (= ${binary:Version}),
  librust-cryoglyph-dev (= ${binary:Version}),
- librust-cryoglyph-0.1.0-dev (= ${binary:Version}),
+ librust-cryoglyph-dev (= ${binary:Version}),
+ librust-cryoglyph-dev (= ${binary:Version}),
+ librust-cryoglyph-dev (= ${binary:Version}),
  librust-cryoglyph-dev (= ${binary:Version})
 Description: Fast, simple 2D text rendering for wgpu - Rust source code
  A fork of glyphon for iced.

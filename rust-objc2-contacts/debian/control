@@ -8,9 +8,9 @@ Build-Depends: libdebhelper-perl,
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-block2-0.5-dev <!nocheck>,
- librust-objc2-0.5-dev <!nocheck>,
- librust-objc2-foundation-0.2-dev <!nocheck>
+ librust-block2-dev <!nocheck>,
+ librust-objc2-dev <!nocheck>,
+ librust-objc2-foundation-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Homepage: https://github.com/madsmtm/objc2
@@ -21,9 +21,9 @@ Package: librust-objc2-contacts-dev
 Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
- librust-block2-0.5-dev,
- librust-objc2-0.5-dev,
- librust-objc2-foundation-0.2-dev
+ librust-block2-dev,
+ librust-objc2-dev,
+ librust-objc2-foundation-dev
 Description: Bindings to the Contacts framework
  This package contains the Rust source code for the Debianized crate
  "objc2-contacts" (0.2.2).

@@ -24,11 +24,11 @@ Depends: ${misc:Depends},
  librust-log-dev
 Provides:
  librust-moditdev (= ${binary:Version}),
- librust-modit-0-dev (= ${binary:Version}),
  librust-modit-dev (= ${binary:Version}),
- librust-modit-0.1-dev (= ${binary:Version}),
  librust-modit-dev (= ${binary:Version}),
- librust-modit-0.1.5-dev (= ${binary:Version}),
+ librust-modit-dev (= ${binary:Version}),
+ librust-modit-dev (= ${binary:Version}),
+ librust-modit-dev (= ${binary:Version}),
  librust-modit-dev (= ${binary:Version})
 Description: Modal editor parser - Rust source code
  Source code for Debianized Rust crate "modit"

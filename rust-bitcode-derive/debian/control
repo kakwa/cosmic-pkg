@@ -28,11 +28,11 @@ Depends: ${misc:Depends},
  librust-syn-2-dev
 Provides:
  librust-bitcode-derivedev (= ${binary:Version}),
- librust-bitcode-derive-0-dev (= ${binary:Version}),
  librust-bitcode-derive-dev (= ${binary:Version}),
- librust-bitcode-derive-0.6-dev (= ${binary:Version}),
  librust-bitcode-derive-dev (= ${binary:Version}),
- librust-bitcode-derive-0.6.9-dev (= ${binary:Version}),
+ librust-bitcode-derive-dev (= ${binary:Version}),
+ librust-bitcode-derive-dev (= ${binary:Version}),
+ librust-bitcode-derive-dev (= ${binary:Version}),
  librust-bitcode-derive-dev (= ${binary:Version})
 Description: #[derive(Encode, Decode)] for bitcode - Rust source code
  Source code for Debianized Rust crate "bitcode_derive"

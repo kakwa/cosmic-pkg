@@ -1,11 +1,3 @@
-rust-jiff
-rust-wayland-sys
-rust-wayland-backend
-rust-softbuffer
-rust-winit
-rust-notify
-rust-libheif-rs
-rust-udev-0.2
 rust-clipboard-macos
 rust-window-clipboard
 rust-compio
@@ -18,7 +10,6 @@ rust-cosmic-panel-config
 rust-cosmic-settings-daemon
 cosmic-randr
 cosmic-session
-rust-async-process-1
 rust-cosmic-bg-config
 rust-cosmic-dbus-networkmanager
 rust-cosmic-idle-config
@@ -31,10 +22,8 @@ rust-cosmic-syntax-theme
 rust-locales-rs
 rust-mundy
 rust-pop-launcher-service
-rust-rfd-0.16
 rust-libcosmic
 cosmic-notifications
-rust-system-deps-7
 rust-cosmic-applets-config
 rust-cosmic-files
 cosmic-panel
@@ -48,16 +37,13 @@ cosmic-bg
 cosmic-edit
 cosmic-files
 cosmic-player
-rust-system-deps-8
 cosmic-viewer
 rust-winit-appkit
 rust-winit-uikit
-rust-winit-0.31
 cosmic-comp
 cosmic-app-library
 cosmic-store
 cosmic-workspaces-epoch
-rust-zbus-3
 xdg-desktop-portal-cosmic
 rust-hostname1-zbus
 rust-timedate-zbus

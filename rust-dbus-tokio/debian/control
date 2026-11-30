@@ -9,7 +9,7 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-dbus-dev <!nocheck>,
- librust-libc-0.2-dev <!nocheck>,
+ librust-libc-dev <!nocheck>,
  librust-tokio-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
@@ -25,19 +25,19 @@ Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
  librust-dbus-dev,
- librust-libc-0.2-dev,
+ librust-libc-dev,
  librust-tokio-dev
 Provides:
  librust-dbus-tokio+dbus-crossroads-dev (= ${binary:Version}),
  librust-dbus-tokiodev (= ${binary:Version}),
- librust-dbus-tokio-0-dev (= ${binary:Version}),
- librust-dbus-tokio-0+dbus-crossroads-dev (= ${binary:Version}),
  librust-dbus-tokio-dev (= ${binary:Version}),
- librust-dbus-tokio-0.7-dev (= ${binary:Version}),
- librust-dbus-tokio-0.7+dbus-crossroads-dev (= ${binary:Version}),
  librust-dbus-tokio-dev (= ${binary:Version}),
- librust-dbus-tokio-0.7.6-dev (= ${binary:Version}),
- librust-dbus-tokio-0.7.6+dbus-crossroads-dev (= ${binary:Version}),
+ librust-dbus-tokio-dev (= ${binary:Version}),
+ librust-dbus-tokio-dev (= ${binary:Version}),
+ librust-dbus-tokio-dev (= ${binary:Version}),
+ librust-dbus-tokio-dev (= ${binary:Version}),
+ librust-dbus-tokio-dev (= ${binary:Version}),
+ librust-dbus-tokio-dev (= ${binary:Version}),
  librust-dbus-tokio-dev (= ${binary:Version})
 Description: Makes it possible to use Tokio with D-Bus, which is a bus commonly used on Linux for inter-process communication - Rust source code
  Source code for Debianized Rust crate "dbus-tokio"

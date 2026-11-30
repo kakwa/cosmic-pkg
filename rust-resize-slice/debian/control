@@ -25,14 +25,14 @@ Depends: ${misc:Depends},
 Provides:
  librust-resize-slicedev (= ${binary:Version}),
  librust-resize-slice+smallvec-dev (= ${binary:Version}),
- librust-resize-slice-0-dev (= ${binary:Version}),
  librust-resize-slice-dev (= ${binary:Version}),
- librust-resize-slice-0+smallvec-dev (= ${binary:Version}),
- librust-resize-slice-0.1-dev (= ${binary:Version}),
  librust-resize-slice-dev (= ${binary:Version}),
- librust-resize-slice-0.1+smallvec-dev (= ${binary:Version}),
- librust-resize-slice-0.1.3-dev (= ${binary:Version}),
  librust-resize-slice-dev (= ${binary:Version}),
- librust-resize-slice-0.1.3+smallvec-dev (= ${binary:Version})
+ librust-resize-slice-dev (= ${binary:Version}),
+ librust-resize-slice-dev (= ${binary:Version}),
+ librust-resize-slice-dev (= ${binary:Version}),
+ librust-resize-slice-dev (= ${binary:Version}),
+ librust-resize-slice-dev (= ${binary:Version}),
+ librust-resize-slice-dev (= ${binary:Version})
 Description: Shrink slice references - Rust source code
  Source code for Debianized Rust crate "resize-slice"

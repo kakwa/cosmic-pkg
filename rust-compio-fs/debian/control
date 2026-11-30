@@ -13,11 +13,11 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  librust-compio-driver-dev <!nocheck>,
  librust-compio-io-dev <!nocheck>,
  librust-compio-runtime-dev <!nocheck>,
- librust-libc-0.2-dev <!nocheck>,
+ librust-libc-dev <!nocheck>,
  librust-os-pipe-dev <!nocheck>,
  librust-pin-project-lite-dev <!nocheck>,
  librust-widestring-dev <!nocheck>,
- librust-windows-sys-0.61-dev <!nocheck>
+ librust-windows-sys-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/compio-fs]
@@ -35,30 +35,30 @@ Depends: ${misc:Depends},
  librust-compio-driver-dev,
  librust-compio-io-dev,
  librust-compio-runtime-dev,
- librust-libc-0.2-dev,
+ librust-libc-dev,
  librust-os-pipe-dev,
  librust-pin-project-lite-dev,
  librust-widestring-dev,
- librust-windows-sys-0.61-dev
+ librust-windows-sys-dev
 Provides:
  librust-compio-fsdev (= ${binary:Version}),
  librust-compio-fs+nightly-dev (= ${binary:Version}),
  librust-compio-fs+read-buf-dev (= ${binary:Version}),
  librust-compio-fs+windows-by-handle-dev (= ${binary:Version}),
- librust-compio-fs-0-dev (= ${binary:Version}),
  librust-compio-fs-dev (= ${binary:Version}),
- librust-compio-fs-0+nightly-dev (= ${binary:Version}),
- librust-compio-fs-0+read-buf-dev (= ${binary:Version}),
- librust-compio-fs-0+windows-by-handle-dev (= ${binary:Version}),
- librust-compio-fs-0.11-dev (= ${binary:Version}),
  librust-compio-fs-dev (= ${binary:Version}),
- librust-compio-fs-0.11+nightly-dev (= ${binary:Version}),
- librust-compio-fs-0.11+read-buf-dev (= ${binary:Version}),
- librust-compio-fs-0.11+windows-by-handle-dev (= ${binary:Version}),
- librust-compio-fs-0.11.0-dev (= ${binary:Version}),
  librust-compio-fs-dev (= ${binary:Version}),
- librust-compio-fs-0.11.0+nightly-dev (= ${binary:Version}),
- librust-compio-fs-0.11.0+read-buf-dev (= ${binary:Version}),
- librust-compio-fs-0.11.0+windows-by-handle-dev (= ${binary:Version})
+ librust-compio-fs-dev (= ${binary:Version}),
+ librust-compio-fs-dev (= ${binary:Version}),
+ librust-compio-fs-dev (= ${binary:Version}),
+ librust-compio-fs-dev (= ${binary:Version}),
+ librust-compio-fs-dev (= ${binary:Version}),
+ librust-compio-fs-dev (= ${binary:Version}),
+ librust-compio-fs-dev (= ${binary:Version}),
+ librust-compio-fs-dev (= ${binary:Version}),
+ librust-compio-fs-dev (= ${binary:Version}),
+ librust-compio-fs-dev (= ${binary:Version}),
+ librust-compio-fs-dev (= ${binary:Version}),
+ librust-compio-fs-dev (= ${binary:Version})
 Description: Filesystem IO for compio - Rust source code
  Source code for Debianized Rust crate "compio-fs"

@@ -9,7 +9,7 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-core-foundation-sys-dev <!nocheck>,
- librust-libc-0.2-dev <!nocheck>
+ librust-libc-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Homepage: https://github.com/mullvad/system-configuration-rs
@@ -21,7 +21,7 @@ Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
  librust-core-foundation-sys-dev,
- librust-libc-0.2-dev
+ librust-libc-dev
 Description: Low level bindings to SystemConfiguration framework for macOS
  This package contains the Rust source code for the Debianized crate
  "system-configuration-sys" (0.6.0).

@@ -27,21 +27,21 @@ Provides:
  librust-zune-jpegxl+log-dev (= ${binary:Version}),
  librust-zune-jpegxl+std-dev (= ${binary:Version}),
  librust-zune-jpegxl+threads-dev (= ${binary:Version}),
- librust-zune-jpegxl-0-dev (= ${binary:Version}),
  librust-zune-jpegxl-dev (= ${binary:Version}),
- librust-zune-jpegxl-0+log-dev (= ${binary:Version}),
- librust-zune-jpegxl-0+std-dev (= ${binary:Version}),
- librust-zune-jpegxl-0+threads-dev (= ${binary:Version}),
- librust-zune-jpegxl-0.5-dev (= ${binary:Version}),
  librust-zune-jpegxl-dev (= ${binary:Version}),
- librust-zune-jpegxl-0.5+log-dev (= ${binary:Version}),
- librust-zune-jpegxl-0.5+std-dev (= ${binary:Version}),
- librust-zune-jpegxl-0.5+threads-dev (= ${binary:Version}),
- librust-zune-jpegxl-0.5.2-dev (= ${binary:Version}),
  librust-zune-jpegxl-dev (= ${binary:Version}),
- librust-zune-jpegxl-0.5.2+log-dev (= ${binary:Version}),
- librust-zune-jpegxl-0.5.2+std-dev (= ${binary:Version}),
- librust-zune-jpegxl-0.5.2+threads-dev (= ${binary:Version})
+ librust-zune-jpegxl-dev (= ${binary:Version}),
+ librust-zune-jpegxl-dev (= ${binary:Version}),
+ librust-zune-jpegxl-dev (= ${binary:Version}),
+ librust-zune-jpegxl-dev (= ${binary:Version}),
+ librust-zune-jpegxl-dev (= ${binary:Version}),
+ librust-zune-jpegxl-dev (= ${binary:Version}),
+ librust-zune-jpegxl-dev (= ${binary:Version}),
+ librust-zune-jpegxl-dev (= ${binary:Version}),
+ librust-zune-jpegxl-dev (= ${binary:Version}),
+ librust-zune-jpegxl-dev (= ${binary:Version}),
+ librust-zune-jpegxl-dev (= ${binary:Version}),
+ librust-zune-jpegxl-dev (= ${binary:Version})
 Breaks:
  rustc (<< 1.80.0~)
 Description: Simple, fast and fully safe modular jxl encoder - Rust source code

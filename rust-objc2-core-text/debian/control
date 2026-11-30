@@ -10,7 +10,7 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-bitflags-dev <!nocheck>,
  librust-block2-dev <!nocheck>,
- librust-libc-0.2-dev <!nocheck>,
+ librust-libc-dev <!nocheck>,
  librust-objc2-core-foundation-dev <!nocheck>,
  librust-objc2-core-graphics-dev <!nocheck>,
  librust-objc2-dev <!nocheck>
@@ -26,7 +26,7 @@ Multi-Arch: same
 Depends: ${misc:Depends},
  librust-bitflags-dev,
  librust-block2-dev,
- librust-libc-0.2-dev,
+ librust-libc-dev,
  librust-objc2-core-foundation-dev,
  librust-objc2-core-graphics-dev,
  librust-objc2-dev

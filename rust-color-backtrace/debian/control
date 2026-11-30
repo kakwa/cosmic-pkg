@@ -8,7 +8,7 @@ Build-Depends: libdebhelper-perl,
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.81) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-backtrace-0.3-dev <!nocheck>,
+ librust-backtrace-dev <!nocheck>,
  librust-termcolor-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
@@ -22,28 +22,28 @@ Package: librust-color-backtrace-dev
 Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
- librust-backtrace-0.3-dev,
+ librust-backtrace-dev,
  librust-termcolor-dev
 Provides:
  librust-color-backtracedev (= ${binary:Version}),
  librust-color-backtrace+resolve-modules-dev (= ${binary:Version}),
  librust-color-backtrace+use-backtrace-crate-dev (= ${binary:Version}),
  librust-color-backtrace+use-btparse-crate-dev (= ${binary:Version}),
- librust-color-backtrace-0-dev (= ${binary:Version}),
  librust-color-backtrace-dev (= ${binary:Version}),
- librust-color-backtrace-0+resolve-modules-dev (= ${binary:Version}),
- librust-color-backtrace-0+use-backtrace-crate-dev (= ${binary:Version}),
- librust-color-backtrace-0+use-btparse-crate-dev (= ${binary:Version}),
- librust-color-backtrace-0.7-dev (= ${binary:Version}),
  librust-color-backtrace-dev (= ${binary:Version}),
- librust-color-backtrace-0.7+resolve-modules-dev (= ${binary:Version}),
- librust-color-backtrace-0.7+use-backtrace-crate-dev (= ${binary:Version}),
- librust-color-backtrace-0.7+use-btparse-crate-dev (= ${binary:Version}),
- librust-color-backtrace-0.7.4-dev (= ${binary:Version}),
  librust-color-backtrace-dev (= ${binary:Version}),
- librust-color-backtrace-0.7.4+resolve-modules-dev (= ${binary:Version}),
- librust-color-backtrace-0.7.4+use-backtrace-crate-dev (= ${binary:Version}),
- librust-color-backtrace-0.7.4+use-btparse-crate-dev (= ${binary:Version})
+ librust-color-backtrace-dev (= ${binary:Version}),
+ librust-color-backtrace-dev (= ${binary:Version}),
+ librust-color-backtrace-dev (= ${binary:Version}),
+ librust-color-backtrace-dev (= ${binary:Version}),
+ librust-color-backtrace-dev (= ${binary:Version}),
+ librust-color-backtrace-dev (= ${binary:Version}),
+ librust-color-backtrace-dev (= ${binary:Version}),
+ librust-color-backtrace-dev (= ${binary:Version}),
+ librust-color-backtrace-dev (= ${binary:Version}),
+ librust-color-backtrace-dev (= ${binary:Version}),
+ librust-color-backtrace-dev (= ${binary:Version}),
+ librust-color-backtrace-dev (= ${binary:Version})
 Breaks:
  rustc (<< 1.81~)
 Description: Colorful panic backtraces - Rust source code

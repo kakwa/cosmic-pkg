@@ -1,0 +1,29 @@
+Source: rust-windows-implement
+Section: rust
+Build-Depends: libdebhelper-perl,
+ libtoml-parser-perl,
+ libtoml-perl,
+ debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-proc-macro2-dev <!nocheck>,
+ librust-quote-dev <!nocheck>,
+ librust-syn-2-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/microsoft/windows-rs
+X-Cargo-Crate: windows-implement
+X-Cargo-Crate-Version: 0.60.2
+
+Package: librust-windows-implement-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-proc-macro2-dev,
+ librust-quote-dev,
+ librust-syn-2-dev
+Description: The implement macro for the Windows crates
+ This package contains the Rust source code for the Debianized crate
+ "windows-implement" (0.60.2).

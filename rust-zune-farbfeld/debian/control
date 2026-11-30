@@ -25,15 +25,15 @@ Depends: ${misc:Depends},
 Provides:
  librust-zune-farbfelddev (= ${binary:Version}),
  librust-zune-farbfeld+log-dev (= ${binary:Version}),
- librust-zune-farbfeld-0-dev (= ${binary:Version}),
  librust-zune-farbfeld-dev (= ${binary:Version}),
- librust-zune-farbfeld-0+log-dev (= ${binary:Version}),
- librust-zune-farbfeld-0.5-dev (= ${binary:Version}),
  librust-zune-farbfeld-dev (= ${binary:Version}),
- librust-zune-farbfeld-0.5+log-dev (= ${binary:Version}),
- librust-zune-farbfeld-0.5.2-dev (= ${binary:Version}),
  librust-zune-farbfeld-dev (= ${binary:Version}),
- librust-zune-farbfeld-0.5.2+log-dev (= ${binary:Version})
+ librust-zune-farbfeld-dev (= ${binary:Version}),
+ librust-zune-farbfeld-dev (= ${binary:Version}),
+ librust-zune-farbfeld-dev (= ${binary:Version}),
+ librust-zune-farbfeld-dev (= ${binary:Version}),
+ librust-zune-farbfeld-dev (= ${binary:Version}),
+ librust-zune-farbfeld-dev (= ${binary:Version})
 Breaks:
  rustc (<< 1.87.0~)
 Description: Farbfeld image decoder - Rust source code

@@ -25,11 +25,11 @@ Depends: ${misc:Depends},
  librust-futures-dev
 Provides:
  librust-gen-zdev (= ${binary:Version}),
- librust-gen-z-0-dev (= ${binary:Version}),
  librust-gen-z-dev (= ${binary:Version}),
- librust-gen-z-0.1-dev (= ${binary:Version}),
  librust-gen-z-dev (= ${binary:Version}),
- librust-gen-z-0.1.0-dev (= ${binary:Version}),
+ librust-gen-z-dev (= ${binary:Version}),
+ librust-gen-z-dev (= ${binary:Version}),
+ librust-gen-z-dev (= ${binary:Version}),
  librust-gen-z-dev (= ${binary:Version})
 Description: Macro-free stream construction through asynchronous generators via an awaitable sender - Rust source code
  Source code for Debianized Rust crate "gen-z"

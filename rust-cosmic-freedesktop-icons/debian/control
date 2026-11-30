@@ -9,12 +9,12 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-bstr-dev <!nocheck>,
- librust-btoi-0.5-dev <!nocheck>,
+ librust-btoi-dev <!nocheck>,
  librust-memchr-dev <!nocheck>,
  librust-memmap2-dev <!nocheck>,
  librust-thiserror-dev <!nocheck>,
  librust-tracing-dev <!nocheck>,
- librust-xdg-3-dev <!nocheck>
+ librust-xdg-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Homepage: https://github.com/pop-os/freedesktop-icons
@@ -26,12 +26,12 @@ Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
  librust-bstr-dev,
- librust-btoi-0.5-dev,
+ librust-btoi-dev,
  librust-memchr-dev,
  librust-memmap2-dev,
  librust-thiserror-dev,
  librust-tracing-dev,
- librust-xdg-3-dev
+ librust-xdg-dev
 Description: freedesktop icon lookup - Rust source code
  This package contains the Rust source code for the Debianized crate
  "cosmic-freedesktop-icons" (0.4.0).

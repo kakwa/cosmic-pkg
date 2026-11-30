@@ -28,11 +28,11 @@ Depends: ${misc:Depends},
  librust-syn-2-dev
 Provides:
  librust-icu-provider-macrosdev (= ${binary:Version}),
- librust-icu-provider-macros-1-dev (= ${binary:Version}),
  librust-icu-provider-macros-dev (= ${binary:Version}),
- librust-icu-provider-macros-1.5-dev (= ${binary:Version}),
  librust-icu-provider-macros-dev (= ${binary:Version}),
- librust-icu-provider-macros-1.5.0-dev (= ${binary:Version}),
+ librust-icu-provider-macros-dev (= ${binary:Version}),
+ librust-icu-provider-macros-dev (= ${binary:Version}),
+ librust-icu-provider-macros-dev (= ${binary:Version}),
  librust-icu-provider-macros-dev (= ${binary:Version})
 Breaks:
  rustc (<< 1.67~)

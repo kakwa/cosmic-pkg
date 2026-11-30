@@ -8,7 +8,7 @@ Build-Depends: libdebhelper-perl,
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.90.0) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-base64-0.23-dev <!nocheck>,
+ librust-base64-dev <!nocheck>,
  librust-bitflags-dev <!nocheck>,
  librust-futures-dev <!nocheck>,
  librust-futures-timer-dev <!nocheck>,
@@ -17,7 +17,7 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  librust-thiserror-dev <!nocheck>,
  librust-tokio-dev <!nocheck>,
  librust-uuid-dev <!nocheck>,
- librust-zbus-5-dev <!nocheck>,
+ librust-zbus-dev <!nocheck>,
  librust-zvariant-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
@@ -31,7 +31,7 @@ Package: librust-nmrs-dev
 Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
- librust-base64-0.23-dev,
+ librust-base64-dev,
  librust-bitflags-dev,
  librust-futures-dev,
  librust-futures-timer-dev,
@@ -40,15 +40,15 @@ Depends: ${misc:Depends},
  librust-thiserror-dev,
  librust-tokio-dev,
  librust-uuid-dev,
- librust-zbus-5-dev,
+ librust-zbus-dev,
  librust-zvariant-dev
 Provides:
  librust-nmrsdev (= ${binary:Version}),
- librust-nmrs-3-dev (= ${binary:Version}),
  librust-nmrs-dev (= ${binary:Version}),
- librust-nmrs-3.5-dev (= ${binary:Version}),
  librust-nmrs-dev (= ${binary:Version}),
- librust-nmrs-3.5.7-dev (= ${binary:Version}),
+ librust-nmrs-dev (= ${binary:Version}),
+ librust-nmrs-dev (= ${binary:Version}),
+ librust-nmrs-dev (= ${binary:Version}),
  librust-nmrs-dev (= ${binary:Version})
 Breaks:
  rustc (<< 1.90.0~)

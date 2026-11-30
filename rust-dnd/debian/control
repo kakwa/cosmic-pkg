@@ -26,17 +26,17 @@ Provides:
  librust-dnddev (= ${binary:Version}),
  librust-dnd+serde-dev (= ${binary:Version}),
  librust-dnd+std-dev (= ${binary:Version}),
- librust-dnd-0-dev (= ${binary:Version}),
  librust-dnd-dev (= ${binary:Version}),
- librust-dnd-0+serde-dev (= ${binary:Version}),
- librust-dnd-0+std-dev (= ${binary:Version}),
- librust-dnd-0.1-dev (= ${binary:Version}),
  librust-dnd-dev (= ${binary:Version}),
- librust-dnd-0.1+serde-dev (= ${binary:Version}),
- librust-dnd-0.1+std-dev (= ${binary:Version}),
- librust-dnd-0.1.0-dev (= ${binary:Version}),
  librust-dnd-dev (= ${binary:Version}),
- librust-dnd-0.1.0+serde-dev (= ${binary:Version}),
- librust-dnd-0.1.0+std-dev (= ${binary:Version})
+ librust-dnd-dev (= ${binary:Version}),
+ librust-dnd-dev (= ${binary:Version}),
+ librust-dnd-dev (= ${binary:Version}),
+ librust-dnd-dev (= ${binary:Version}),
+ librust-dnd-dev (= ${binary:Version}),
+ librust-dnd-dev (= ${binary:Version}),
+ librust-dnd-dev (= ${binary:Version}),
+ librust-dnd-dev (= ${binary:Version}),
+ librust-dnd-dev (= ${binary:Version})
 Description: D&D 5e types and common mechanics - Rust source code
  Source code for Debianized Rust crate "dnd"

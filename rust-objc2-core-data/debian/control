@@ -1,0 +1,33 @@
+Source: rust-objc2-core-data
+Section: rust
+Build-Depends: libdebhelper-perl,
+ libtoml-parser-perl,
+ libtoml-perl,
+ debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-bitflags-dev <!nocheck>,
+ librust-block2-dev <!nocheck>,
+ librust-objc2-cloud-kit-dev <!nocheck>,
+ librust-objc2-dev <!nocheck>,
+ librust-objc2-foundation-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/madsmtm/objc2
+X-Cargo-Crate: objc2-core-data
+X-Cargo-Crate-Version: 0.3.2
+
+Package: librust-objc2-core-data-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-bitflags-dev,
+ librust-block2-dev,
+ librust-objc2-cloud-kit-dev,
+ librust-objc2-dev,
+ librust-objc2-foundation-dev
+Description: Bindings to the CoreData framework
+ This package contains the Rust source code for the Debianized crate
+ "objc2-core-data" (0.3.2).

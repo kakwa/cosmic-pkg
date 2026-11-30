@@ -8,7 +8,7 @@ Build-Depends: libdebhelper-perl,
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-windows-sys-0.61-dev <!nocheck>
+ librust-windows-sys-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Homepage: https://github.com/artichoke/known-folders-rs
@@ -19,7 +19,7 @@ Package: librust-known-folders-dev
 Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
- librust-windows-sys-0.61-dev
+ librust-windows-sys-dev
 Description: A safe wrapper around the Known Folders API on Windows
  This package contains the Rust source code for the Debianized crate
  "known-folders" (1.4.2).

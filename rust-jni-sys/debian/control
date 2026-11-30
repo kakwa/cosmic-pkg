@@ -1,0 +1,25 @@
+Source: rust-jni-sys
+Section: rust
+Build-Depends: libdebhelper-perl,
+ libtoml-parser-perl,
+ libtoml-perl,
+ debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-jni-sys-macros-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/jni-rs/jni-sys
+X-Cargo-Crate: jni-sys
+X-Cargo-Crate-Version: 0.4.1
+
+Package: librust-jni-sys-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-jni-sys-macros-dev
+Description: Rust definitions corresponding to jni.h
+ This package contains the Rust source code for the Debianized crate
+ "jni-sys" (0.4.1).

@@ -8,7 +8,7 @@ Build-Depends: libdebhelper-perl,
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-libc-0.2-dev <!nocheck>
+ librust-libc-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/turbojpeg-sys]
@@ -21,30 +21,30 @@ Package: librust-turbojpeg-sys-dev
 Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
- librust-libc-0.2-dev
+ librust-libc-dev
 Provides:
  librust-turbojpeg-sys+bindgen-dev (= ${binary:Version}),
  librust-turbojpeg-sys+cmake-dev (= ${binary:Version}),
  librust-turbojpeg-sysdev (= ${binary:Version}),
  librust-turbojpeg-sys+pkg-config-dev (= ${binary:Version}),
  librust-turbojpeg-sys+require-simd-dev (= ${binary:Version}),
- librust-turbojpeg-sys-1-dev (= ${binary:Version}),
- librust-turbojpeg-sys-1+bindgen-dev (= ${binary:Version}),
- librust-turbojpeg-sys-1+cmake-dev (= ${binary:Version}),
  librust-turbojpeg-sys-dev (= ${binary:Version}),
- librust-turbojpeg-sys-1+pkg-config-dev (= ${binary:Version}),
- librust-turbojpeg-sys-1+require-simd-dev (= ${binary:Version}),
- librust-turbojpeg-sys-1.2-dev (= ${binary:Version}),
- librust-turbojpeg-sys-1.2+bindgen-dev (= ${binary:Version}),
- librust-turbojpeg-sys-1.2+cmake-dev (= ${binary:Version}),
  librust-turbojpeg-sys-dev (= ${binary:Version}),
- librust-turbojpeg-sys-1.2+pkg-config-dev (= ${binary:Version}),
- librust-turbojpeg-sys-1.2+require-simd-dev (= ${binary:Version}),
- librust-turbojpeg-sys-1.2.0-dev (= ${binary:Version}),
- librust-turbojpeg-sys-1.2.0+bindgen-dev (= ${binary:Version}),
- librust-turbojpeg-sys-1.2.0+cmake-dev (= ${binary:Version}),
  librust-turbojpeg-sys-dev (= ${binary:Version}),
- librust-turbojpeg-sys-1.2.0+pkg-config-dev (= ${binary:Version}),
- librust-turbojpeg-sys-1.2.0+require-simd-dev (= ${binary:Version})
+ librust-turbojpeg-sys-dev (= ${binary:Version}),
+ librust-turbojpeg-sys-dev (= ${binary:Version}),
+ librust-turbojpeg-sys-dev (= ${binary:Version}),
+ librust-turbojpeg-sys-dev (= ${binary:Version}),
+ librust-turbojpeg-sys-dev (= ${binary:Version}),
+ librust-turbojpeg-sys-dev (= ${binary:Version}),
+ librust-turbojpeg-sys-dev (= ${binary:Version}),
+ librust-turbojpeg-sys-dev (= ${binary:Version}),
+ librust-turbojpeg-sys-dev (= ${binary:Version}),
+ librust-turbojpeg-sys-dev (= ${binary:Version}),
+ librust-turbojpeg-sys-dev (= ${binary:Version}),
+ librust-turbojpeg-sys-dev (= ${binary:Version}),
+ librust-turbojpeg-sys-dev (= ${binary:Version}),
+ librust-turbojpeg-sys-dev (= ${binary:Version}),
+ librust-turbojpeg-sys-dev (= ${binary:Version})
 Description: Raw bindings for TurboJPEG - Rust source code
  Source code for Debianized Rust crate "turbojpeg-sys"

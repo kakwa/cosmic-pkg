@@ -10,8 +10,8 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-bitflags-dev <!nocheck>,
  librust-cosmic-protocols-dev <!nocheck>,
- librust-libc-0.2-dev <!nocheck>,
- librust-smithay-client-toolkit-0.20-dev <!nocheck>,
+ librust-libc-dev <!nocheck>,
+ librust-smithay-client-toolkit-dev <!nocheck>,
  librust-wayland-client-dev <!nocheck>,
  librust-wayland-protocols-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
@@ -28,17 +28,17 @@ Multi-Arch: same
 Depends: ${misc:Depends},
  librust-bitflags-dev,
  librust-cosmic-protocols-dev,
- librust-libc-0.2-dev,
- librust-smithay-client-toolkit-0.20-dev,
+ librust-libc-dev,
+ librust-smithay-client-toolkit-dev,
  librust-wayland-client-dev,
  librust-wayland-protocols-dev
 Provides:
  librust-cosmic-client-toolkitdev (= ${binary:Version}),
- librust-cosmic-client-toolkit-0-dev (= ${binary:Version}),
  librust-cosmic-client-toolkit-dev (= ${binary:Version}),
- librust-cosmic-client-toolkit-0.2-dev (= ${binary:Version}),
  librust-cosmic-client-toolkit-dev (= ${binary:Version}),
- librust-cosmic-client-toolkit-0.2.0-dev (= ${binary:Version}),
+ librust-cosmic-client-toolkit-dev (= ${binary:Version}),
+ librust-cosmic-client-toolkit-dev (= ${binary:Version}),
+ librust-cosmic-client-toolkit-dev (= ${binary:Version}),
  librust-cosmic-client-toolkit-dev (= ${binary:Version})
 Description: Helpers for implement clients with COSMIC Wayland protocols - Rust source code
  Source code for Debianized Rust crate "cosmic-client-toolkit"

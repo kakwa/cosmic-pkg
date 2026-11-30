@@ -10,7 +10,7 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-serde-dev <!nocheck>,
  librust-serde-repr-dev <!nocheck>,
- librust-zbus-3-dev <!nocheck>
+ librust-zbus-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/upower-dbus]
@@ -25,14 +25,14 @@ Multi-Arch: same
 Depends: ${misc:Depends},
  librust-serde-dev,
  librust-serde-repr-dev,
- librust-zbus-3-dev
+ librust-zbus-dev
 Provides:
  librust-upower-dbusdev (= ${binary:Version}),
- librust-upower-dbus-0-dev (= ${binary:Version}),
  librust-upower-dbus-dev (= ${binary:Version}),
- librust-upower-dbus-0.3-dev (= ${binary:Version}),
  librust-upower-dbus-dev (= ${binary:Version}),
- librust-upower-dbus-0.3.2-dev (= ${binary:Version}),
+ librust-upower-dbus-dev (= ${binary:Version}),
+ librust-upower-dbus-dev (= ${binary:Version}),
+ librust-upower-dbus-dev (= ${binary:Version}),
  librust-upower-dbus-dev (= ${binary:Version})
 Description: UPower info via zbus - Rust source code
  Source code for Debianized Rust crate "upower_dbus"

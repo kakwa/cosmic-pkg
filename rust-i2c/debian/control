@@ -24,11 +24,11 @@ Depends: ${misc:Depends},
  librust-bitflags-1-dev
 Provides:
  librust-i2cdev (= ${binary:Version}),
- librust-i2c-0-dev (= ${binary:Version}),
  librust-i2c-dev (= ${binary:Version}),
- librust-i2c-0.1-dev (= ${binary:Version}),
  librust-i2c-dev (= ${binary:Version}),
- librust-i2c-0.1.0-dev (= ${binary:Version}),
+ librust-i2c-dev (= ${binary:Version}),
+ librust-i2c-dev (= ${binary:Version}),
+ librust-i2c-dev (= ${binary:Version}),
  librust-i2c-dev (= ${binary:Version})
 Description: Generic I2C traits - Rust source code
  Source code for Debianized Rust crate "i2c"

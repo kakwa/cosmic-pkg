@@ -9,7 +9,7 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-async-io-dev <!nocheck>,
- librust-libc-0.2-dev <!nocheck>
+ librust-libc-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Homepage: https://github.com/joshtriplett/async-pidfd
@@ -21,7 +21,7 @@ Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
  librust-async-io-dev,
- librust-libc-0.2-dev
+ librust-libc-dev
 Description: Process file descriptors (pidfd) for Linux
  This package contains the Rust source code for the Debianized crate
  "async-pidfd" (0.1.5).

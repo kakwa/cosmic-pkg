@@ -1,0 +1,33 @@
+Source: rust-windows-core
+Section: rust
+Build-Depends: libdebhelper-perl,
+ libtoml-parser-perl,
+ libtoml-perl,
+ debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-windows-implement-dev <!nocheck>,
+ librust-windows-interface-dev <!nocheck>,
+ librust-windows-link-dev <!nocheck>,
+ librust-windows-result-dev <!nocheck>,
+ librust-windows-strings-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/microsoft/windows-rs
+X-Cargo-Crate: windows-core
+X-Cargo-Crate-Version: 0.62.2
+
+Package: librust-windows-core-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-windows-implement-dev,
+ librust-windows-interface-dev,
+ librust-windows-link-dev,
+ librust-windows-result-dev,
+ librust-windows-strings-dev
+Description: Core type support for COM and Windows
+ This package contains the Rust source code for the Debianized crate
+ "windows-core" (0.62.2).

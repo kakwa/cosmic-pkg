@@ -17,7 +17,7 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  librust-serde-dev <!nocheck>,
  librust-syn-2-dev <!nocheck>,
  librust-tracing-dev <!nocheck>,
- librust-xdg-3-dev <!nocheck>
+ librust-xdg-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Homepage: https://github.com/pop-os/libcosmic
@@ -37,7 +37,7 @@ Depends: ${misc:Depends},
  librust-serde-dev,
  librust-syn-2-dev,
  librust-tracing-dev,
- librust-xdg-3-dev
+ librust-xdg-dev
 Description: COSMIC configuration system - Rust source code
  This package contains the Rust source code for the Debianized crate
  "cosmic-config" (1.0.0).
@@ -55,7 +55,7 @@ Depends: ${misc:Depends},
  librust-serde-dev,
  librust-syn-2-dev,
  librust-tracing-dev,
- librust-xdg-3-dev
+ librust-xdg-dev
 Description: COSMIC configuration system derive macros - Rust source code
  This package contains the Rust source code for the Debianized crate
  "cosmic-config-derive" (1.0.0).

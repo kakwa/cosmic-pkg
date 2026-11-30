@@ -24,11 +24,11 @@ Depends: ${misc:Depends},
  librust-dbus-dev
 Provides:
  librust-dbus-crossroadsdev (= ${binary:Version}),
- librust-dbus-crossroads-0-dev (= ${binary:Version}),
  librust-dbus-crossroads-dev (= ${binary:Version}),
- librust-dbus-crossroads-0.5-dev (= ${binary:Version}),
  librust-dbus-crossroads-dev (= ${binary:Version}),
- librust-dbus-crossroads-0.5.3-dev (= ${binary:Version}),
+ librust-dbus-crossroads-dev (= ${binary:Version}),
+ librust-dbus-crossroads-dev (= ${binary:Version}),
+ librust-dbus-crossroads-dev (= ${binary:Version}),
  librust-dbus-crossroads-dev (= ${binary:Version})
 Description: Framework for writing D-Bus method handlers - Rust source code
  Source code for Debianized Rust crate "dbus-crossroads"

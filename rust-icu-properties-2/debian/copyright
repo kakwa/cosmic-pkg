@@ -1,7 +1,0 @@
-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: icu_properties
-Source: https://github.com/unicode-org/icu4x
-
-Files: *
-Copyright: FIXME kakwa <carpentier.pf@gmail.com>
-License: Unicode-3.0

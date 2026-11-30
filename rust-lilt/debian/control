@@ -26,14 +26,14 @@ Depends: ${misc:Depends},
 Provides:
  librust-liltdev (= ${binary:Version}),
  librust-lilt+test-api-dev (= ${binary:Version}),
- librust-lilt-0-dev (= ${binary:Version}),
  librust-lilt-dev (= ${binary:Version}),
- librust-lilt-0+test-api-dev (= ${binary:Version}),
- librust-lilt-0.8-dev (= ${binary:Version}),
  librust-lilt-dev (= ${binary:Version}),
- librust-lilt-0.8+test-api-dev (= ${binary:Version}),
- librust-lilt-0.8.2-dev (= ${binary:Version}),
  librust-lilt-dev (= ${binary:Version}),
- librust-lilt-0.8.2+test-api-dev (= ${binary:Version})
+ librust-lilt-dev (= ${binary:Version}),
+ librust-lilt-dev (= ${binary:Version}),
+ librust-lilt-dev (= ${binary:Version}),
+ librust-lilt-dev (= ${binary:Version}),
+ librust-lilt-dev (= ${binary:Version}),
+ librust-lilt-dev (= ${binary:Version})
 Description: Simple library for running interruptable, transition based animations as a function of time - Rust source code
  Source code for Debianized Rust crate "lilt"

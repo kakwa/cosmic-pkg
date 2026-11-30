@@ -24,11 +24,11 @@ Depends: ${misc:Depends},
  librust-serde-dev
 Provides:
  librust-subsecond-types+default-dev (= ${binary:Version}),
- librust-subsecond-types-0-dev (= ${binary:Version}),
- librust-subsecond-types-0+default-dev (= ${binary:Version}),
- librust-subsecond-types-0.7-dev (= ${binary:Version}),
- librust-subsecond-types-0.7+default-dev (= ${binary:Version}),
- librust-subsecond-types-0.7.2-dev (= ${binary:Version}),
- librust-subsecond-types-0.7.2+default-dev (= ${binary:Version})
+ librust-subsecond-types-dev (= ${binary:Version}),
+ librust-subsecond-types-dev (= ${binary:Version}),
+ librust-subsecond-types-dev (= ${binary:Version}),
+ librust-subsecond-types-dev (= ${binary:Version}),
+ librust-subsecond-types-dev (= ${binary:Version}),
+ librust-subsecond-types-dev (= ${binary:Version})
 Description: Types crate for the Subsecond hotpatch engine - Rust source code
  Source code for Debianized Rust crate "subsecond-types"

@@ -1,7 +1,0 @@
-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: bindgen
-Source: https://github.com/rust-lang/rust-bindgen
-
-Files: *
-Copyright: FIXME kakwa <carpentier.pf@gmail.com>
-License: BSD-3-Clause

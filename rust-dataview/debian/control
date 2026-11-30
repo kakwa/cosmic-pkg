@@ -25,15 +25,15 @@ Depends: ${misc:Depends},
 Provides:
  librust-dataviewdev (= ${binary:Version}),
  librust-dataview+derive-pod-dev (= ${binary:Version}),
- librust-dataview-1-dev (= ${binary:Version}),
  librust-dataview-dev (= ${binary:Version}),
- librust-dataview-1+derive-pod-dev (= ${binary:Version}),
- librust-dataview-1.1-dev (= ${binary:Version}),
  librust-dataview-dev (= ${binary:Version}),
- librust-dataview-1.1+derive-pod-dev (= ${binary:Version}),
- librust-dataview-1.1.0-dev (= ${binary:Version}),
  librust-dataview-dev (= ${binary:Version}),
- librust-dataview-1.1.0+derive-pod-dev (= ${binary:Version})
+ librust-dataview-dev (= ${binary:Version}),
+ librust-dataview-dev (= ${binary:Version}),
+ librust-dataview-dev (= ${binary:Version}),
+ librust-dataview-dev (= ${binary:Version}),
+ librust-dataview-dev (= ${binary:Version}),
+ librust-dataview-dev (= ${binary:Version})
 Breaks:
  rustc (<< 1.85~)
 Description: Safe transmute between types and byte arrays of the same size - Rust source code

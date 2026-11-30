@@ -15,15 +15,15 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  librust-futures-lite-dev <!nocheck>,
  librust-jni-dev <!nocheck>,
  librust-ndk-context-dev <!nocheck>,
- librust-objc2-app-kit-0.3-dev <!nocheck>,
+ librust-objc2-app-kit-dev <!nocheck>,
  librust-objc2-dev <!nocheck>,
  librust-objc2-foundation-dev <!nocheck>,
  librust-pin-project-lite-dev <!nocheck>,
- librust-wasm-bindgen-0.2-dev <!nocheck>,
- librust-wasm-bindgen-futures-0.4-dev <!nocheck>,
- librust-web-sys-0.3-dev <!nocheck>,
- librust-windows-0.62-dev <!nocheck>,
- librust-zbus-5-dev <!nocheck>
+ librust-wasm-bindgen-dev <!nocheck>,
+ librust-wasm-bindgen-futures-dev <!nocheck>,
+ librust-web-sys-dev <!nocheck>,
+ librust-windows-dev <!nocheck>,
+ librust-zbus-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Homepage: https://github.com/tautropfli/mundy
@@ -41,15 +41,15 @@ Depends: ${misc:Depends},
  librust-futures-lite-dev,
  librust-jni-dev,
  librust-ndk-context-dev,
- librust-objc2-app-kit-0.3-dev,
+ librust-objc2-app-kit-dev,
  librust-objc2-dev,
  librust-objc2-foundation-dev,
  librust-pin-project-lite-dev,
- librust-wasm-bindgen-0.2-dev,
- librust-wasm-bindgen-futures-0.4-dev,
- librust-web-sys-0.3-dev,
- librust-windows-0.62-dev,
- librust-zbus-5-dev
+ librust-wasm-bindgen-dev,
+ librust-wasm-bindgen-futures-dev,
+ librust-web-sys-dev,
+ librust-windows-dev,
+ librust-zbus-dev
 Description: Reads various system-level accessibility and UI preferences
  This package contains the Rust source code for the Debianized crate
  "mundy" (0.2.3).

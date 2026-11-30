@@ -14,7 +14,7 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  librust-keyboard-types-dev <!nocheck>,
  librust-raw-window-handle-dev <!nocheck>,
  librust-smol-str-dev <!nocheck>,
- librust-url-2-dev <!nocheck>,
+ librust-url-dev <!nocheck>,
  librust-web-time-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
@@ -34,20 +34,20 @@ Depends: ${misc:Depends},
  librust-keyboard-types-dev,
  librust-raw-window-handle-dev,
  librust-smol-str-dev,
- librust-url-2-dev,
+ librust-url-dev,
  librust-web-time-dev
 Provides:
  librust-winit-coredev (= ${binary:Version}),
  librust-winit-core+serde-dev (= ${binary:Version}),
- librust-winit-core-0-dev (= ${binary:Version}),
  librust-winit-core-dev (= ${binary:Version}),
- librust-winit-core-0+serde-dev (= ${binary:Version}),
- librust-winit-core-0.31-dev (= ${binary:Version}),
  librust-winit-core-dev (= ${binary:Version}),
- librust-winit-core-0.31+serde-dev (= ${binary:Version}),
- librust-winit-core-0.31.0-dev (= ${binary:Version}),
  librust-winit-core-dev (= ${binary:Version}),
- librust-winit-core-0.31.0+serde-dev (= ${binary:Version})
+ librust-winit-core-dev (= ${binary:Version}),
+ librust-winit-core-dev (= ${binary:Version}),
+ librust-winit-core-dev (= ${binary:Version}),
+ librust-winit-core-dev (= ${binary:Version}),
+ librust-winit-core-dev (= ${binary:Version}),
+ librust-winit-core-dev (= ${binary:Version})
 Breaks:
  rustc (<< 1.85~)
 Description: Winit core API - Rust source code

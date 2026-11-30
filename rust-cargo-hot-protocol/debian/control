@@ -27,14 +27,14 @@ Depends: ${misc:Depends},
 Provides:
  librust-cargo-hot-protocol+default-dev (= ${binary:Version}),
  librust-cargo-hot-protocol+server-dev (= ${binary:Version}),
- librust-cargo-hot-protocol-0-dev (= ${binary:Version}),
- librust-cargo-hot-protocol-0+default-dev (= ${binary:Version}),
- librust-cargo-hot-protocol-0+server-dev (= ${binary:Version}),
- librust-cargo-hot-protocol-0.1-dev (= ${binary:Version}),
- librust-cargo-hot-protocol-0.1+default-dev (= ${binary:Version}),
- librust-cargo-hot-protocol-0.1+server-dev (= ${binary:Version}),
- librust-cargo-hot-protocol-0.1.1-dev (= ${binary:Version}),
- librust-cargo-hot-protocol-0.1.1+default-dev (= ${binary:Version}),
- librust-cargo-hot-protocol-0.1.1+server-dev (= ${binary:Version})
+ librust-cargo-hot-protocol-dev (= ${binary:Version}),
+ librust-cargo-hot-protocol-dev (= ${binary:Version}),
+ librust-cargo-hot-protocol-dev (= ${binary:Version}),
+ librust-cargo-hot-protocol-dev (= ${binary:Version}),
+ librust-cargo-hot-protocol-dev (= ${binary:Version}),
+ librust-cargo-hot-protocol-dev (= ${binary:Version}),
+ librust-cargo-hot-protocol-dev (= ${binary:Version}),
+ librust-cargo-hot-protocol-dev (= ${binary:Version}),
+ librust-cargo-hot-protocol-dev (= ${binary:Version})
 Description: Protocol for cargo-hot integration - Rust source code
  Source code for Debianized Rust crate "cargo-hot-protocol"

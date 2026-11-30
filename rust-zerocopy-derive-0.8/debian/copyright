@@ -1,7 +1,0 @@
-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: zerocopy-derive
-Source: https://github.com/google/zerocopy
-
-Files: *
-Copyright: FIXME kakwa <carpentier.pf@gmail.com>
-License: BSD-2-Clause OR Apache-2.0 OR MIT

@@ -8,15 +8,15 @@ Build-Depends: libdebhelper-perl,
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-js-sys-0.3-dev <!nocheck>,
- librust-libc-0.2-dev <!nocheck>,
+ librust-js-sys-dev <!nocheck>,
+ librust-libc-dev <!nocheck>,
  librust-libloading-dev <!nocheck>,
  librust-memmap2-dev <!nocheck>,
  librust-serde-dev <!nocheck>,
  librust-thiserror-dev <!nocheck>,
- librust-wasm-bindgen-0.2-dev <!nocheck>,
- librust-wasm-bindgen-futures-0.4-dev <!nocheck>,
- librust-web-sys-0.3-dev <!nocheck>
+ librust-wasm-bindgen-dev <!nocheck>,
+ librust-wasm-bindgen-futures-dev <!nocheck>,
+ librust-web-sys-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/subsecond]
@@ -29,22 +29,22 @@ Package: librust-subsecond-dev
 Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
- librust-js-sys-0.3-dev,
- librust-libc-0.2-dev,
+ librust-js-sys-dev,
+ librust-libc-dev,
  librust-libloading-dev,
  librust-memmap2-dev,
  librust-serde-dev,
  librust-thiserror-dev,
- librust-wasm-bindgen-0.2-dev,
- librust-wasm-bindgen-futures-0.4-dev,
- librust-web-sys-0.3-dev
+ librust-wasm-bindgen-dev,
+ librust-wasm-bindgen-futures-dev,
+ librust-web-sys-dev
 Provides:
  librust-subsecond+default-dev (= ${binary:Version}),
- librust-subsecond-0-dev (= ${binary:Version}),
- librust-subsecond-0+default-dev (= ${binary:Version}),
- librust-subsecond-0.7-dev (= ${binary:Version}),
- librust-subsecond-0.7+default-dev (= ${binary:Version}),
- librust-subsecond-0.7.2-dev (= ${binary:Version}),
- librust-subsecond-0.7.2+default-dev (= ${binary:Version})
+ librust-subsecond-dev (= ${binary:Version}),
+ librust-subsecond-dev (= ${binary:Version}),
+ librust-subsecond-dev (= ${binary:Version}),
+ librust-subsecond-dev (= ${binary:Version}),
+ librust-subsecond-dev (= ${binary:Version}),
+ librust-subsecond-dev (= ${binary:Version})
 Description: Runtime hotpatching engine for Rust hot-reloading - Rust source code
  Source code for Debianized Rust crate "subsecond"

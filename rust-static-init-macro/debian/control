@@ -31,14 +31,14 @@ Depends: ${misc:Depends},
 Provides:
  librust-static-init-macro+debug-order-dev (= ${binary:Version}),
  librust-static-init-macrodev (= ${binary:Version}),
- librust-static-init-macro-1-dev (= ${binary:Version}),
- librust-static-init-macro-1+debug-order-dev (= ${binary:Version}),
  librust-static-init-macro-dev (= ${binary:Version}),
- librust-static-init-macro-1.0-dev (= ${binary:Version}),
- librust-static-init-macro-1.0+debug-order-dev (= ${binary:Version}),
  librust-static-init-macro-dev (= ${binary:Version}),
- librust-static-init-macro-1.0.4-dev (= ${binary:Version}),
- librust-static-init-macro-1.0.4+debug-order-dev (= ${binary:Version}),
+ librust-static-init-macro-dev (= ${binary:Version}),
+ librust-static-init-macro-dev (= ${binary:Version}),
+ librust-static-init-macro-dev (= ${binary:Version}),
+ librust-static-init-macro-dev (= ${binary:Version}),
+ librust-static-init-macro-dev (= ${binary:Version}),
+ librust-static-init-macro-dev (= ${binary:Version}),
  librust-static-init-macro-dev (= ${binary:Version})
 Description: Attribute macros for static_init crate - Rust source code
  Source code for Debianized Rust crate "static_init_macro"

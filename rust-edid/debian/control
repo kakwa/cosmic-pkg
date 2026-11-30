@@ -8,7 +8,7 @@ Build-Depends: libdebhelper-perl,
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-nom-3-dev <!nocheck>
+ librust-nom-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/edid]
@@ -21,14 +21,14 @@ Package: librust-edid-dev
 Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
- librust-nom-3-dev
+ librust-nom-dev
 Provides:
  librust-ediddev (= ${binary:Version}),
- librust-edid-0-dev (= ${binary:Version}),
  librust-edid-dev (= ${binary:Version}),
- librust-edid-0.3-dev (= ${binary:Version}),
  librust-edid-dev (= ${binary:Version}),
- librust-edid-0.3.0-dev (= ${binary:Version}),
+ librust-edid-dev (= ${binary:Version}),
+ librust-edid-dev (= ${binary:Version}),
+ librust-edid-dev (= ${binary:Version}),
  librust-edid-dev (= ${binary:Version})
 Description: Parse EDID data structures - Rust source code
  Source code for Debianized Rust crate "edid"

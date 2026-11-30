@@ -8,7 +8,7 @@ Build-Depends: libdebhelper-perl,
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.68.0) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-darling-0.21-dev <!nocheck>,
+ librust-darling-dev <!nocheck>,
  librust-proc-macro2-dev <!nocheck>,
  librust-quote-dev <!nocheck>,
  librust-syn-2-dev <!nocheck>
@@ -24,7 +24,7 @@ Package: librust-derive-setters-dev
 Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
- librust-darling-0.21-dev,
+ librust-darling-dev,
  librust-proc-macro2-dev,
  librust-quote-dev,
  librust-syn-2-dev
@@ -33,21 +33,21 @@ Provides:
  librust-derive-settersdev (= ${binary:Version}),
  librust-derive-setters+nightly-dev (= ${binary:Version}),
  librust-derive-setters+trybuild-dev (= ${binary:Version}),
- librust-derive-setters-0-dev (= ${binary:Version}),
- librust-derive-setters-0+--not-public--nightly-testing-dev (= ${binary:Version}),
  librust-derive-setters-dev (= ${binary:Version}),
- librust-derive-setters-0+nightly-dev (= ${binary:Version}),
- librust-derive-setters-0+trybuild-dev (= ${binary:Version}),
- librust-derive-setters-0.1-dev (= ${binary:Version}),
- librust-derive-setters-0.1+--not-public--nightly-testing-dev (= ${binary:Version}),
  librust-derive-setters-dev (= ${binary:Version}),
- librust-derive-setters-0.1+nightly-dev (= ${binary:Version}),
- librust-derive-setters-0.1+trybuild-dev (= ${binary:Version}),
- librust-derive-setters-0.1.9-dev (= ${binary:Version}),
- librust-derive-setters-0.1.9+--not-public--nightly-testing-dev (= ${binary:Version}),
  librust-derive-setters-dev (= ${binary:Version}),
- librust-derive-setters-0.1.9+nightly-dev (= ${binary:Version}),
- librust-derive-setters-0.1.9+trybuild-dev (= ${binary:Version})
+ librust-derive-setters-dev (= ${binary:Version}),
+ librust-derive-setters-dev (= ${binary:Version}),
+ librust-derive-setters-dev (= ${binary:Version}),
+ librust-derive-setters-dev (= ${binary:Version}),
+ librust-derive-setters-dev (= ${binary:Version}),
+ librust-derive-setters-dev (= ${binary:Version}),
+ librust-derive-setters-dev (= ${binary:Version}),
+ librust-derive-setters-dev (= ${binary:Version}),
+ librust-derive-setters-dev (= ${binary:Version}),
+ librust-derive-setters-dev (= ${binary:Version}),
+ librust-derive-setters-dev (= ${binary:Version}),
+ librust-derive-setters-dev (= ${binary:Version})
 Breaks:
  rustc (<< 1.68.0~)
 Description: Rust macro to automatically generates setter methods for a struct's fields - Rust source code

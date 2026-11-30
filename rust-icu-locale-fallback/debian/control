@@ -8,12 +8,12 @@ Build-Depends: libdebhelper-perl,
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.88) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-icu-locale-core-2-dev <!nocheck>,
+ librust-icu-locale-core-dev <!nocheck>,
  librust-icu-locale-fallback-data-dev <!nocheck>,
- librust-icu-provider-2-dev <!nocheck>,
+ librust-icu-provider-dev <!nocheck>,
  librust-potential-utf-dev <!nocheck>,
- librust-tinystr-0.8-dev <!nocheck>,
- librust-zerovec-0.11-dev <!nocheck>
+ librust-tinystr-dev <!nocheck>,
+ librust-zerovec-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/icu-locale-fallback]
@@ -26,36 +26,36 @@ Package: librust-icu-locale-fallback-dev
 Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
- librust-icu-locale-core-2-dev,
+ librust-icu-locale-core-dev,
  librust-icu-locale-fallback-data-dev,
- librust-icu-provider-2-dev,
+ librust-icu-provider-dev,
  librust-potential-utf-dev,
- librust-tinystr-0.8-dev,
- librust-zerovec-0.11-dev
+ librust-tinystr-dev,
+ librust-zerovec-dev
 Provides:
  librust-icu-locale-fallback+compiled-data-dev (= ${binary:Version}),
  librust-icu-locale-fallback+datagen-dev (= ${binary:Version}),
  librust-icu-locale-fallbackdev (= ${binary:Version}),
  librust-icu-locale-fallback+serde-dev (= ${binary:Version}),
  librust-icu-locale-fallback+std-dev (= ${binary:Version}),
- librust-icu-locale-fallback-2-dev (= ${binary:Version}),
- librust-icu-locale-fallback-2+compiled-data-dev (= ${binary:Version}),
- librust-icu-locale-fallback-2+datagen-dev (= ${binary:Version}),
  librust-icu-locale-fallback-dev (= ${binary:Version}),
- librust-icu-locale-fallback-2+serde-dev (= ${binary:Version}),
- librust-icu-locale-fallback-2+std-dev (= ${binary:Version}),
- librust-icu-locale-fallback-2.3-dev (= ${binary:Version}),
- librust-icu-locale-fallback-2.3+compiled-data-dev (= ${binary:Version}),
- librust-icu-locale-fallback-2.3+datagen-dev (= ${binary:Version}),
  librust-icu-locale-fallback-dev (= ${binary:Version}),
- librust-icu-locale-fallback-2.3+serde-dev (= ${binary:Version}),
- librust-icu-locale-fallback-2.3+std-dev (= ${binary:Version}),
- librust-icu-locale-fallback-2.3.0-dev (= ${binary:Version}),
- librust-icu-locale-fallback-2.3.0+compiled-data-dev (= ${binary:Version}),
- librust-icu-locale-fallback-2.3.0+datagen-dev (= ${binary:Version}),
  librust-icu-locale-fallback-dev (= ${binary:Version}),
- librust-icu-locale-fallback-2.3.0+serde-dev (= ${binary:Version}),
- librust-icu-locale-fallback-2.3.0+std-dev (= ${binary:Version})
+ librust-icu-locale-fallback-dev (= ${binary:Version}),
+ librust-icu-locale-fallback-dev (= ${binary:Version}),
+ librust-icu-locale-fallback-dev (= ${binary:Version}),
+ librust-icu-locale-fallback-dev (= ${binary:Version}),
+ librust-icu-locale-fallback-dev (= ${binary:Version}),
+ librust-icu-locale-fallback-dev (= ${binary:Version}),
+ librust-icu-locale-fallback-dev (= ${binary:Version}),
+ librust-icu-locale-fallback-dev (= ${binary:Version}),
+ librust-icu-locale-fallback-dev (= ${binary:Version}),
+ librust-icu-locale-fallback-dev (= ${binary:Version}),
+ librust-icu-locale-fallback-dev (= ${binary:Version}),
+ librust-icu-locale-fallback-dev (= ${binary:Version}),
+ librust-icu-locale-fallback-dev (= ${binary:Version}),
+ librust-icu-locale-fallback-dev (= ${binary:Version}),
+ librust-icu-locale-fallback-dev (= ${binary:Version})
 Breaks:
  rustc (<< 1.88~)
 Description: API for Locale Fallback algorithms - Rust source code

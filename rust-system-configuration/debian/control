@@ -9,7 +9,7 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-bitflags-dev <!nocheck>,
- librust-core-foundation-0.9-dev <!nocheck>,
+ librust-core-foundation-dev <!nocheck>,
  librust-system-configuration-sys-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
@@ -22,7 +22,7 @@ Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
  librust-bitflags-dev,
- librust-core-foundation-0.9-dev,
+ librust-core-foundation-dev,
  librust-system-configuration-sys-dev
 Description: Bindings to SystemConfiguration framework for macOS
  This package contains the Rust source code for the Debianized crate

@@ -13,7 +13,7 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  librust-objc2-core-foundation-dev <!nocheck>,
  librust-objc2-core-graphics-dev <!nocheck>,
  librust-objc2-dev <!nocheck>,
- librust-objc2-io-surface-0.3-dev <!nocheck>
+ librust-objc2-io-surface-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Homepage: https://github.com/madsmtm/objc2
@@ -29,7 +29,7 @@ Depends: ${misc:Depends},
  librust-objc2-core-foundation-dev,
  librust-objc2-core-graphics-dev,
  librust-objc2-dev,
- librust-objc2-io-surface-0.3-dev
+ librust-objc2-io-surface-dev
 Description: Bindings to the CoreVideo framework
  This package contains the Rust source code for the Debianized crate
  "objc2-core-video" (0.3.2).

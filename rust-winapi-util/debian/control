@@ -8,7 +8,7 @@ Build-Depends: libdebhelper-perl,
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-windows-sys-0.61-dev <!nocheck>
+ librust-windows-sys-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Homepage: https://github.com/BurntSushi/winapi-util
@@ -19,7 +19,7 @@ Package: librust-winapi-util-dev
 Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
- librust-windows-sys-0.61-dev
+ librust-windows-sys-dev
 Description: A dumping ground for high level safe wrappers over windows-sys.
  This package contains the Rust source code for the Debianized crate
  "winapi-util" (0.1.11).

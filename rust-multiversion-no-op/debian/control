@@ -23,11 +23,11 @@ Multi-Arch: same
 Depends: ${misc:Depends}
 Provides:
  librust-multiversion-no-opdev (= ${binary:Version}),
- librust-multiversion-no-op-1-dev (= ${binary:Version}),
  librust-multiversion-no-op-dev (= ${binary:Version}),
- librust-multiversion-no-op-1.0-dev (= ${binary:Version}),
  librust-multiversion-no-op-dev (= ${binary:Version}),
- librust-multiversion-no-op-1.0.0-dev (= ${binary:Version}),
+ librust-multiversion-no-op-dev (= ${binary:Version}),
+ librust-multiversion-no-op-dev (= ${binary:Version}),
+ librust-multiversion-no-op-dev (= ${binary:Version}),
  librust-multiversion-no-op-dev (= ${binary:Version})
 Breaks:
  rustc (<< 1.56~)

@@ -8,7 +8,7 @@ Build-Depends: libdebhelper-perl,
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-libc-0.2-dev <!nocheck>
+ librust-libc-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Homepage: https://github.com/nical/android_system_properties
@@ -19,7 +19,7 @@ Package: librust-android-system-properties-dev
 Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
- librust-libc-0.2-dev
+ librust-libc-dev
 Description: Minimal Android system properties wrapper
  This package contains the Rust source code for the Debianized crate
  "android_system_properties" (0.1.6).

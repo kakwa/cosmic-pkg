@@ -28,11 +28,11 @@ Depends: ${misc:Depends},
  librust-syn-1-dev
 Provides:
  librust-enum-reprdev (= ${binary:Version}),
- librust-enum-repr-0-dev (= ${binary:Version}),
  librust-enum-repr-dev (= ${binary:Version}),
- librust-enum-repr-0.2-dev (= ${binary:Version}),
  librust-enum-repr-dev (= ${binary:Version}),
- librust-enum-repr-0.2.6-dev (= ${binary:Version}),
+ librust-enum-repr-dev (= ${binary:Version}),
+ librust-enum-repr-dev (= ${binary:Version}),
+ librust-enum-repr-dev (= ${binary:Version}),
  librust-enum-repr-dev (= ${binary:Version})
 Description: Derive enum repr conversions compatible with type aliases - Rust source code
  Source code for Debianized Rust crate "enum-repr"

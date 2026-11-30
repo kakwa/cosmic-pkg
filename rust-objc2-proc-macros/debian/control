@@ -22,25 +22,25 @@ Multi-Arch: same
 Depends: ${misc:Depends}
 Provides:
  librust-objc2-proc-macrosdev (= ${binary:Version}),
- librust-objc2-proc-macros-0-dev (= ${binary:Version}),
  librust-objc2-proc-macros-dev (= ${binary:Version}),
- librust-objc2-proc-macros-0+gnustep-1-7-dev (= ${binary:Version}),
- librust-objc2-proc-macros-0+gnustep-1-8-dev (= ${binary:Version}),
- librust-objc2-proc-macros-0+gnustep-1-9-dev (= ${binary:Version}),
- librust-objc2-proc-macros-0+gnustep-2-0-dev (= ${binary:Version}),
- librust-objc2-proc-macros-0+gnustep-2-1-dev (= ${binary:Version}),
- librust-objc2-proc-macros-0.2-dev (= ${binary:Version}),
- librust-objc2-proc-macros-0.2+gnustep-1-7-dev (= ${binary:Version}),
- librust-objc2-proc-macros-0.2+gnustep-1-8-dev (= ${binary:Version}),
- librust-objc2-proc-macros-0.2+gnustep-1-9-dev (= ${binary:Version}),
- librust-objc2-proc-macros-0.2+gnustep-2-0-dev (= ${binary:Version}),
- librust-objc2-proc-macros-0.2+gnustep-2-1-dev (= ${binary:Version}),
- librust-objc2-proc-macros-0.2.0-dev (= ${binary:Version}),
- librust-objc2-proc-macros-0.2.0+gnustep-1-7-dev (= ${binary:Version}),
- librust-objc2-proc-macros-0.2.0+gnustep-1-8-dev (= ${binary:Version}),
- librust-objc2-proc-macros-0.2.0+gnustep-1-9-dev (= ${binary:Version}),
- librust-objc2-proc-macros-0.2.0+gnustep-2-0-dev (= ${binary:Version}),
- librust-objc2-proc-macros-0.2.0+gnustep-2-1-dev (= ${binary:Version})
+ librust-objc2-proc-macros-dev (= ${binary:Version}),
+ librust-objc2-proc-macros-dev (= ${binary:Version}),
+ librust-objc2-proc-macros-dev (= ${binary:Version}),
+ librust-objc2-proc-macros-dev (= ${binary:Version}),
+ librust-objc2-proc-macros-dev (= ${binary:Version}),
+ librust-objc2-proc-macros-dev (= ${binary:Version}),
+ librust-objc2-proc-macros-dev (= ${binary:Version}),
+ librust-objc2-proc-macros-dev (= ${binary:Version}),
+ librust-objc2-proc-macros-dev (= ${binary:Version}),
+ librust-objc2-proc-macros-dev (= ${binary:Version}),
+ librust-objc2-proc-macros-dev (= ${binary:Version}),
+ librust-objc2-proc-macros-dev (= ${binary:Version}),
+ librust-objc2-proc-macros-dev (= ${binary:Version}),
+ librust-objc2-proc-macros-dev (= ${binary:Version}),
+ librust-objc2-proc-macros-dev (= ${binary:Version}),
+ librust-objc2-proc-macros-dev (= ${binary:Version}),
+ librust-objc2-proc-macros-dev (= ${binary:Version}),
+ librust-objc2-proc-macros-dev (= ${binary:Version})
 Breaks:
  rustc (<< 1.71~)
 Description: Procedural macros for the objc2 project - Rust source code

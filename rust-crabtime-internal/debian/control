@@ -30,11 +30,11 @@ Depends: ${misc:Depends},
  librust-toml-0.8-dev
 Provides:
  librust-crabtime-internaldev (= ${binary:Version}),
- librust-crabtime-internal-1-dev (= ${binary:Version}),
  librust-crabtime-internal-dev (= ${binary:Version}),
- librust-crabtime-internal-1.1-dev (= ${binary:Version}),
  librust-crabtime-internal-dev (= ${binary:Version}),
- librust-crabtime-internal-1.1.4-dev (= ${binary:Version}),
+ librust-crabtime-internal-dev (= ${binary:Version}),
+ librust-crabtime-internal-dev (= ${binary:Version}),
+ librust-crabtime-internal-dev (= ${binary:Version}),
  librust-crabtime-internal-dev (= ${binary:Version})
 Description: Helper for the crabtime crate - Rust source code
  Source code for Debianized Rust crate "crabtime-internal"

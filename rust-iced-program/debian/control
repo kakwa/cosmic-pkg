@@ -28,18 +28,18 @@ Provides:
  librust-iced-program+debug-dev (= ${binary:Version}),
  librust-iced-programdev (= ${binary:Version}),
  librust-iced-program+time-travel-dev (= ${binary:Version}),
- librust-iced-program-0-dev (= ${binary:Version}),
- librust-iced-program-0+debug-dev (= ${binary:Version}),
  librust-iced-program-dev (= ${binary:Version}),
- librust-iced-program-0+time-travel-dev (= ${binary:Version}),
- librust-iced-program-0.14-dev (= ${binary:Version}),
- librust-iced-program-0.14+debug-dev (= ${binary:Version}),
  librust-iced-program-dev (= ${binary:Version}),
- librust-iced-program-0.14+time-travel-dev (= ${binary:Version}),
- librust-iced-program-0.14.0-dev (= ${binary:Version}),
- librust-iced-program-0.14.0+debug-dev (= ${binary:Version}),
  librust-iced-program-dev (= ${binary:Version}),
- librust-iced-program-0.14.0+time-travel-dev (= ${binary:Version})
+ librust-iced-program-dev (= ${binary:Version}),
+ librust-iced-program-dev (= ${binary:Version}),
+ librust-iced-program-dev (= ${binary:Version}),
+ librust-iced-program-dev (= ${binary:Version}),
+ librust-iced-program-dev (= ${binary:Version}),
+ librust-iced-program-dev (= ${binary:Version}),
+ librust-iced-program-dev (= ${binary:Version}),
+ librust-iced-program-dev (= ${binary:Version}),
+ librust-iced-program-dev (= ${binary:Version})
 Breaks:
  rustc (<< 1.88~)
 Description: Definition of an iced program - Rust source code

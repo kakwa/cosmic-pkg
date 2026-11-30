@@ -1,7 +1,0 @@
-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: object
-Source: https://github.com/gimli-rs/object
-
-Files: *
-Copyright: FIXME kakwa <carpentier.pf@gmail.com>
-License: Apache-2.0 OR MIT

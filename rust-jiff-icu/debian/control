@@ -8,8 +8,8 @@ Build-Depends: libdebhelper-perl,
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.82) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-icu-calendar-2-dev <!nocheck>,
- librust-icu-time-2-dev <!nocheck>,
+ librust-icu-calendar-dev <!nocheck>,
+ librust-icu-time-dev <!nocheck>,
  librust-jiff-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
@@ -23,8 +23,8 @@ Package: librust-jiff-icu-dev
 Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
- librust-icu-calendar-2-dev,
- librust-icu-time-2-dev,
+ librust-icu-calendar-dev,
+ librust-icu-time-dev,
  librust-jiff-dev
 Provides:
  librust-jiff-icu+alloc-dev (= ${binary:Version}),
@@ -32,24 +32,24 @@ Provides:
  librust-jiff-icu+std-dev (= ${binary:Version}),
  librust-jiff-icu+time-dev (= ${binary:Version}),
  librust-jiff-icu+zoned-dev (= ${binary:Version}),
- librust-jiff-icu-0-dev (= ${binary:Version}),
- librust-jiff-icu-0+alloc-dev (= ${binary:Version}),
  librust-jiff-icu-dev (= ${binary:Version}),
- librust-jiff-icu-0+std-dev (= ${binary:Version}),
- librust-jiff-icu-0+time-dev (= ${binary:Version}),
- librust-jiff-icu-0+zoned-dev (= ${binary:Version}),
- librust-jiff-icu-0.2-dev (= ${binary:Version}),
- librust-jiff-icu-0.2+alloc-dev (= ${binary:Version}),
  librust-jiff-icu-dev (= ${binary:Version}),
- librust-jiff-icu-0.2+std-dev (= ${binary:Version}),
- librust-jiff-icu-0.2+time-dev (= ${binary:Version}),
- librust-jiff-icu-0.2+zoned-dev (= ${binary:Version}),
- librust-jiff-icu-0.2.2-dev (= ${binary:Version}),
- librust-jiff-icu-0.2.2+alloc-dev (= ${binary:Version}),
  librust-jiff-icu-dev (= ${binary:Version}),
- librust-jiff-icu-0.2.2+std-dev (= ${binary:Version}),
- librust-jiff-icu-0.2.2+time-dev (= ${binary:Version}),
- librust-jiff-icu-0.2.2+zoned-dev (= ${binary:Version})
+ librust-jiff-icu-dev (= ${binary:Version}),
+ librust-jiff-icu-dev (= ${binary:Version}),
+ librust-jiff-icu-dev (= ${binary:Version}),
+ librust-jiff-icu-dev (= ${binary:Version}),
+ librust-jiff-icu-dev (= ${binary:Version}),
+ librust-jiff-icu-dev (= ${binary:Version}),
+ librust-jiff-icu-dev (= ${binary:Version}),
+ librust-jiff-icu-dev (= ${binary:Version}),
+ librust-jiff-icu-dev (= ${binary:Version}),
+ librust-jiff-icu-dev (= ${binary:Version}),
+ librust-jiff-icu-dev (= ${binary:Version}),
+ librust-jiff-icu-dev (= ${binary:Version}),
+ librust-jiff-icu-dev (= ${binary:Version}),
+ librust-jiff-icu-dev (= ${binary:Version}),
+ librust-jiff-icu-dev (= ${binary:Version})
 Breaks:
  rustc (<< 1.82~)
 Description: Conversion routines between Jiff and ICU4X - Rust source code

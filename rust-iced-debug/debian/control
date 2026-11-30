@@ -30,17 +30,17 @@ Provides:
  librust-iced-debugdev (= ${binary:Version}),
  librust-iced-debug+enable-dev (= ${binary:Version}),
  librust-iced-debug+hot-dev (= ${binary:Version}),
- librust-iced-debug-0-dev (= ${binary:Version}),
  librust-iced-debug-dev (= ${binary:Version}),
- librust-iced-debug-0+enable-dev (= ${binary:Version}),
- librust-iced-debug-0+hot-dev (= ${binary:Version}),
- librust-iced-debug-0.14-dev (= ${binary:Version}),
  librust-iced-debug-dev (= ${binary:Version}),
- librust-iced-debug-0.14+enable-dev (= ${binary:Version}),
- librust-iced-debug-0.14+hot-dev (= ${binary:Version}),
- librust-iced-debug-0.14.0-dev (= ${binary:Version}),
  librust-iced-debug-dev (= ${binary:Version}),
- librust-iced-debug-0.14.0+enable-dev (= ${binary:Version}),
- librust-iced-debug-0.14.0+hot-dev (= ${binary:Version})
+ librust-iced-debug-dev (= ${binary:Version}),
+ librust-iced-debug-dev (= ${binary:Version}),
+ librust-iced-debug-dev (= ${binary:Version}),
+ librust-iced-debug-dev (= ${binary:Version}),
+ librust-iced-debug-dev (= ${binary:Version}),
+ librust-iced-debug-dev (= ${binary:Version}),
+ librust-iced-debug-dev (= ${binary:Version}),
+ librust-iced-debug-dev (= ${binary:Version}),
+ librust-iced-debug-dev (= ${binary:Version})
 Description: Pluggable API for debugging iced applications - Rust source code
  Source code for Debianized Rust crate "iced_debug"

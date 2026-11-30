@@ -24,11 +24,11 @@ Depends: ${misc:Depends},
  librust-linked-hash-map-dev
 Provides:
  librust-yaml-rustdev (= ${binary:Version}),
- librust-yaml-rust-0-dev (= ${binary:Version}),
  librust-yaml-rust-dev (= ${binary:Version}),
- librust-yaml-rust-0.4-dev (= ${binary:Version}),
  librust-yaml-rust-dev (= ${binary:Version}),
- librust-yaml-rust-0.4.5-dev (= ${binary:Version}),
+ librust-yaml-rust-dev (= ${binary:Version}),
+ librust-yaml-rust-dev (= ${binary:Version}),
+ librust-yaml-rust-dev (= ${binary:Version}),
  librust-yaml-rust-dev (= ${binary:Version})
 Description: Missing YAML 1.2 parser for rust - Rust source code
  Source code for Debianized Rust crate "yaml-rust"

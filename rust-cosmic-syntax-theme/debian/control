@@ -8,7 +8,7 @@ Build-Depends: libdebhelper-perl,
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-handlebars-4-dev <!nocheck>,
+ librust-handlebars-dev <!nocheck>,
  librust-serde-dev <!nocheck>,
  librust-toml-0.8-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
@@ -21,7 +21,7 @@ Package: librust-cosmic-syntax-theme-dev
 Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
- librust-handlebars-4-dev,
+ librust-handlebars-dev,
  librust-serde-dev,
  librust-toml-0.8-dev
 Description: COSMIC syntax highlighting theme - Rust source code

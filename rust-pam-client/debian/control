@@ -10,9 +10,9 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-bitflags-1-dev <!nocheck>,
  librust-enum-repr-dev <!nocheck>,
- librust-libc-0.2-dev <!nocheck>,
- librust-pam-sys-1-dev <!nocheck>,
- librust-rpassword-6-dev <!nocheck>,
+ librust-libc-dev <!nocheck>,
+ librust-pam-sys-dev <!nocheck>,
+ librust-rpassword-dev <!nocheck>,
  librust-rustversion-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
@@ -26,9 +26,9 @@ Multi-Arch: same
 Depends: ${misc:Depends},
  librust-bitflags-1-dev,
  librust-enum-repr-dev,
- librust-libc-0.2-dev,
- librust-pam-sys-1-dev,
- librust-rpassword-6-dev,
+ librust-libc-dev,
+ librust-pam-sys-dev,
+ librust-rpassword-dev,
  librust-rustversion-dev
 Description: Application API wrapper to Pluggable Authentication Modules - Rust source code
  This package contains the Rust source code for the Debianized crate

@@ -8,7 +8,7 @@ Build-Depends: libdebhelper-perl,
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-libc-0.2-dev <!nocheck>,
+ librust-libc-dev <!nocheck>,
  librust-thiserror-1-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
@@ -22,15 +22,15 @@ Package: librust-pwd-dev
 Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
- librust-libc-0.2-dev,
+ librust-libc-dev,
  librust-thiserror-1-dev
 Provides:
  librust-pwddev (= ${binary:Version}),
- librust-pwd-1-dev (= ${binary:Version}),
  librust-pwd-dev (= ${binary:Version}),
- librust-pwd-1.4-dev (= ${binary:Version}),
  librust-pwd-dev (= ${binary:Version}),
- librust-pwd-1.4.0-dev (= ${binary:Version}),
+ librust-pwd-dev (= ${binary:Version}),
+ librust-pwd-dev (= ${binary:Version}),
+ librust-pwd-dev (= ${binary:Version}),
  librust-pwd-dev (= ${binary:Version})
 Description: Safe interface to pwd.h - Rust source code
  Source code for Debianized Rust crate "pwd"

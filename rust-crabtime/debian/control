@@ -26,14 +26,14 @@ Depends: ${misc:Depends},
 Provides:
  librust-crabtimedev (= ${binary:Version}),
  librust-crabtime+std-dev (= ${binary:Version}),
- librust-crabtime-1-dev (= ${binary:Version}),
  librust-crabtime-dev (= ${binary:Version}),
- librust-crabtime-1+std-dev (= ${binary:Version}),
- librust-crabtime-1.1-dev (= ${binary:Version}),
  librust-crabtime-dev (= ${binary:Version}),
- librust-crabtime-1.1+std-dev (= ${binary:Version}),
- librust-crabtime-1.1.4-dev (= ${binary:Version}),
  librust-crabtime-dev (= ${binary:Version}),
- librust-crabtime-1.1.4+std-dev (= ${binary:Version})
+ librust-crabtime-dev (= ${binary:Version}),
+ librust-crabtime-dev (= ${binary:Version}),
+ librust-crabtime-dev (= ${binary:Version}),
+ librust-crabtime-dev (= ${binary:Version}),
+ librust-crabtime-dev (= ${binary:Version}),
+ librust-crabtime-dev (= ${binary:Version})
 Description: Powerful yet easy-to-use Rust macro that generates code by evaluating inline Rust logic at compile time - Rust source code
  Source code for Debianized Rust crate "crabtime"

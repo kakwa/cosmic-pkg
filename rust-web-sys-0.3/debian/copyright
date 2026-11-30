@@ -1,7 +1,0 @@
-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: web-sys
-Source: https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/web-sys
-
-Files: *
-Copyright: FIXME kakwa <carpentier.pf@gmail.com>
-License: MIT OR Apache-2.0

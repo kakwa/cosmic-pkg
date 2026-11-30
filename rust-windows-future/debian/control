@@ -8,7 +8,7 @@ Build-Depends: libdebhelper-perl,
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-windows-core-0.62-dev <!nocheck>,
+ librust-windows-core-dev <!nocheck>,
  librust-windows-link-dev <!nocheck>,
  librust-windows-threading-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
@@ -21,7 +21,7 @@ Package: librust-windows-future-dev
 Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
- librust-windows-core-0.62-dev,
+ librust-windows-core-dev,
  librust-windows-link-dev,
  librust-windows-threading-dev
 Description: Windows async types

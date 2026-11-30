@@ -9,7 +9,7 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-enquote-dev <!nocheck>,
- librust-rust-ini-0.12-dev <!nocheck>,
+ librust-rust-ini-dev <!nocheck>,
  librust-winapi-dev <!nocheck>,
  librust-winreg-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
@@ -25,7 +25,7 @@ Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
  librust-enquote-dev,
- librust-rust-ini-0.12-dev,
+ librust-rust-ini-dev,
  librust-winapi-dev,
  librust-winreg-dev
 Provides:
@@ -33,20 +33,20 @@ Provides:
  librust-wallpaper+dirs-dev (= ${binary:Version}),
  librust-wallpaper+from-url-dev (= ${binary:Version}),
  librust-wallpaper+reqwest-dev (= ${binary:Version}),
- librust-wallpaper-3-dev (= ${binary:Version}),
  librust-wallpaper-dev (= ${binary:Version}),
- librust-wallpaper-3+dirs-dev (= ${binary:Version}),
- librust-wallpaper-3+from-url-dev (= ${binary:Version}),
- librust-wallpaper-3+reqwest-dev (= ${binary:Version}),
- librust-wallpaper-3.2-dev (= ${binary:Version}),
  librust-wallpaper-dev (= ${binary:Version}),
- librust-wallpaper-3.2+dirs-dev (= ${binary:Version}),
- librust-wallpaper-3.2+from-url-dev (= ${binary:Version}),
- librust-wallpaper-3.2+reqwest-dev (= ${binary:Version}),
- librust-wallpaper-3.2.0-dev (= ${binary:Version}),
  librust-wallpaper-dev (= ${binary:Version}),
- librust-wallpaper-3.2.0+dirs-dev (= ${binary:Version}),
- librust-wallpaper-3.2.0+from-url-dev (= ${binary:Version}),
- librust-wallpaper-3.2.0+reqwest-dev (= ${binary:Version})
+ librust-wallpaper-dev (= ${binary:Version}),
+ librust-wallpaper-dev (= ${binary:Version}),
+ librust-wallpaper-dev (= ${binary:Version}),
+ librust-wallpaper-dev (= ${binary:Version}),
+ librust-wallpaper-dev (= ${binary:Version}),
+ librust-wallpaper-dev (= ${binary:Version}),
+ librust-wallpaper-dev (= ${binary:Version}),
+ librust-wallpaper-dev (= ${binary:Version}),
+ librust-wallpaper-dev (= ${binary:Version}),
+ librust-wallpaper-dev (= ${binary:Version}),
+ librust-wallpaper-dev (= ${binary:Version}),
+ librust-wallpaper-dev (= ${binary:Version})
 Description: Gets and sets the desktop wallpaper/background - Rust source code
  Source code for Debianized Rust crate "wallpaper"

@@ -22,11 +22,11 @@ Multi-Arch: same
 Depends: ${misc:Depends}
 Provides:
  librust-compile-warning+default-dev (= ${binary:Version}),
- librust-compile-warning-0-dev (= ${binary:Version}),
- librust-compile-warning-0+default-dev (= ${binary:Version}),
- librust-compile-warning-0.1-dev (= ${binary:Version}),
- librust-compile-warning-0.1+default-dev (= ${binary:Version}),
- librust-compile-warning-0.1.0-dev (= ${binary:Version}),
- librust-compile-warning-0.1.0+default-dev (= ${binary:Version})
+ librust-compile-warning-dev (= ${binary:Version}),
+ librust-compile-warning-dev (= ${binary:Version}),
+ librust-compile-warning-dev (= ${binary:Version}),
+ librust-compile-warning-dev (= ${binary:Version}),
+ librust-compile-warning-dev (= ${binary:Version}),
+ librust-compile-warning-dev (= ${binary:Version})
 Description: Proc macro that emits a compile-time warning - Rust source code
  Source code for Debianized Rust crate "compile_warning"

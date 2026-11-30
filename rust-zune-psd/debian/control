@@ -25,15 +25,15 @@ Depends: ${misc:Depends},
 Provides:
  librust-zune-psddev (= ${binary:Version}),
  librust-zune-psd+log-dev (= ${binary:Version}),
- librust-zune-psd-0-dev (= ${binary:Version}),
  librust-zune-psd-dev (= ${binary:Version}),
- librust-zune-psd-0+log-dev (= ${binary:Version}),
- librust-zune-psd-0.5-dev (= ${binary:Version}),
  librust-zune-psd-dev (= ${binary:Version}),
- librust-zune-psd-0.5+log-dev (= ${binary:Version}),
- librust-zune-psd-0.5.1-dev (= ${binary:Version}),
  librust-zune-psd-dev (= ${binary:Version}),
- librust-zune-psd-0.5.1+log-dev (= ${binary:Version})
+ librust-zune-psd-dev (= ${binary:Version}),
+ librust-zune-psd-dev (= ${binary:Version}),
+ librust-zune-psd-dev (= ${binary:Version}),
+ librust-zune-psd-dev (= ${binary:Version}),
+ librust-zune-psd-dev (= ${binary:Version}),
+ librust-zune-psd-dev (= ${binary:Version})
 Breaks:
  rustc (<< 1.70.0~)
 Description: Photoshop Simple PSD decoder - Rust source code

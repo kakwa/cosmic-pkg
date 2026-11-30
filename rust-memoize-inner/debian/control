@@ -31,14 +31,14 @@ Depends: ${misc:Depends},
 Provides:
  librust-memoize-innerdev (= ${binary:Version}),
  librust-memoize-inner+full-dev (= ${binary:Version}),
- librust-memoize-inner-0-dev (= ${binary:Version}),
  librust-memoize-inner-dev (= ${binary:Version}),
- librust-memoize-inner-0+full-dev (= ${binary:Version}),
- librust-memoize-inner-0.5-dev (= ${binary:Version}),
  librust-memoize-inner-dev (= ${binary:Version}),
- librust-memoize-inner-0.5+full-dev (= ${binary:Version}),
- librust-memoize-inner-0.5.1-dev (= ${binary:Version}),
  librust-memoize-inner-dev (= ${binary:Version}),
- librust-memoize-inner-0.5.1+full-dev (= ${binary:Version})
+ librust-memoize-inner-dev (= ${binary:Version}),
+ librust-memoize-inner-dev (= ${binary:Version}),
+ librust-memoize-inner-dev (= ${binary:Version}),
+ librust-memoize-inner-dev (= ${binary:Version}),
+ librust-memoize-inner-dev (= ${binary:Version}),
+ librust-memoize-inner-dev (= ${binary:Version})
 Description: Helper crate for memoize - Rust source code
  Source code for Debianized Rust crate "memoize-inner"

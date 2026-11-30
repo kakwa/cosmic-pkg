@@ -38,11 +38,11 @@ Depends: ${misc:Depends},
  librust-tokio-stream-dev
 Provides:
  librust-pop-launcherdev (= ${binary:Version}),
- librust-pop-launcher-1-dev (= ${binary:Version}),
  librust-pop-launcher-dev (= ${binary:Version}),
- librust-pop-launcher-1.2-dev (= ${binary:Version}),
  librust-pop-launcher-dev (= ${binary:Version}),
- librust-pop-launcher-1.2.7-dev (= ${binary:Version}),
+ librust-pop-launcher-dev (= ${binary:Version}),
+ librust-pop-launcher-dev (= ${binary:Version}),
+ librust-pop-launcher-dev (= ${binary:Version}),
  librust-pop-launcher-dev (= ${binary:Version})
 Description: Writing plugins and frontends for pop-launcher - Rust source code
  Source code for Debianized Rust crate "pop-launcher"

@@ -1,0 +1,27 @@
+Source: rust-core-foundation
+Section: rust
+Build-Depends: libdebhelper-perl,
+ libtoml-parser-perl,
+ libtoml-perl,
+ debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-core-foundation-sys-dev <!nocheck>,
+ librust-libc-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/servo/core-foundation-rs
+X-Cargo-Crate: core-foundation
+X-Cargo-Crate-Version: 0.10.1
+
+Package: librust-core-foundation-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-core-foundation-sys-dev,
+ librust-libc-dev
+Description: Bindings to Core Foundation for macOS
+ This package contains the Rust source code for the Debianized crate
+ "core-foundation" (0.10.1).

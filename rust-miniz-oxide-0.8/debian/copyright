@@ -1,7 +1,0 @@
-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: miniz_oxide
-Source: https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide
-
-Files: *
-Copyright: FIXME kakwa <carpentier.pf@gmail.com>
-License: MIT OR Zlib OR Apache-2.0

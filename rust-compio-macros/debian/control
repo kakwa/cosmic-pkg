@@ -30,11 +30,11 @@ Depends: ${misc:Depends},
  librust-syn-2-dev
 Provides:
  librust-compio-macrosdev (= ${binary:Version}),
- librust-compio-macros-0-dev (= ${binary:Version}),
  librust-compio-macros-dev (= ${binary:Version}),
- librust-compio-macros-0.1-dev (= ${binary:Version}),
  librust-compio-macros-dev (= ${binary:Version}),
- librust-compio-macros-0.1.2-dev (= ${binary:Version}),
+ librust-compio-macros-dev (= ${binary:Version}),
+ librust-compio-macros-dev (= ${binary:Version}),
+ librust-compio-macros-dev (= ${binary:Version}),
  librust-compio-macros-dev (= ${binary:Version})
 Description: Proc macro of compio - Rust source code
  Source code for Debianized Rust crate "compio-macros"

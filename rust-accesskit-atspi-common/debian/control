@@ -27,15 +27,15 @@ Depends: ${misc:Depends},
 Provides:
  librust-accesskit-atspi-commondev (= ${binary:Version}),
  librust-accesskit-atspi-common+simplified-api-dev (= ${binary:Version}),
- librust-accesskit-atspi-common-0-dev (= ${binary:Version}),
  librust-accesskit-atspi-common-dev (= ${binary:Version}),
- librust-accesskit-atspi-common-0+simplified-api-dev (= ${binary:Version}),
- librust-accesskit-atspi-common-0.15-dev (= ${binary:Version}),
  librust-accesskit-atspi-common-dev (= ${binary:Version}),
- librust-accesskit-atspi-common-0.15+simplified-api-dev (= ${binary:Version}),
- librust-accesskit-atspi-common-0.15.0-dev (= ${binary:Version}),
  librust-accesskit-atspi-common-dev (= ${binary:Version}),
- librust-accesskit-atspi-common-0.15.0+simplified-api-dev (= ${binary:Version})
+ librust-accesskit-atspi-common-dev (= ${binary:Version}),
+ librust-accesskit-atspi-common-dev (= ${binary:Version}),
+ librust-accesskit-atspi-common-dev (= ${binary:Version}),
+ librust-accesskit-atspi-common-dev (= ${binary:Version}),
+ librust-accesskit-atspi-common-dev (= ${binary:Version}),
+ librust-accesskit-atspi-common-dev (= ${binary:Version})
 Breaks:
  rustc (<< 1.77.2~)
 Description: AccessKit UI accessibility infrastructure: core AT-SPI translation layer - Rust source code

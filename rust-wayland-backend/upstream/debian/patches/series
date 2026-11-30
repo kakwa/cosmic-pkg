@@ -1,5 +1,0 @@
-restore-missing-dev-depends.diff
-disable-tests-missing-testdata.diff
-disable-destroy-object-tests.diff
-drop-raw-window-handle-0.5.diff
-remove-dlopen.diff

@@ -10,7 +10,7 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-bitflags-dev <!nocheck>,
  librust-block2-dev <!nocheck>,
- librust-libc-0.2-dev <!nocheck>,
+ librust-libc-dev <!nocheck>,
  librust-objc2-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
@@ -26,7 +26,7 @@ Multi-Arch: same
 Depends: ${misc:Depends},
  librust-bitflags-dev,
  librust-block2-dev,
- librust-libc-0.2-dev,
+ librust-libc-dev,
  librust-objc2-dev
 Provides:
  librust-dispatch2+alloc-dev (= ${binary:Version}),
@@ -35,27 +35,27 @@ Provides:
  librust-dispatch2+libc-dev (= ${binary:Version}),
  librust-dispatch2+objc2-dev (= ${binary:Version}),
  librust-dispatch2+std-dev (= ${binary:Version}),
- librust-dispatch2-0-dev (= ${binary:Version}),
- librust-dispatch2-0+alloc-dev (= ${binary:Version}),
- librust-dispatch2-0+block2-dev (= ${binary:Version}),
  librust-dispatch2-dev (= ${binary:Version}),
- librust-dispatch2-0+libc-dev (= ${binary:Version}),
- librust-dispatch2-0+objc2-dev (= ${binary:Version}),
- librust-dispatch2-0+std-dev (= ${binary:Version}),
- librust-dispatch2-0.3-dev (= ${binary:Version}),
- librust-dispatch2-0.3+alloc-dev (= ${binary:Version}),
- librust-dispatch2-0.3+block2-dev (= ${binary:Version}),
  librust-dispatch2-dev (= ${binary:Version}),
- librust-dispatch2-0.3+libc-dev (= ${binary:Version}),
- librust-dispatch2-0.3+objc2-dev (= ${binary:Version}),
- librust-dispatch2-0.3+std-dev (= ${binary:Version}),
- librust-dispatch2-0.3.1-dev (= ${binary:Version}),
- librust-dispatch2-0.3.1+alloc-dev (= ${binary:Version}),
- librust-dispatch2-0.3.1+block2-dev (= ${binary:Version}),
  librust-dispatch2-dev (= ${binary:Version}),
- librust-dispatch2-0.3.1+libc-dev (= ${binary:Version}),
- librust-dispatch2-0.3.1+objc2-dev (= ${binary:Version}),
- librust-dispatch2-0.3.1+std-dev (= ${binary:Version})
+ librust-dispatch2-dev (= ${binary:Version}),
+ librust-dispatch2-dev (= ${binary:Version}),
+ librust-dispatch2-dev (= ${binary:Version}),
+ librust-dispatch2-dev (= ${binary:Version}),
+ librust-dispatch2-dev (= ${binary:Version}),
+ librust-dispatch2-dev (= ${binary:Version}),
+ librust-dispatch2-dev (= ${binary:Version}),
+ librust-dispatch2-dev (= ${binary:Version}),
+ librust-dispatch2-dev (= ${binary:Version}),
+ librust-dispatch2-dev (= ${binary:Version}),
+ librust-dispatch2-dev (= ${binary:Version}),
+ librust-dispatch2-dev (= ${binary:Version}),
+ librust-dispatch2-dev (= ${binary:Version}),
+ librust-dispatch2-dev (= ${binary:Version}),
+ librust-dispatch2-dev (= ${binary:Version}),
+ librust-dispatch2-dev (= ${binary:Version}),
+ librust-dispatch2-dev (= ${binary:Version}),
+ librust-dispatch2-dev (= ${binary:Version})
 Breaks:
  rustc (<< 1.71~)
 Description: Bindings and wrappers for Apple's Grand Central Dispatch (GCD) - Rust source code

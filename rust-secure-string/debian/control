@@ -8,7 +8,7 @@ Build-Depends: libdebhelper-perl,
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-libc-0.2-dev <!nocheck>,
+ librust-libc-dev <!nocheck>,
  librust-zeroize-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
@@ -23,19 +23,19 @@ Package: librust-secure-string-dev
 Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
- librust-libc-0.2-dev,
+ librust-libc-dev,
  librust-zeroize-dev
 Provides:
  librust-secure-stringdev (= ${binary:Version}),
  librust-secure-string+serde-dev (= ${binary:Version}),
- librust-secure-string-0-dev (= ${binary:Version}),
  librust-secure-string-dev (= ${binary:Version}),
- librust-secure-string-0+serde-dev (= ${binary:Version}),
- librust-secure-string-0.3-dev (= ${binary:Version}),
  librust-secure-string-dev (= ${binary:Version}),
- librust-secure-string-0.3+serde-dev (= ${binary:Version}),
- librust-secure-string-0.3.0-dev (= ${binary:Version}),
  librust-secure-string-dev (= ${binary:Version}),
- librust-secure-string-0.3.0+serde-dev (= ${binary:Version})
+ librust-secure-string-dev (= ${binary:Version}),
+ librust-secure-string-dev (= ${binary:Version}),
+ librust-secure-string-dev (= ${binary:Version}),
+ librust-secure-string-dev (= ${binary:Version}),
+ librust-secure-string-dev (= ${binary:Version}),
+ librust-secure-string-dev (= ${binary:Version})
 Description: Data type suitable for storing sensitive information such as passwords and private keys in memory, featuring constant time equality, mlock and zeroing out - Rust source code
  Source code for Debianized Rust crate "secure-string"

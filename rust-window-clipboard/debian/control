@@ -34,11 +34,11 @@ Depends: ${misc:Depends},
  librust-thiserror-dev
 Provides:
  librust-window-clipboarddev (= ${binary:Version}),
- librust-window-clipboard-0-dev (= ${binary:Version}),
  librust-window-clipboard-dev (= ${binary:Version}),
- librust-window-clipboard-0.5-dev (= ${binary:Version}),
- librust-window-clipboard-0.5+x11-dev (= ${binary:Version}),
- librust-window-clipboard-0.5+wayland-dev (= ${binary:Version}),
- librust-window-clipboard-0.5.1-dev (= ${binary:Version})
+ librust-window-clipboard-dev (= ${binary:Version}),
+ librust-window-clipboard-dev (= ${binary:Version}),
+ librust-window-clipboard-dev (= ${binary:Version}),
+ librust-window-clipboard-dev (= ${binary:Version}),
+ librust-window-clipboard-dev (= ${binary:Version})
 Description: Clipboard implementation for window_clipboard - Rust source code
  Source code for Debianized Rust crate "window_clipboard"

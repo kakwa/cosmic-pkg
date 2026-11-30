@@ -22,11 +22,11 @@ Multi-Arch: same
 Depends: ${misc:Depends}
 Provides:
  librust-local-event+default-dev (= ${binary:Version}),
- librust-local-event-0-dev (= ${binary:Version}),
- librust-local-event-0+default-dev (= ${binary:Version}),
- librust-local-event-0.1-dev (= ${binary:Version}),
- librust-local-event-0.1+default-dev (= ${binary:Version}),
- librust-local-event-0.1.1-dev (= ${binary:Version}),
- librust-local-event-0.1.1+default-dev (= ${binary:Version})
+ librust-local-event-dev (= ${binary:Version}),
+ librust-local-event-dev (= ${binary:Version}),
+ librust-local-event-dev (= ${binary:Version}),
+ librust-local-event-dev (= ${binary:Version}),
+ librust-local-event-dev (= ${binary:Version}),
+ librust-local-event-dev (= ${binary:Version})
 Description: Single-threaded version of `event_listener` - Rust source code
  Source code for Debianized Rust crate "local-event"

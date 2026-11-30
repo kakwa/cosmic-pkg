@@ -13,7 +13,7 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  librust-log-dev <!nocheck>,
  librust-tokio-dev <!nocheck>,
  librust-tokio-stream-dev <!nocheck>,
- librust-zbus-5-dev <!nocheck>
+ librust-zbus-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Homepage: https://github.com/pop-os/cosmic-settings
@@ -29,7 +29,7 @@ Depends: ${misc:Depends},
  librust-log-dev,
  librust-tokio-dev,
  librust-tokio-stream-dev,
- librust-zbus-5-dev
+ librust-zbus-dev
 Description: COSMIC settings daemon subscription - Rust source code
  This package contains the Rust source code for the Debianized crate
  "cosmic-settings-daemon-subscription" (1.11.0).

@@ -30,17 +30,17 @@ Provides:
  librust-i2c-linuxdev (= ${binary:Version}),
  librust-i2c-linux+i2c-dev (= ${binary:Version}),
  librust-i2c-linux+udev-dev (= ${binary:Version}),
- librust-i2c-linux-0-dev (= ${binary:Version}),
  librust-i2c-linux-dev (= ${binary:Version}),
- librust-i2c-linux-0+i2c-dev (= ${binary:Version}),
- librust-i2c-linux-0+udev-dev (= ${binary:Version}),
- librust-i2c-linux-0.1-dev (= ${binary:Version}),
  librust-i2c-linux-dev (= ${binary:Version}),
- librust-i2c-linux-0.1+i2c-dev (= ${binary:Version}),
- librust-i2c-linux-0.1+udev-dev (= ${binary:Version}),
- librust-i2c-linux-0.1.2-dev (= ${binary:Version}),
  librust-i2c-linux-dev (= ${binary:Version}),
- librust-i2c-linux-0.1.2+i2c-dev (= ${binary:Version}),
- librust-i2c-linux-0.1.2+udev-dev (= ${binary:Version})
+ librust-i2c-linux-dev (= ${binary:Version}),
+ librust-i2c-linux-dev (= ${binary:Version}),
+ librust-i2c-linux-dev (= ${binary:Version}),
+ librust-i2c-linux-dev (= ${binary:Version}),
+ librust-i2c-linux-dev (= ${binary:Version}),
+ librust-i2c-linux-dev (= ${binary:Version}),
+ librust-i2c-linux-dev (= ${binary:Version}),
+ librust-i2c-linux-dev (= ${binary:Version}),
+ librust-i2c-linux-dev (= ${binary:Version})
 Description: Linux I2C device interface - Rust source code
  Source code for Debianized Rust crate "i2c-linux"

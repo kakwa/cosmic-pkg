@@ -1,0 +1,23 @@
+Source: rust-windows-x86-64-gnullvm
+Section: rust
+Build-Depends: libdebhelper-perl,
+ libtoml-parser-perl,
+ libtoml-perl,
+ debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/microsoft/windows-rs
+X-Cargo-Crate: windows_x86_64_gnullvm
+X-Cargo-Crate-Version: 0.53.1
+
+Package: librust-windows-x86-64-gnullvm-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}
+Description: Import lib for Windows
+ This package contains the Rust source code for the Debianized crate
+ "windows_x86_64_gnullvm" (0.53.1).

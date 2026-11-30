@@ -28,9 +28,9 @@ Depends: ${misc:Depends},
  librust-thiserror-dev
 Provides:
  librust-iced-rendererdev (= ${binary:Version}),
- librust-iced-renderer-0-dev (= ${binary:Version}),
  librust-iced-renderer-dev (= ${binary:Version}),
- librust-iced-renderer-0.14-dev (= ${binary:Version}),
- librust-iced-renderer-0.14.0-dev (= ${binary:Version})
+ librust-iced-renderer-dev (= ${binary:Version}),
+ librust-iced-renderer-dev (= ${binary:Version}),
+ librust-iced-renderer-dev (= ${binary:Version})
 Description: Official renderer for iced - Rust source code
  Source code for Debianized Rust crate "iced_renderer"

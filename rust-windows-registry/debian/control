@@ -9,8 +9,8 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-windows-link-dev <!nocheck>,
- librust-windows-result-0.4-dev <!nocheck>,
- librust-windows-strings-0.5-dev <!nocheck>
+ librust-windows-result-dev <!nocheck>,
+ librust-windows-strings-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Homepage: https://github.com/microsoft/windows-rs
@@ -22,8 +22,8 @@ Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
  librust-windows-link-dev,
- librust-windows-result-0.4-dev,
- librust-windows-strings-0.5-dev
+ librust-windows-result-dev,
+ librust-windows-strings-dev
 Description: Windows registry
  This package contains the Rust source code for the Debianized crate
  "windows-registry" (0.6.1).

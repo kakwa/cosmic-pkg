@@ -1,0 +1,31 @@
+Source: rust-windows
+Section: rust
+Build-Depends: libdebhelper-perl,
+ libtoml-parser-perl,
+ libtoml-perl,
+ debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-windows-collections-dev <!nocheck>,
+ librust-windows-core-dev <!nocheck>,
+ librust-windows-future-dev <!nocheck>,
+ librust-windows-numerics-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/microsoft/windows-rs
+X-Cargo-Crate: windows
+X-Cargo-Crate-Version: 0.62.2
+
+Package: librust-windows-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-windows-collections-dev,
+ librust-windows-core-dev,
+ librust-windows-future-dev,
+ librust-windows-numerics-dev
+Description: Rust for Windows
+ This package contains the Rust source code for the Debianized crate
+ "windows" (0.62.2).

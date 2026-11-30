@@ -29,11 +29,11 @@ Depends: ${misc:Depends},
  librust-thiserror-dev
 Provides:
  librust-see+default-dev (= ${binary:Version}),
- librust-see-0-dev (= ${binary:Version}),
- librust-see-0+default-dev (= ${binary:Version}),
- librust-see-0.1-dev (= ${binary:Version}),
- librust-see-0.1+default-dev (= ${binary:Version}),
- librust-see-0.1.1-dev (= ${binary:Version}),
- librust-see-0.1.1+default-dev (= ${binary:Version})
+ librust-see-dev (= ${binary:Version}),
+ librust-see-dev (= ${binary:Version}),
+ librust-see-dev (= ${binary:Version}),
+ librust-see-dev (= ${binary:Version}),
+ librust-see-dev (= ${binary:Version}),
+ librust-see-dev (= ${binary:Version})
 Description: High-performance, asynchronous runtime-agnostic alternative to tokio::sync::watch - Rust source code
  Source code for Debianized Rust crate "see"

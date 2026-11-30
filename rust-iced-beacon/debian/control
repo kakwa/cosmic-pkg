@@ -38,11 +38,11 @@ Depends: ${misc:Depends},
  librust-tokio-dev
 Provides:
  librust-iced-beacon+default-dev (= ${binary:Version}),
- librust-iced-beacon-0-dev (= ${binary:Version}),
- librust-iced-beacon-0+default-dev (= ${binary:Version}),
- librust-iced-beacon-0.14-dev (= ${binary:Version}),
- librust-iced-beacon-0.14+default-dev (= ${binary:Version}),
- librust-iced-beacon-0.14.0-dev (= ${binary:Version}),
- librust-iced-beacon-0.14.0+default-dev (= ${binary:Version})
+ librust-iced-beacon-dev (= ${binary:Version}),
+ librust-iced-beacon-dev (= ${binary:Version}),
+ librust-iced-beacon-dev (= ${binary:Version}),
+ librust-iced-beacon-dev (= ${binary:Version}),
+ librust-iced-beacon-dev (= ${binary:Version}),
+ librust-iced-beacon-dev (= ${binary:Version})
 Description: Client/server protocol to monitor and supervise iced applications - Rust source code
  Source code for Debianized Rust crate "iced_beacon"

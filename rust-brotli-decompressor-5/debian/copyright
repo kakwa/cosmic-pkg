@@ -1,7 +1,0 @@
-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: brotli-decompressor
-Source: https://github.com/dropbox/rust-brotli-decompressor
-
-Files: *
-Copyright: FIXME kakwa <carpentier.pf@gmail.com>
-License: BSD-3-Clause/MIT

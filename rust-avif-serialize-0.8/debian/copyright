@@ -1,7 +1,0 @@
-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: avif-serialize
-Source: https://github.com/kornelski/avif-serialize
-
-Files: *
-Copyright: FIXME kakwa <carpentier.pf@gmail.com>
-License: BSD-3-Clause

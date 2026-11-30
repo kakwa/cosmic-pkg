@@ -1,0 +1,45 @@
+Source: rust-objc2-ui-kit
+Section: rust
+Build-Depends: libdebhelper-perl,
+ libtoml-parser-perl,
+ libtoml-perl,
+ debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-bitflags-dev <!nocheck>,
+ librust-block2-dev <!nocheck>,
+ librust-objc2-cloud-kit-dev <!nocheck>,
+ librust-objc2-core-data-dev <!nocheck>,
+ librust-objc2-core-foundation-dev <!nocheck>,
+ librust-objc2-core-graphics-dev <!nocheck>,
+ librust-objc2-core-image-dev <!nocheck>,
+ librust-objc2-core-text-dev <!nocheck>,
+ librust-objc2-dev <!nocheck>,
+ librust-objc2-foundation-dev <!nocheck>,
+ librust-objc2-quartz-core-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Homepage: https://github.com/madsmtm/objc2
+X-Cargo-Crate: objc2-ui-kit
+X-Cargo-Crate-Version: 0.3.2
+
+Package: librust-objc2-ui-kit-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-bitflags-dev,
+ librust-block2-dev,
+ librust-objc2-cloud-kit-dev,
+ librust-objc2-core-data-dev,
+ librust-objc2-core-foundation-dev,
+ librust-objc2-core-graphics-dev,
+ librust-objc2-core-image-dev,
+ librust-objc2-core-text-dev,
+ librust-objc2-dev,
+ librust-objc2-foundation-dev,
+ librust-objc2-quartz-core-dev
+Description: Bindings to the UIKit framework
+ This package contains the Rust source code for the Debianized crate
+ "objc2-ui-kit" (0.3.2).

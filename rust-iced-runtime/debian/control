@@ -34,17 +34,17 @@ Provides:
  librust-iced-runtimedev (= ${binary:Version}),
  librust-iced-runtime+selector-dev (= ${binary:Version}),
  librust-iced-runtime+sipper-dev (= ${binary:Version}),
- librust-iced-runtime-0-dev (= ${binary:Version}),
  librust-iced-runtime-dev (= ${binary:Version}),
- librust-iced-runtime-0+selector-dev (= ${binary:Version}),
- librust-iced-runtime-0+sipper-dev (= ${binary:Version}),
- librust-iced-runtime-0.14-dev (= ${binary:Version}),
  librust-iced-runtime-dev (= ${binary:Version}),
- librust-iced-runtime-0.14+selector-dev (= ${binary:Version}),
- librust-iced-runtime-0.14+sipper-dev (= ${binary:Version}),
- librust-iced-runtime-0.14.0-dev (= ${binary:Version}),
  librust-iced-runtime-dev (= ${binary:Version}),
- librust-iced-runtime-0.14.0+selector-dev (= ${binary:Version}),
- librust-iced-runtime-0.14.0+sipper-dev (= ${binary:Version})
+ librust-iced-runtime-dev (= ${binary:Version}),
+ librust-iced-runtime-dev (= ${binary:Version}),
+ librust-iced-runtime-dev (= ${binary:Version}),
+ librust-iced-runtime-dev (= ${binary:Version}),
+ librust-iced-runtime-dev (= ${binary:Version}),
+ librust-iced-runtime-dev (= ${binary:Version}),
+ librust-iced-runtime-dev (= ${binary:Version}),
+ librust-iced-runtime-dev (= ${binary:Version}),
+ librust-iced-runtime-dev (= ${binary:Version})
 Description: Renderer-agnostic runtime for iced - Rust source code
  Source code for Debianized Rust crate "iced_runtime"

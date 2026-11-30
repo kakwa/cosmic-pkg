@@ -12,7 +12,7 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  librust-iced-futures-dev <!nocheck>,
  librust-num-derive-dev <!nocheck>,
  librust-num-traits-dev <!nocheck>,
- librust-smithay-client-toolkit-0.20-dev <!nocheck>,
+ librust-smithay-client-toolkit-dev <!nocheck>,
  librust-tokio-dev <!nocheck>,
  librust-tracing-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
@@ -29,7 +29,7 @@ Depends: ${misc:Depends},
  librust-iced-futures-dev,
  librust-num-derive-dev,
  librust-num-traits-dev,
- librust-smithay-client-toolkit-0.20-dev,
+ librust-smithay-client-toolkit-dev,
  librust-tokio-dev,
  librust-tracing-dev
 Description: COSMIC settings a11y-manager subscription - Rust source code

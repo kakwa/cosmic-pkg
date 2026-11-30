@@ -1,4 +1,0 @@
-Test-Command: /usr/share/cargo/bin/cargo-auto-test matchit 0.8.4 --all-targets
-Features: test-name=librust-matchit-dev:default
-Depends: dh-cargo (>= 33~), rustc, @
-Restrictions: allow-stderr

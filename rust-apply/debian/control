@@ -22,11 +22,11 @@ Multi-Arch: same
 Depends: ${misc:Depends}
 Provides:
  librust-applydev (= ${binary:Version}),
- librust-apply-0-dev (= ${binary:Version}),
  librust-apply-dev (= ${binary:Version}),
- librust-apply-0.3-dev (= ${binary:Version}),
  librust-apply-dev (= ${binary:Version}),
- librust-apply-0.3.0-dev (= ${binary:Version}),
+ librust-apply-dev (= ${binary:Version}),
+ librust-apply-dev (= ${binary:Version}),
+ librust-apply-dev (= ${binary:Version}),
  librust-apply-dev (= ${binary:Version})
 Description: Tiny library for chaining free functions into method call chains - Rust source code
  Source code for Debianized Rust crate "apply"

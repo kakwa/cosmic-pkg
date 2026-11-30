@@ -1,7 +1,0 @@
-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: clang-sys
-Source: https://github.com/KyleMayes/clang-sys
-
-Files: *
-Copyright: FIXME kakwa <carpentier.pf@gmail.com>
-License: Apache-2.0

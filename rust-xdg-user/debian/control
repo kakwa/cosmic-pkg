@@ -9,7 +9,7 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-home-dev <!nocheck>,
- librust-libc-0.2-dev <!nocheck>
+ librust-libc-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/xdg-user]
@@ -23,14 +23,14 @@ Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
  librust-home-dev,
- librust-libc-0.2-dev
+ librust-libc-dev
 Provides:
  librust-xdg-userdev (= ${binary:Version}),
- librust-xdg-user-0-dev (= ${binary:Version}),
  librust-xdg-user-dev (= ${binary:Version}),
- librust-xdg-user-0.2-dev (= ${binary:Version}),
  librust-xdg-user-dev (= ${binary:Version}),
- librust-xdg-user-0.2.1-dev (= ${binary:Version}),
+ librust-xdg-user-dev (= ${binary:Version}),
+ librust-xdg-user-dev (= ${binary:Version}),
+ librust-xdg-user-dev (= ${binary:Version}),
  librust-xdg-user-dev (= ${binary:Version})
 Description: Accessing common user file directories according to `xdg-user-dirs` - Rust source code
  Source code for Debianized Rust crate "xdg-user"

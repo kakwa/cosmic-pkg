@@ -12,7 +12,7 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  librust-derive-builder-dev <!nocheck>,
  librust-jiff-dev <!nocheck>,
  librust-procfs-dev <!nocheck>,
- librust-zbus-5-dev <!nocheck>,
+ librust-zbus-dev <!nocheck>,
  librust-zvariant-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
@@ -28,7 +28,7 @@ Depends: ${misc:Depends},
  librust-derive-builder-dev,
  librust-jiff-dev,
  librust-procfs-dev,
- librust-zbus-5-dev,
+ librust-zbus-dev,
  librust-zvariant-dev
 Description: NetworkManager dbus bindings for COSMIC - Rust source code
  This package contains the Rust source code for the Debianized crate

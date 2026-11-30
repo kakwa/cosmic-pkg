@@ -1,7 +1,0 @@
-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: owned_ttf_parser
-Source: https://github.com/alexheretic/owned-ttf-parser
-
-Files: *
-Copyright: FIXME kakwa <carpentier.pf@gmail.com>
-License: Apache-2.0

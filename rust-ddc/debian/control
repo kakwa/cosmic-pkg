@@ -24,11 +24,11 @@ Depends: ${misc:Depends},
  librust-mccs-dev
 Provides:
  librust-ddcdev (= ${binary:Version}),
- librust-ddc-0-dev (= ${binary:Version}),
  librust-ddc-dev (= ${binary:Version}),
- librust-ddc-0.2-dev (= ${binary:Version}),
  librust-ddc-dev (= ${binary:Version}),
- librust-ddc-0.2.2-dev (= ${binary:Version}),
+ librust-ddc-dev (= ${binary:Version}),
+ librust-ddc-dev (= ${binary:Version}),
+ librust-ddc-dev (= ${binary:Version}),
  librust-ddc-dev (= ${binary:Version})
 Description: DDC/CI monitor control - Rust source code
  Source code for Debianized Rust crate "ddc"

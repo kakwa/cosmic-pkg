@@ -13,7 +13,7 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  librust-iced-futures-dev <!nocheck>,
  librust-tokio-dev <!nocheck>,
  librust-tracing-dev <!nocheck>,
- librust-zbus-5-dev <!nocheck>
+ librust-zbus-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Homepage: https://github.com/pop-os/cosmic-settings
@@ -29,7 +29,7 @@ Depends: ${misc:Depends},
  librust-iced-futures-dev,
  librust-tokio-dev,
  librust-tracing-dev,
- librust-zbus-5-dev
+ librust-zbus-dev
 Description: COSMIC settings accessibility subscription - Rust source code
  This package contains the Rust source code for the Debianized crate
  "cosmic-settings-accessibility-subscription" (1.11.0).

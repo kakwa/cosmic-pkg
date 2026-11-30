@@ -8,7 +8,7 @@ Build-Depends: libdebhelper-perl,
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-windows-core-0.62-dev <!nocheck>
+ librust-windows-core-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
 Homepage: https://github.com/microsoft/windows-rs
@@ -19,7 +19,7 @@ Package: librust-windows-collections-dev
 Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
- librust-windows-core-0.62-dev
+ librust-windows-core-dev
 Description: Windows collection types
  This package contains the Rust source code for the Debianized crate
  "windows-collections" (0.3.2).

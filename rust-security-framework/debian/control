@@ -9,9 +9,9 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-bitflags-dev <!nocheck>,
- librust-core-foundation-0.10-dev <!nocheck>,
+ librust-core-foundation-dev <!nocheck>,
  librust-core-foundation-sys-dev <!nocheck>,
- librust-libc-0.2-dev <!nocheck>,
+ librust-libc-dev <!nocheck>,
  librust-security-framework-sys-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Standards-Version: 4.7.4
@@ -24,9 +24,9 @@ Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
  librust-bitflags-dev,
- librust-core-foundation-0.10-dev,
+ librust-core-foundation-dev,
  librust-core-foundation-sys-dev,
- librust-libc-0.2-dev,
+ librust-libc-dev,
  librust-security-framework-sys-dev
 Description: Security.framework bindings for macOS and iOS
  This package contains the Rust source code for the Debianized crate

@@ -29,14 +29,14 @@ Depends: ${misc:Depends},
 Provides:
  librust-io-uring-buf-ring+bytes-dev (= ${binary:Version}),
  librust-io-uring-buf-ringdev (= ${binary:Version}),
- librust-io-uring-buf-ring-0-dev (= ${binary:Version}),
- librust-io-uring-buf-ring-0+bytes-dev (= ${binary:Version}),
  librust-io-uring-buf-ring-dev (= ${binary:Version}),
- librust-io-uring-buf-ring-0.2-dev (= ${binary:Version}),
- librust-io-uring-buf-ring-0.2+bytes-dev (= ${binary:Version}),
  librust-io-uring-buf-ring-dev (= ${binary:Version}),
- librust-io-uring-buf-ring-0.2.3-dev (= ${binary:Version}),
- librust-io-uring-buf-ring-0.2.3+bytes-dev (= ${binary:Version}),
+ librust-io-uring-buf-ring-dev (= ${binary:Version}),
+ librust-io-uring-buf-ring-dev (= ${binary:Version}),
+ librust-io-uring-buf-ring-dev (= ${binary:Version}),
+ librust-io-uring-buf-ring-dev (= ${binary:Version}),
+ librust-io-uring-buf-ring-dev (= ${binary:Version}),
+ librust-io-uring-buf-ring-dev (= ${binary:Version}),
  librust-io-uring-buf-ring-dev (= ${binary:Version})
 Breaks:
  rustc (<< 1.79.0~)

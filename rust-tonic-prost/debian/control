@@ -28,11 +28,11 @@ Depends: ${misc:Depends},
  librust-tonic-dev
 Provides:
  librust-tonic-prostdev (= ${binary:Version}),
- librust-tonic-prost-0-dev (= ${binary:Version}),
  librust-tonic-prost-dev (= ${binary:Version}),
- librust-tonic-prost-0.14-dev (= ${binary:Version}),
  librust-tonic-prost-dev (= ${binary:Version}),
- librust-tonic-prost-0.14.6-dev (= ${binary:Version}),
+ librust-tonic-prost-dev (= ${binary:Version}),
+ librust-tonic-prost-dev (= ${binary:Version}),
+ librust-tonic-prost-dev (= ${binary:Version}),
  librust-tonic-prost-dev (= ${binary:Version})
 Breaks:
  rustc (<< 1.88~)

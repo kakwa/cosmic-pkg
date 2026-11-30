@@ -29,21 +29,21 @@ Provides:
  librust-keyboard-types+serde-dev (= ${binary:Version}),
  librust-keyboard-types+std-dev (= ${binary:Version}),
  librust-keyboard-types+webdriver-dev (= ${binary:Version}),
- librust-keyboard-types-0-dev (= ${binary:Version}),
  librust-keyboard-types-dev (= ${binary:Version}),
- librust-keyboard-types-0+serde-dev (= ${binary:Version}),
- librust-keyboard-types-0+std-dev (= ${binary:Version}),
- librust-keyboard-types-0+webdriver-dev (= ${binary:Version}),
- librust-keyboard-types-0.8-dev (= ${binary:Version}),
  librust-keyboard-types-dev (= ${binary:Version}),
- librust-keyboard-types-0.8+serde-dev (= ${binary:Version}),
- librust-keyboard-types-0.8+std-dev (= ${binary:Version}),
- librust-keyboard-types-0.8+webdriver-dev (= ${binary:Version}),
- librust-keyboard-types-0.8.3-dev (= ${binary:Version}),
  librust-keyboard-types-dev (= ${binary:Version}),
- librust-keyboard-types-0.8.3+serde-dev (= ${binary:Version}),
- librust-keyboard-types-0.8.3+std-dev (= ${binary:Version}),
- librust-keyboard-types-0.8.3+webdriver-dev (= ${binary:Version})
+ librust-keyboard-types-dev (= ${binary:Version}),
+ librust-keyboard-types-dev (= ${binary:Version}),
+ librust-keyboard-types-dev (= ${binary:Version}),
+ librust-keyboard-types-dev (= ${binary:Version}),
+ librust-keyboard-types-dev (= ${binary:Version}),
+ librust-keyboard-types-dev (= ${binary:Version}),
+ librust-keyboard-types-dev (= ${binary:Version}),
+ librust-keyboard-types-dev (= ${binary:Version}),
+ librust-keyboard-types-dev (= ${binary:Version}),
+ librust-keyboard-types-dev (= ${binary:Version}),
+ librust-keyboard-types-dev (= ${binary:Version}),
+ librust-keyboard-types-dev (= ${binary:Version})
 Breaks:
  rustc (<< 1.61~)
 Description: Contains types to define keyboard related events - Rust source code

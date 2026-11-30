@@ -1,7 +1,0 @@
-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: linux-raw-sys
-Source: https://github.com/sunfishcode/linux-raw-sys
-
-Files: *
-Copyright: FIXME kakwa <carpentier.pf@gmail.com>
-License: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT

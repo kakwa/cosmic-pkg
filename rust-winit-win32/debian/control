@@ -15,8 +15,8 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  librust-smol-str-dev <!nocheck>,
  librust-tracing-dev <!nocheck>,
  librust-unicode-segmentation-dev <!nocheck>,
- librust-url-2-dev <!nocheck>,
- librust-windows-sys-0.61-dev <!nocheck>,
+ librust-url-dev <!nocheck>,
+ librust-windows-sys-dev <!nocheck>,
  librust-winit-common-dev <!nocheck>,
  librust-winit-core-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
@@ -36,8 +36,8 @@ Depends: ${misc:Depends},
  librust-smol-str-dev,
  librust-tracing-dev,
  librust-unicode-segmentation-dev,
- librust-url-2-dev,
- librust-windows-sys-0.61-dev,
+ librust-url-dev,
+ librust-windows-sys-dev,
  librust-winit-common-dev,
  librust-winit-core-dev
 Description: Winit's Win32/Windows backend
