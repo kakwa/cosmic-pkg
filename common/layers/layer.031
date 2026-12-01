@@ -1,1 +1,8 @@
-rust-anstyle-wincon
+rust-ddc-macos
+rust-dispatch2
+rust-iced-graphics
+rust-iced-runtime
+rust-libfuzzer-sys
+rust-ndk
+rust-nvapi
+rust-objc-foundation

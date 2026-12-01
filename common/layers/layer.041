@@ -1,4 +1,2 @@
-rust-redox-event
-rust-security-framework
-rust-two-face
-rust-windows
+rust-gilrs-core
+rust-objc2-foundation

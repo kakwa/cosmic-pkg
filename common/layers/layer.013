@@ -1,2 +1,8 @@
-rust-io-kit-sys
-rust-jni-sys
+rust-objc2-encode
+rust-objc2-exception-helper
+rust-objc2-proc-macros
+rust-once-cell-polyfill
+rust-patch
+rust-pelite-macros
+rust-pop-launcher
+rust-pwd

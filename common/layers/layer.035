@@ -1,5 +1,4 @@
-rust-uds-windows
-rust-winapi-util
-rust-windows-collections
-rust-windows-future
-rust-windows-numerics
+rust-cosmic-settings-audio-client
+rust-ddc-hi
+rust-iced-program
+rust-objc2-core-foundation

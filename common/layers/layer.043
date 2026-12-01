@@ -1,4 +1,2 @@
-rust-dispatch
-rust-dispatch2
-rust-dnd
-rust-enum-repr
+rust-gilrs
+rust-mac-notification-sys

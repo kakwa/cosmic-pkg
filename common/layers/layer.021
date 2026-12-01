@@ -1,3 +1,14 @@
-rust-xdgen
-rust-zlink-smol
-rust-zlink-tokio
+rust-icu-locale-fallback
+rust-icu-locid-transform
+rust-id-tree
+rust-io-kit-sys
+rust-jni-macros
+rust-jni-sys
+rust-kqueue
+rust-libflatpak
+rust-lyon
+rust-mccs-caps
+rust-mccs-db
+rust-memoize
+rust-objc-id
+rust-objc2

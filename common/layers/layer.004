@@ -1,7 +1,3 @@
-rust-dbus-crossroads
-rust-glutin-wgl-sys
-rust-hermit-abi
-rust-hostname-validator
-rust-i2c
-rust-i2c-linux-sys
-rust-iana-time-zone-haiku
+rust-compio-log
+rust-compio-macros
+rust-cosmic-freedesktop-icons

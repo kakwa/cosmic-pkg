@@ -1,3 +1,13 @@
-rust-objc-id
+rust-packagekit-zbus
+rust-pulp
+rust-r-efi
+rust-range-alloc
+rust-recently-used-xbel
+rust-rfd
+rust-secure-string
 rust-security-framework-sys
+rust-sha
 rust-simd-cesu8
+rust-snowflake
+rust-static-init-macro
+rust-subsecond-types

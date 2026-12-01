@@ -1,10 +1,1 @@
-rust-mach2
-rust-mccs
-rust-memoize-inner
-rust-modit
-rust-multiversion-no-op
-rust-ndk-context
-rust-new-mime-guess
-rust-no-std-io2
-rust-objc
-rust-objc-sys
+rust-async-oneshot

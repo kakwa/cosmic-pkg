@@ -1,8 +1,6 @@
-rust-rustls-platform-verifier-android
-rust-webpki-roots
-rust-winapi
-rust-windows-result
-rust-windows-strings
-rust-windows-targets
-rust-windows-threading
-rust-windows-version
+rust-accesskit-unix
+rust-android-build
+rust-anstyle-wincon
+rust-block2
+rust-cargo-hot-protocol
+rust-core-graphics

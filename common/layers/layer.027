@@ -1,1 +1,7 @@
-rust-android-build
+rust-ndk-sys
+rust-ntapi
+rust-nvapi-sys
+rust-schannel
+rust-static-init
+rust-synchrony
+rust-tracy-client-sys

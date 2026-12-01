@@ -1,7 +1,3 @@
-rust-android-properties
-rust-android-system-properties
-rust-apply
-rust-async-oneshot
-rust-compile-warning
-rust-core-detect
-rust-core-foundation-sys
+cosmic-sound-theme
+rust-accesskit-windows
+rust-almost

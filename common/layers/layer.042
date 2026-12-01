@@ -1,1 +1,3 @@
-rust-clipboard-macos
+rust-winit-wayland
+rust-winit-win32
+rust-winit-x11

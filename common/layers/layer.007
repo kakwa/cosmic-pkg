@@ -1,8 +1,6 @@
-rust-objc2-encode
-rust-objc2-proc-macros
-rust-once-cell-polyfill
-rust-patch
-rust-pelite-macros
-rust-pwd
-rust-r-efi
-rust-range-alloc
+rust-apply
+rust-async-pidfd
+rust-bitcode-derive
+rust-bluez-zbus
+rust-build-helpers
+rust-core-foundation

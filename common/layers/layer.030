@@ -1,4 +1,6 @@
-rust-schannel
-rust-windows-core
-rust-windows-registry
-rust-winreg
+rust-cosmic-settings-a11y-manager-subscription
+rust-cosmic-settings-accessibility-subscription
+rust-cosmic-settings-airplane-mode-subscription
+rust-cosmic-settings-daemon-subscription
+rust-cosmic-settings-upower-subscription
+rust-ddc-i2c

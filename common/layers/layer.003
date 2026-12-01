@@ -1,6 +1,8 @@
-rust-compio-log
-rust-compio-macros
-rust-cosmic-freedesktop-icons
-rust-cosmic-protocols
-rust-css-color
-rust-custom-debug-derive
+rust-android-properties
+rust-android-system-properties
+rust-clipboard-win
+rust-color-backtrace
+rust-compile-warning
+rust-compio-buf
+rust-core-detect
+rust-core-foundation-sys

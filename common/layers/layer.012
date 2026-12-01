@@ -1,4 +1,12 @@
-rust-cosmic-mime-apps
-rust-edid
-rust-freedesktop-entry-parser
-rust-gen-z
+rust-mach2
+rust-mccs
+rust-memoize-inner
+rust-modit
+rust-mpris2-zbus
+rust-multiversion-no-op
+rust-ndk-context
+rust-new-mime-guess
+rust-nmrs
+rust-no-std-io2
+rust-objc
+rust-objc-sys

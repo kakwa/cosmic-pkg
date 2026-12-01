@@ -1,2 +1,9 @@
-rust-known-folders
-rust-kqueue
+rust-pelite
+rust-uds-windows
+rust-winapi-util
+rust-windows-core
+rust-windows-registry
+rust-winit-web
+rust-winreg
+rust-zlink-smol
+rust-zlink-tokio

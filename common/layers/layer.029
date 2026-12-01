@@ -1,2 +1,2 @@
-rust-ntapi
-rust-nvapi-sys
+rust-compio-driver
+rust-compio-io

@@ -1,1 +1,15 @@
-rust-zune-image
+rust-tonic-prost
+rust-turbojpeg-sys
+rust-wayland-protocols-experimental
+rust-webpki-root-certs
+rust-whitespace-conf
+rust-winapi-i686-pc-windows-gnu
+rust-winapi-x86-64-pc-windows-gnu
+rust-windows-aarch64-gnullvm
+rust-windows-aarch64-msvc
+rust-windows-i686-gnu
+rust-windows-i686-gnullvm
+rust-windows-i686-msvc
+rust-windows-implement
+rust-windows-interface
+rust-windows-link

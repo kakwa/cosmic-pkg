@@ -1,1 +1,10 @@
-rust-equator-macro
+rust-zbus-systemd
+rust-zlink-macros
+rust-zune-bmp
+rust-zune-farbfeld
+rust-zune-hdr
+rust-zune-jpegxl
+rust-zune-png
+rust-zune-ppm
+rust-zune-psd
+rust-zune-qoi

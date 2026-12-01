@@ -1,1 +1,3 @@
-rust-core-graphics-types
+rust-objc2-app-kit
+rust-objc2-ui-kit
+rust-wgpu-core
