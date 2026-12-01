@@ -1,0 +1,5 @@
+rust-softbuffer (0.4.8-1) unstable; urgency=medium
+
+  * Package softbuffer 0.4.8 from crates.io using debcargo 2.8.4
+
+ -- Alexander Kjäll <alexander.kjall@gmail.com>  Sat, 12 Sep 2026 08:13:16 +0200

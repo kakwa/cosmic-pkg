@@ -1,0 +1,105 @@
+Test-Command: /usr/share/cargo/bin/cargo-auto-test softbuffer 0.4.8 --all-targets --all-features
+Features: test-name=rust-softbuffer:@
+Depends: dh-cargo (>= 33~), rustc (>= 1.71.0), librust-colorous-1+default-dev (>= 1.0.12), librust-criterion-0.5+cargo-bench-support-dev, librust-image-0.25+default-dev, librust-image-0.25+jpeg-dev, librust-rayon-1+default-dev, librust-rustix-1+default-dev (>= 1.0.1), librust-rustix-1+event-dev (>= 1.0.1), librust-wasm-bindgen-test-0.3+default-dev, librust-web-time-1+default-dev, librust-winit-0.30+default-dev, @
+Restrictions: allow-stderr
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test softbuffer 0.4.8 --all-targets --no-default-features --features as-raw-xcb-connection
+Features: test-name=librust-softbuffer-dev:as-raw-xcb-connection
+Depends: dh-cargo (>= 33~), rustc (>= 1.71.0), librust-colorous-1+default-dev (>= 1.0.12), librust-criterion-0.5+cargo-bench-support-dev, librust-image-0.25+default-dev, librust-image-0.25+jpeg-dev, librust-rayon-1+default-dev, librust-rustix-1+default-dev (>= 1.0.1), librust-rustix-1+event-dev (>= 1.0.1), librust-wasm-bindgen-test-0.3+default-dev, librust-web-time-1+default-dev, librust-winit-0.30+default-dev, @
+Restrictions: allow-stderr, flaky
+Architecture: !riscv64
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test softbuffer 0.4.8 --all-targets --no-default-features --features bytemuck
+Features: test-name=librust-softbuffer-dev:bytemuck
+Depends: dh-cargo (>= 33~), rustc (>= 1.71.0), librust-colorous-1+default-dev (>= 1.0.12), librust-criterion-0.5+cargo-bench-support-dev, librust-image-0.25+default-dev, librust-image-0.25+jpeg-dev, librust-rayon-1+default-dev, librust-rustix-1+default-dev (>= 1.0.1), librust-rustix-1+event-dev (>= 1.0.1), librust-wasm-bindgen-test-0.3+default-dev, librust-web-time-1+default-dev, librust-winit-0.30+default-dev, @
+Restrictions: allow-stderr, flaky
+Architecture: !riscv64
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test softbuffer 0.4.8 --all-targets
+Features: test-name=librust-softbuffer-dev:default
+Depends: dh-cargo (>= 33~), rustc (>= 1.71.0), librust-colorous-1+default-dev (>= 1.0.12), librust-criterion-0.5+cargo-bench-support-dev, librust-image-0.25+default-dev, librust-image-0.25+jpeg-dev, librust-rayon-1+default-dev, librust-rustix-1+default-dev (>= 1.0.1), librust-rustix-1+event-dev (>= 1.0.1), librust-wasm-bindgen-test-0.3+default-dev, librust-web-time-1+default-dev, librust-winit-0.30+default-dev, @
+Restrictions: allow-stderr
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test softbuffer 0.4.8 --all-targets --no-default-features --features drm
+Features: test-name=librust-softbuffer-dev:drm
+Depends: dh-cargo (>= 33~), rustc (>= 1.71.0), librust-colorous-1+default-dev (>= 1.0.12), librust-criterion-0.5+cargo-bench-support-dev, librust-image-0.25+default-dev, librust-image-0.25+jpeg-dev, librust-rayon-1+default-dev, librust-rustix-1+default-dev (>= 1.0.1), librust-rustix-1+event-dev (>= 1.0.1), librust-wasm-bindgen-test-0.3+default-dev, librust-web-time-1+default-dev, librust-winit-0.30+default-dev, @
+Restrictions: allow-stderr, flaky
+Architecture: !riscv64
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test softbuffer 0.4.8 --all-targets --no-default-features --features fastrand
+Features: test-name=librust-softbuffer-dev:fastrand
+Depends: dh-cargo (>= 33~), rustc (>= 1.71.0), librust-colorous-1+default-dev (>= 1.0.12), librust-criterion-0.5+cargo-bench-support-dev, librust-image-0.25+default-dev, librust-image-0.25+jpeg-dev, librust-rayon-1+default-dev, librust-rustix-1+default-dev (>= 1.0.1), librust-rustix-1+event-dev (>= 1.0.1), librust-wasm-bindgen-test-0.3+default-dev, librust-web-time-1+default-dev, librust-winit-0.30+default-dev, @
+Restrictions: allow-stderr, flaky
+Architecture: !riscv64
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test softbuffer 0.4.8 --all-targets --no-default-features --features kms
+Features: test-name=librust-softbuffer-dev:kms
+Depends: dh-cargo (>= 33~), rustc (>= 1.71.0), librust-colorous-1+default-dev (>= 1.0.12), librust-criterion-0.5+cargo-bench-support-dev, librust-image-0.25+default-dev, librust-image-0.25+jpeg-dev, librust-rayon-1+default-dev, librust-rustix-1+default-dev (>= 1.0.1), librust-rustix-1+event-dev (>= 1.0.1), librust-wasm-bindgen-test-0.3+default-dev, librust-web-time-1+default-dev, librust-winit-0.30+default-dev, @
+Restrictions: allow-stderr
+Architecture: !riscv64
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test softbuffer 0.4.8 --all-targets --no-default-features --features memmap2
+Features: test-name=librust-softbuffer-dev:memmap2
+Depends: dh-cargo (>= 33~), rustc (>= 1.71.0), librust-colorous-1+default-dev (>= 1.0.12), librust-criterion-0.5+cargo-bench-support-dev, librust-image-0.25+default-dev, librust-image-0.25+jpeg-dev, librust-rayon-1+default-dev, librust-rustix-1+default-dev (>= 1.0.1), librust-rustix-1+event-dev (>= 1.0.1), librust-wasm-bindgen-test-0.3+default-dev, librust-web-time-1+default-dev, librust-winit-0.30+default-dev, @
+Restrictions: allow-stderr, flaky
+Architecture: !riscv64
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test softbuffer 0.4.8 --all-targets --no-default-features --features rustix
+Features: test-name=librust-softbuffer-dev:rustix
+Depends: dh-cargo (>= 33~), rustc (>= 1.71.0), librust-colorous-1+default-dev (>= 1.0.12), librust-criterion-0.5+cargo-bench-support-dev, librust-image-0.25+default-dev, librust-image-0.25+jpeg-dev, librust-rayon-1+default-dev, librust-rustix-1+default-dev (>= 1.0.1), librust-rustix-1+event-dev (>= 1.0.1), librust-wasm-bindgen-test-0.3+default-dev, librust-web-time-1+default-dev, librust-winit-0.30+default-dev, @
+Restrictions: allow-stderr, flaky
+Architecture: !riscv64
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test softbuffer 0.4.8 --all-targets --no-default-features --features tiny-xlib
+Features: test-name=librust-softbuffer-dev:tiny-xlib
+Depends: dh-cargo (>= 33~), rustc (>= 1.71.0), librust-colorous-1+default-dev (>= 1.0.12), librust-criterion-0.5+cargo-bench-support-dev, librust-image-0.25+default-dev, librust-image-0.25+jpeg-dev, librust-rayon-1+default-dev, librust-rustix-1+default-dev (>= 1.0.1), librust-rustix-1+event-dev (>= 1.0.1), librust-wasm-bindgen-test-0.3+default-dev, librust-web-time-1+default-dev, librust-winit-0.30+default-dev, @
+Restrictions: allow-stderr, flaky
+Architecture: !riscv64
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test softbuffer 0.4.8 --all-targets --no-default-features --features wayland
+Features: test-name=librust-softbuffer-dev:wayland
+Depends: dh-cargo (>= 33~), rustc (>= 1.71.0), librust-colorous-1+default-dev (>= 1.0.12), librust-criterion-0.5+cargo-bench-support-dev, librust-image-0.25+default-dev, librust-image-0.25+jpeg-dev, librust-rayon-1+default-dev, librust-rustix-1+default-dev (>= 1.0.1), librust-rustix-1+event-dev (>= 1.0.1), librust-wasm-bindgen-test-0.3+default-dev, librust-web-time-1+default-dev, librust-winit-0.30+default-dev, @
+Restrictions: allow-stderr
+Architecture: !riscv64
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test softbuffer 0.4.8 --all-targets --no-default-features --features wayland-backend
+Features: test-name=librust-softbuffer-dev:wayland-backend
+Depends: dh-cargo (>= 33~), rustc (>= 1.71.0), librust-colorous-1+default-dev (>= 1.0.12), librust-criterion-0.5+cargo-bench-support-dev, librust-image-0.25+default-dev, librust-image-0.25+jpeg-dev, librust-rayon-1+default-dev, librust-rustix-1+default-dev (>= 1.0.1), librust-rustix-1+event-dev (>= 1.0.1), librust-wasm-bindgen-test-0.3+default-dev, librust-web-time-1+default-dev, librust-winit-0.30+default-dev, @
+Restrictions: allow-stderr, flaky
+Architecture: !riscv64
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test softbuffer 0.4.8 --all-targets --no-default-features --features wayland-client
+Features: test-name=librust-softbuffer-dev:wayland-client
+Depends: dh-cargo (>= 33~), rustc (>= 1.71.0), librust-colorous-1+default-dev (>= 1.0.12), librust-criterion-0.5+cargo-bench-support-dev, librust-image-0.25+default-dev, librust-image-0.25+jpeg-dev, librust-rayon-1+default-dev, librust-rustix-1+default-dev (>= 1.0.1), librust-rustix-1+event-dev (>= 1.0.1), librust-wasm-bindgen-test-0.3+default-dev, librust-web-time-1+default-dev, librust-winit-0.30+default-dev, @
+Restrictions: allow-stderr, flaky
+Architecture: !riscv64
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test softbuffer 0.4.8 --all-targets --no-default-features --features wayland-sys
+Features: test-name=librust-softbuffer-dev:wayland-sys
+Depends: dh-cargo (>= 33~), rustc (>= 1.71.0), librust-colorous-1+default-dev (>= 1.0.12), librust-criterion-0.5+cargo-bench-support-dev, librust-image-0.25+default-dev, librust-image-0.25+jpeg-dev, librust-rayon-1+default-dev, librust-rustix-1+default-dev (>= 1.0.1), librust-rustix-1+event-dev (>= 1.0.1), librust-wasm-bindgen-test-0.3+default-dev, librust-web-time-1+default-dev, librust-winit-0.30+default-dev, @
+Restrictions: allow-stderr, flaky
+Architecture: !riscv64
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test softbuffer 0.4.8 --all-targets --no-default-features --features x11
+Features: test-name=librust-softbuffer-dev:x11
+Depends: dh-cargo (>= 33~), rustc (>= 1.71.0), librust-colorous-1+default-dev (>= 1.0.12), librust-criterion-0.5+cargo-bench-support-dev, librust-image-0.25+default-dev, librust-image-0.25+jpeg-dev, librust-rayon-1+default-dev, librust-rustix-1+default-dev (>= 1.0.1), librust-rustix-1+event-dev (>= 1.0.1), librust-wasm-bindgen-test-0.3+default-dev, librust-web-time-1+default-dev, librust-winit-0.30+default-dev, @
+Restrictions: allow-stderr
+Architecture: !riscv64
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test softbuffer 0.4.8 --all-targets --no-default-features --features x11-dlopen
+Features: test-name=librust-softbuffer-dev:x11-dlopen
+Depends: dh-cargo (>= 33~), rustc (>= 1.71.0), librust-colorous-1+default-dev (>= 1.0.12), librust-criterion-0.5+cargo-bench-support-dev, librust-image-0.25+default-dev, librust-image-0.25+jpeg-dev, librust-rayon-1+default-dev, librust-rustix-1+default-dev (>= 1.0.1), librust-rustix-1+event-dev (>= 1.0.1), librust-wasm-bindgen-test-0.3+default-dev, librust-web-time-1+default-dev, librust-winit-0.30+default-dev, @
+Restrictions: allow-stderr, flaky
+Architecture: !riscv64
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test softbuffer 0.4.8 --all-targets --no-default-features --features x11rb
+Features: test-name=librust-softbuffer-dev:x11rb
+Depends: dh-cargo (>= 33~), rustc (>= 1.71.0), librust-colorous-1+default-dev (>= 1.0.12), librust-criterion-0.5+cargo-bench-support-dev, librust-image-0.25+default-dev, librust-image-0.25+jpeg-dev, librust-rayon-1+default-dev, librust-rustix-1+default-dev (>= 1.0.1), librust-rustix-1+event-dev (>= 1.0.1), librust-wasm-bindgen-test-0.3+default-dev, librust-web-time-1+default-dev, librust-winit-0.30+default-dev, @
+Restrictions: allow-stderr, flaky
+Architecture: !riscv64
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test softbuffer 0.4.8 --all-targets --no-default-features
+Features: test-name=librust-softbuffer-dev:
+Depends: dh-cargo (>= 33~), rustc (>= 1.71.0), librust-colorous-1+default-dev (>= 1.0.12), librust-criterion-0.5+cargo-bench-support-dev, librust-image-0.25+default-dev, librust-image-0.25+jpeg-dev, librust-rayon-1+default-dev, librust-rustix-1+default-dev (>= 1.0.1), librust-rustix-1+event-dev (>= 1.0.1), librust-wasm-bindgen-test-0.3+default-dev, librust-web-time-1+default-dev, librust-winit-0.30+default-dev, @
+Restrictions: allow-stderr, flaky
+Architecture: !riscv64
