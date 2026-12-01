@@ -4,7 +4,11 @@ Build-Depends: libdebhelper-perl,
  libtoml-parser-perl,
  libtoml-perl,
  debhelper-compat (= 13),
- dh-sequence-cargo
+ dh-sequence-cargo,
+    librust-accesskit-atspi-common-dev,
+    librust-accesskit-dev,
+    librust-tokio-dev,
+    librust-tokio-stream-dev
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.77.2) <!nocheck>,
  libstd-rust-dev <!nocheck>,

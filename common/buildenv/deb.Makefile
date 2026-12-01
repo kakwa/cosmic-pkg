@@ -76,6 +76,7 @@ DEB_CHANGELOG := \
 $(DEB_CONTENT_OUT): $(DEB_CONTENT_IN)
 	@mkdir -p $(BUILD_DIR)/deb.$(DIST)/$(PKGNAME)-$(VERSION)/debian/
 	@f=$(subst $(BUILD_DIR)/deb.$(DIST)/$(PKGNAME)-$(VERSION)/,,$@); \
+	rm -rf $@; \
 	if [ -e $$f.dist.$(DIST) ]; then \
 		cp -rf $$f.dist.$(DIST) $@; \
 	else \

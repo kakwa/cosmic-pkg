@@ -297,7 +297,17 @@ Build-Depends:
     librust-zune-core-dev,
     librust-zune-jpeg-dev,
     librust-zvariant-dev,
-    librust-zvariant-utils-dev
+    librust-zvariant-utils-dev,
+    librust-async-channel-dev,
+    librust-cosmic-notifications-config-dev,
+    librust-cosmic-notifications-util-dev,
+    librust-paste-dev,
+    librust-regex-dev,
+    librust-serde-derive-dev,
+    librust-serde-fmt-dev,
+    librust-strum-dev,
+    librust-strum-macros-dev,
+    librust-version-compare-dev
 Standards-Version: 4.6.2
 Homepage: https://github.com/pop-os/cosmic-notifications
 

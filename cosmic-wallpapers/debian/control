@@ -3,10 +3,7 @@ Section: x11
 Priority: optional
 Maintainer: kakwa <carpentier.pf@gmail.com>
 Build-Depends:
-    libdebhelper-perl,
- libtoml-parser-perl,
- libtoml-perl,
- debhelper-compat (=13),
+    debhelper-compat (=13),
 Standards-Version: 4.6.2
 Homepage: https://github.com/pop-os/cosmic-wallpapers
 

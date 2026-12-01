@@ -4,7 +4,12 @@ Build-Depends: libdebhelper-perl,
  libtoml-parser-perl,
  libtoml-perl,
  debhelper-compat (= 13),
- dh-sequence-cargo
+ dh-sequence-cargo,
+    librust-event-listener-dev,
+    librust-futures-util-dev,
+    librust-local-event-dev,
+    librust-see-dev,
+    librust-slab-dev
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,

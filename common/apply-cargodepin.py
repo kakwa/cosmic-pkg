@@ -65,6 +65,26 @@ def _next_line_is_depin(lines, idx):
         return "dh_cargo_depin" in lines[idx]
     return False
 
+def is_cargo_package(pkgdir):
+    """True if this package actually builds with the cargo buildsystem.
+
+    Guards against applying the depin hook to non-cargo (data/theme/wallpaper)
+    packages whose rules use a plain `dh $@` (no cargo buildsystem).
+    """
+    rules = os.path.join(pkgdir, "debian", "rules")
+    if os.path.isfile(rules):
+        t = open(rules, errors="replace").read()
+        if re.search(r'dh\s+.*--buildsystem\s*=?\s*cargo', t):
+            return True
+        if re.search(r'cargo\s+(prepare-debian|install|build|fetch)', t):
+            return True
+    if os.path.isfile(os.path.join(pkgdir, "debian", "cargo-checksum.json")):
+        return True
+    control = os.path.join(pkgdir, "debian", "control")
+    if os.path.isfile(control) and re.search(r'(?m)^X-Cargo-Crate:', open(control, errors="replace").read()):
+        return True
+    return False
+
 def add_toml_deps(control_path):
     with open(control_path) as f:
         text = f.read()
@@ -98,6 +118,10 @@ def main():
             continue
         debian = os.path.join(pkgdir, "debian")
         if not os.path.isdir(debian):
+            continue
+        # Only hook the depin tool for real cargo packages; leave data/theme/
+        # wallpaper packages (plain `dh $@`, no cargo buildsystem) untouched.
+        if not is_cargo_package(pkgdir):
             continue
         if not vendor_tool(pkgdir):
             continue
