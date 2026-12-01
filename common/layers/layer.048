@@ -1,3 +1,2 @@
-rust-dbus-tokio
-rust-iced-core
-rust-objc2-core-foundation
+rust-pam-client
+rust-system-configuration-sys

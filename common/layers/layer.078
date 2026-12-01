@@ -1,6 +1,5 @@
-rust-compio-driver
-rust-cosmic-bg-config
-rust-cosmic-comp-config
-rust-cosmic-dbus-a11y
-rust-cosmic-dbus-networkmanager
-rust-cosmic-idle-config
+rust-gilrs-core
+rust-hostname1-zbus
+rust-iced-graphics
+rust-locale1
+rust-logind-zbus

@@ -1,5 +1,6 @@
-rust-appstream
-rust-async-pidfd
-rust-bitcode
-rust-bluer
-rust-cargo-hot-protocol
+rust-cosmic-settings-config
+rust-cosmic-settings-daemon
+rust-cosmic-settings-daemon-config
+rust-cosmic-settings-daemon-subscription
+rust-cosmic-theme
+rust-cryoglyph

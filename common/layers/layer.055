@@ -1,6 +1,1 @@
-rust-objc2-io-surface
-rust-objc2-metal
-rust-objc2-open-directory
-rust-objc2-uniform-type-identifiers
-rust-pelite
-rust-turbojpeg-sys
+rust-ddc-macos

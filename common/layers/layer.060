@@ -1,3 +1,5 @@
-rust-objc2-core-image
-rust-objc2-core-location
-rust-objc2-quartz-core
+rust-objc2-app-kit
+rust-objc2-symbols
+rust-objc2-ui-kit
+rust-objc2-user-notifications
+rust-system-configuration

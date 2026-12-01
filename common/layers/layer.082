@@ -1,6 +1,4 @@
-rust-mpris2-zbus
-rust-mundy
-rust-nmrs
-rust-packagekit-zbus
-rust-switcheroo-control
-rust-timedate-zbus
+rust-iced-debug
+rust-iced-wgpu
+rust-iced-winit
+rust-winit-android

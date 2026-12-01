@@ -2,5 +2,3 @@ rust-redox-event
 rust-security-framework
 rust-two-face
 rust-windows
-rust-winit-common
-rust-winit-web

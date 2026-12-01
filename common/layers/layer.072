@@ -1,2 +1,3 @@
-rust-iced-beacon
-rust-iced-runtime
+rust-iced-tiny-skia
+rust-iced-widget
+rust-icu-locid-transform

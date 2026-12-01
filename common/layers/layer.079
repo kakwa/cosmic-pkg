@@ -1,7 +1,5 @@
-rust-cosmic-notifications-config
-rust-cosmic-osk-config
-rust-cosmic-panel-config
-rust-cosmic-randr
-rust-cosmic-settings-a11y-manager-subscription
-rust-cosmic-settings-airplane-mode-subscription
-rust-cosmic-settings-audio-client
+rust-mpris2-zbus
+rust-mundy
+rust-nmrs
+rust-switcheroo-control
+rust-timedate-zbus
