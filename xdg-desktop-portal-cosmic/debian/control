@@ -562,7 +562,6 @@ Build-Depends:
     librust-matchers-dev,
     librust-maybe-rayon-dev,
     librust-md-5-0.10-dev,
-    librust-md-dev,
     librust-memchr-dev,
     librust-memchr-dev,
     librust-memmap2-dev,
