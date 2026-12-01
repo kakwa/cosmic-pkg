@@ -47,5 +47,6 @@ rust-iced-wgpu
 rust-iced-widget
 rust-iced-winit
 rust-libcosmic
+rust-softbuffer
 rust-zbus
 xdg-desktop-portal-cosmic
