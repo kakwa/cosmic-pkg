@@ -8,3 +8,7 @@ override_dh_auto_build:
 	env HOME="$(CURDIR)/debian/home" \
 		CARGO_HOME="$(CURDIR)/debian/cargo_home" \
 		cargo build --locked --offline --release
+
+override_dh_auto_configure:
+	debian/dh_cargo_depin
+	dh_auto_configure --buildsystem=cargo

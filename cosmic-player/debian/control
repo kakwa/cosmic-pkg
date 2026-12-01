@@ -3,7 +3,10 @@ Section: video
 Priority: optional
 Maintainer: kakwa <carpentier.pf@gmail.com>
 Build-Depends:
-    debhelper-compat (=13),
+    libdebhelper-perl,
+ libtoml-parser-perl,
+ libtoml-perl,
+ debhelper-compat (=13),
     dh-sequence-cargo,
     python3:native,
     clang,

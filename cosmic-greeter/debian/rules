@@ -43,3 +43,7 @@ execute_after_dh_install:
 override_dh_installsystemd:
 	dh_installsystemd -pcosmic-greeter --no-start -r cosmic-greeter.service
 	dh_installsystemd -pcosmic-greeter-daemon cosmic-greeter-daemon.service
+
+override_dh_auto_configure:
+	debian/dh_cargo_depin
+	dh_auto_configure --buildsystem=cargo

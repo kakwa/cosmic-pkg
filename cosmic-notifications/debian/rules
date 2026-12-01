@@ -26,3 +26,7 @@ override_dh_auto_install:
 		DESTDIR=$(CURDIR)/debian/cosmic-notifications \
 		/usr/share/cargo/bin/cargo install --bins \
 			--target-dir $(CURDIR)/target )
+
+override_dh_auto_configure:
+	debian/dh_cargo_depin
+	dh_auto_configure --buildsystem=cargo
