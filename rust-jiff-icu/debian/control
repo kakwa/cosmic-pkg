@@ -6,7 +6,7 @@ Build-Depends: libdebhelper-perl,
  debhelper-compat (= 13),
  dh-sequence-cargo
 Build-Depends-Arch: cargo:native <!nocheck>,
- rustc:native (>= 1.82) <!nocheck>,
+ rustc:native (>= 1.86) <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-icu-calendar-dev <!nocheck>,
  librust-icu-time-dev <!nocheck>,
@@ -17,7 +17,7 @@ Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/jiff-icu]
 Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/jiff-icu
 Homepage: https://github.com/BurntSushi/jiff/tree/master/crates/jiff-icu
 X-Cargo-Crate: jiff-icu
-X-Cargo-Crate-Version: 0.2.2
+X-Cargo-Crate-Version: 1.0.0
 
 Package: librust-jiff-icu-dev
 Architecture: any
@@ -51,6 +51,6 @@ Provides:
  librust-jiff-icu-dev (= ${binary:Version}),
  librust-jiff-icu-dev (= ${binary:Version})
 Breaks:
- rustc (<< 1.82~)
+ rustc (<< 1.86~)
 Description: Conversion routines between Jiff and ICU4X - Rust source code
  Source code for Debianized Rust crate "jiff-icu"

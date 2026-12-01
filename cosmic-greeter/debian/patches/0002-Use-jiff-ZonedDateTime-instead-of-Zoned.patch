@@ -1,0 +1,50 @@
+From: kakwa <carpentier.pf@gmail.com>
+Subject: Use jiff 1.x ZonedDateTime (renamed from Zoned)
+
+jiff renamed the Zoned type to ZonedDateTime upstream
+(BurntSushi/jiff@7b27886) and Timestamp::to_zoned was renamed to
+Timestamp::to_zoned_datetime. The packaged librust-jiff-dev (1.0.3)
+no longer exports Zoned/to_zoned, so update the call sites to the new
+names. The jiff-icu bridge is likewise provided at 1.0.0.
+
+diff -ruN a/src/time.rs b/src/time.rs
+--- a/src/time.rs	2026-12-01 07:14:37.523249320 +0000
++++ b/src/time.rs	2026-12-01 07:14:37.527249396 +0000
+@@ -18,7 +18,7 @@
+ pub struct Time {
+     locale: Locale,
+     timezone: Option<TimeZone>,
+-    now: jiff::Zoned,
++    now: jiff::ZonedDateTime,
+ }
+ 
+ impl Time {
+@@ -49,7 +49,7 @@
+         }
+ 
+         let locale = get_local();
+-        let now = jiff::Zoned::now();
++        let now = jiff::ZonedDateTime::now();
+ 
+         Self {
+             locale,
+@@ -67,8 +67,8 @@
+         self.now = self
+             .timezone
+             .as_ref()
+-            .map(|tz| jiff::Timestamp::now().to_zoned(tz.clone()))
+-            .unwrap_or_else(jiff::Zoned::now);
++            .map(|tz| jiff::Timestamp::now().to_zoned_datetime(tz.clone()))
++            .unwrap_or_else(jiff::ZonedDateTime::now);
+     }
+ 
+     pub fn format_date(&self) -> String {
+@@ -132,7 +132,7 @@
+ 
+             // Calculate a delta if we're ticking per minute to keep ticks stable
+             // Based on i3status-rust
+-            let current = jiff::Zoned::now().second() as u64 % 60;
++            let current = jiff::ZonedDateTime::now().second() as u64 % 60;
+             if current != 0 {
+                 timer.reset_after(time::Duration::from_secs(60 - current));
+             }

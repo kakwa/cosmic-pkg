@@ -1,0 +1,46 @@
+From: kakwa <carpentier.pf@gmail.com>
+Subject: Use jiff 1.x ZonedDateTime (renamed from Zoned)
+
+jiff renamed the Zoned type to ZonedDateTime upstream
+(BurntSushi/jiff@7b27886) and Timestamp::to_zoned was renamed to
+Timestamp::to_zoned_datetime. The packaged librust-jiff-dev (1.0.3)
+no longer exports Zoned/to_zoned, so update the call sites to the new
+names. The jiff-icu bridge is likewise provided at 1.0.0.
+
+diff -ruN a/src/archive.rs b/src/archive.rs
+--- a/src/archive.rs	2026-12-01 07:14:37.499248861 +0000
++++ b/src/archive.rs	2026-12-01 07:14:37.499248861 +0000
+@@ -1,7 +1,7 @@
+ use crate::mime_icon::mime_for_path;
+ use crate::operation::{Controller, OpReader, OperationError, OperationErrorType};
+ use cosmic::iced::futures;
+-use jiff::Zoned;
++use jiff::ZonedDateTime;
+ use jiff::civil::DateTime;
+ use jiff::tz::TimeZone;
+ use std::collections::HashSet;
+@@ -307,7 +307,7 @@
+ }
+ 
+ pub fn system_time_to_zip_date_time(system_time: SystemTime) -> Option<zip::DateTime> {
+-    let date_time = Zoned::try_from(system_time).ok()?;
++    let date_time = ZonedDateTime::try_from(system_time).ok()?;
+ 
+     zip::DateTime::from_date_and_time(
+         date_time.year() as u16,
+diff -ruN a/src/tab.rs b/src/tab.rs
+--- a/src/tab.rs	2026-12-01 07:14:37.507249014 +0000
++++ b/src/tab.rs	2026-12-01 07:14:37.507249014 +0000
+@@ -437,10 +437,10 @@
+ 
+ impl Display for FormatTime<'_> {
+     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+-        let Ok(zoned) = jiff::Zoned::try_from(self.time) else {
++        let Ok(zoned) = jiff::ZonedDateTime::try_from(self.time) else {
+             return Ok(());
+         };
+-        let now = jiff::Zoned::now();
++        let now = jiff::ZonedDateTime::now();
+         let icu_datetime = DateTime::convert_from(zoned.datetime());
+         if zoned.date() == now.date() {
+             f.write_str(fl!("today").as_str())?;

@@ -1,0 +1,21 @@
+From: kakwa <carpentier.pf@gmail.com>
+Subject: Use jiff 1.x ZonedDateTime (renamed from Zoned)
+
+jiff renamed the Zoned type to ZonedDateTime upstream
+(BurntSushi/jiff@7b27886) and Timestamp::to_zoned was renamed to
+Timestamp::to_zoned_datetime. The packaged librust-jiff-dev (1.0.3)
+no longer exports Zoned/to_zoned, so update the call sites to the new
+names. The jiff-icu bridge is likewise provided at 1.0.0.
+
+diff -ruN a/src/screenshot.rs b/src/screenshot.rs
+--- a/src/screenshot.rs	2026-12-01 07:14:37.583250467 +0000
++++ b/src/screenshot.rs	2026-12-01 07:14:37.587250543 +0000
+@@ -258,7 +258,7 @@
+             return None;
+         }
+ 
+-        let name = jiff::Zoned::now()
++        let name = jiff::ZonedDateTime::now()
+             .strftime("Screenshot_%Y-%m-%d_%H-%M-%S.png")
+             .to_string();
+         path.push(name);

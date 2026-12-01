@@ -2,7 +2,7 @@
 NAME = rust-jiff-icu
 
 # Version
-VERSION = 0.2.2
+VERSION = 1.0.0
 
 # Revision number 
 RELEASE = 1
@@ -11,7 +11,7 @@ RELEASE = 1
 URL = https://crates.io/crates/jiff-icu
 
 # URL of the upstream source archive
-URL_SRC = https://static.crates.io/crates/jiff-icu/jiff-icu-0.2.2.crate
+URL_SRC = https://static.crates.io/crates/jiff-icu/jiff-icu-1.0.0.crate
 
 # short summary of what the package provides
 SUMMARY = Conversion routines between Jiff and ICU4X - Rust source code
