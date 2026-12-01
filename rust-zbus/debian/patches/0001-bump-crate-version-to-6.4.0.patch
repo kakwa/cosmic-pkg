@@ -1,0 +1,18 @@
+From: kakwa <carpentier.pf@gmail.com>
+Subject: Bump crate version to 6.4.0
+
+Repackage sid's zbus 6.3.0 as crate version 6.4.0 so the Debian
+depin resolver (highest-wins) selects this package over
+librust-zbus-dev 6.3.0 from Debian sid.
+
+--- a/Cargo.toml	2006-07-24 01:21:28.000000000 +0000
++++ b/Cargo.toml	2026-12-01 13:26:02.504259883 +0000
+@@ -13,7 +13,7 @@
+ edition = "2024"
+ rust-version = "1.89"
+ name = "zbus"
+-version = "6.3.0"
++version = "6.4.0"
+ authors = ["Zeeshan Ali Khan <zeeshanak@gnome.org>"]
+ build = false
+ autolib = false

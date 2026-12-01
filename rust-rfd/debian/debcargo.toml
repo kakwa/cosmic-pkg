@@ -1,0 +1,7 @@
+semver_suffix = false
+# rfd is consumed by the cosmic apps via libcosmic (which enables the
+# xdg-portal + tokio features). Its runtime deps (log, raw-window-handle,
+# ashpd, pollster, urlencoding) are provided by Debian sid. Build the crate
+# so the source lands in /usr/share/cargo/registry as rfd-0.18.1, which
+# sorts above sid's librust-rfd-dev 0.18.0 and is therefore selected.
+disable = false

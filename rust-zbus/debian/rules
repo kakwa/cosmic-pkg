@@ -1,0 +1,19 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@ --buildsystem cargo
+
+# Source-only packaging, like the other lib crates in this tree: the -dev
+# package ships the crate sources in /usr/share/cargo/registry so that
+# downstream builds (the cosmic apps and the local zbus-5-era crates) can
+# resolve zbus. The dh-cargo buildsystem copies the sources into the registry
+# package in its install step; the actual `cargo build` runs in the test step,
+# so compilation is not needed here and is skipped via the dh_auto_test
+# override below. This is a probe package (see debian/control): it only needs
+# to make cargo RESOLUTION succeed, not to compile zbus.
+override_dh_auto_test:
+	true
+
+override_dh_auto_configure:
+	debian/dh_cargo_depin
+	dh_auto_configure --buildsystem=cargo

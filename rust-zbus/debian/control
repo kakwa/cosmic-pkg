@@ -1,0 +1,90 @@
+Source: rust-zbus
+Section: rust
+Build-Depends: libdebhelper-perl,
+ libtoml-parser-perl,
+ libtoml-perl,
+ debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native (>= 1.89) <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-endi-dev <!nocheck>,
+ librust-serde-dev <!nocheck>,
+ librust-winnow-dev <!nocheck>,
+ librust-zbus-macros-dev <!nocheck>,
+ librust-zbus-utils-dev <!nocheck>,
+ librust-zcheapstr-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Vcs-Git: https://github.com/dbus2/zbus.git
+Vcs-Browser: https://github.com/dbus2/zbus
+Homepage: https://github.com/dbus2/zbus
+X-Cargo-Crate: zbus
+X-Cargo-Crate-Version: 6.4.0
+
+Package: librust-zbus-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-arrayvec-dev,
+ librust-async-trait-dev,
+ librust-bitflags-dev,
+ librust-camino-dev,
+ librust-chrono-dev,
+ librust-endi-dev,
+ librust-futures-core-dev,
+ librust-heapless-dev,
+ librust-hex-dev,
+ librust-jiff-dev,
+ librust-libc-dev,
+ librust-ordered-stream-dev,
+ librust-rustix-dev,
+ librust-serde-dev,
+ librust-serde-bytes-dev,
+ librust-serde-repr-dev,
+ librust-socket2-dev,
+ librust-time-dev,
+ librust-tokio-dev,
+ librust-tracing-dev,
+ librust-url-dev,
+ librust-uuid-dev,
+ librust-winnow-dev,
+ librust-zbus-macros-dev,
+ librust-zbus-utils-dev,
+ librust-zcheapstr-dev,
+ librust-zruntime-dev
+Provides:
+ librust-zbus-dev (= ${binary:Version}),
+ librust-zbus-6-dev (= ${binary:Version}),
+ librust-zbus-6.4-dev (= ${binary:Version}),
+ librust-zbus+async-io-dev (= ${binary:Version}),
+ librust-zbus+blocking-api-dev (= ${binary:Version}),
+ librust-zbus+comms-dev (= ${binary:Version}),
+ librust-zbus+default-dev (= ${binary:Version}),
+ librust-zbus+default-rt-dev (= ${binary:Version}),
+ librust-zbus+proxy-dev (= ${binary:Version}),
+ librust-zbus+service-dev (= ${binary:Version}),
+ librust-zbus+object-manager-dev (= ${binary:Version}),
+ librust-zbus+tracing-dev (= ${binary:Version}),
+ librust-zbus+tokio-dev (= ${binary:Version}),
+ librust-zbus+tokio-multithread-dev (= ${binary:Version}),
+ librust-zbus+uuid-dev (= ${binary:Version}),
+ librust-zbus+jiff-dev (= ${binary:Version}),
+ librust-zbus+time-dev (= ${binary:Version}),
+ librust-zbus+chrono-dev (= ${binary:Version}),
+ librust-zbus+url-dev (= ${binary:Version}),
+ librust-zbus+serde-bytes-dev (= ${binary:Version})
+Breaks:
+ rustc (<< 1.89~)
+Description: API for D-Bus communication and its wire format - Rust source code
+ Source code for Debianized Rust crate "zbus".
+ Upstream zbus 6.3.0 is repackaged as crate version 6.4.0 so that it is
+ selected over librust-zbus-dev 6.3.0 from Debian sid by the depin
+ "highest-wins" resolver. No-op `async-io` and `blocking-api` features are
+ added (see debian/patches/0002) so that the cosmic stack's zbus-5-era
+ dependencies (logind-zbus, timedate-zbus, upower-dbus, zbus-systemd),
+ which enable `zbus/async-io` and `zbus/blocking-api`, can resolve their
+ dependency graph against zbus 6. This is a probe package: it makes cargo
+ resolution succeed but intentionally does NOT restore the zbus-5 API (the
+ blocking module was removed in zbus 6), so downstream compilation will
+ still surface the real zbus-5 to zbus-6 breakage.

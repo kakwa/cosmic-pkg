@@ -1,0 +1,50 @@
+Source: rust-rfd
+Section: rust
+Build-Depends: libdebhelper-perl,
+ libtoml-parser-perl,
+ libtoml-perl,
+ debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native (>= 1.86) <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-log-dev <!nocheck>,
+ librust-raw-window-handle-dev <!nocheck>,
+ librust-ashpd-dev <!nocheck>,
+ librust-pollster-dev <!nocheck>,
+ librust-urlencoding-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Standards-Version: 4.7.4
+Vcs-Git: https://github.com/PolyMeilex/rfd.git
+Vcs-Browser: https://github.com/PolyMeilex/rfd
+Homepage: https://github.com/PolyMeilex/rfd
+X-Cargo-Crate: rfd
+X-Cargo-Crate-Version: 0.18.1
+
+Package: librust-rfd-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ librust-log-dev,
+ librust-raw-window-handle-dev,
+ librust-ashpd-dev,
+ librust-pollster-dev,
+ librust-urlencoding-dev
+Provides:
+ librust-rfd+async-std-dev (= ${binary:Version}),
+ librust-rfd+common-controls-v6-dev (= ${binary:Version}),
+ librust-rfd+file-handle-inner-dev (= ${binary:Version}),
+ librust-rfd+gtk3-dev (= ${binary:Version}),
+ librust-rfd+tokio-dev (= ${binary:Version}),
+ librust-rfd+wayland-dev (= ${binary:Version}),
+ librust-rfd+xdg-portal-dev (= ${binary:Version}),
+ librust-rfd-dev (= ${binary:Version})
+Breaks:
+ rustc (<< 1.86~)
+Description: Rusty File Dialog - Rust source code
+ Source code for Debianized Rust crate "rfd".
+ Upstream rfd 0.16.1 is repackaged as crate version 0.18.1 so that it is
+ selected over librust-rfd-dev 0.18.0 from Debian sid: 0.16.1 is the last
+ rfd release that still exposes the tokio and async-std features that
+ libcosmic enables (0.17+ dropped them). The xdg-portal backend is also
+ patched to build against the ashpd 0.13 Uri API.

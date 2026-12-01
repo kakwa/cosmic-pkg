@@ -1,0 +1,18 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@ --buildsystem cargo
+
+# Source-only packaging, like the other lib crates in this tree: the -dev
+# package ships the crate sources in /usr/share/cargo/registry so that
+# downstream builds (the cosmic apps, via libcosmic) can resolve rfd. The
+# dh-cargo buildsystem copies the sources into the registry package in its
+# build/install steps; compilation is not needed for that and is skipped
+# here (rfd's build.rs would otherwise panic unless its xdg-portal +
+# tokio/async-std features are enabled).
+override_dh_auto_test:
+	true
+
+override_dh_auto_configure:
+	debian/dh_cargo_depin
+	dh_auto_configure --buildsystem=cargo

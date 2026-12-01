@@ -313,14 +313,13 @@ sub _is_aot {
 
 sub _key {
     my ($k) = @_;
-    return $k if $k =~ /\A[A-Za-z0-9_-]+\z/;
-    # TOML::Parser returns keys with a quoted segment (for example the
-    # "match all packages" profile key  package."*".opt-level, which it
-    # flattens to a single flat key string) *verbatim*, quotes preserved.
-    # Such a key is already a valid TOML key expression, so emit it as-is.
-    # Splitting it on '.' and re-quoting each piece would double-escape the
-    # quoted segment (e.g.  "*".opt-level ->  "\"*\"").
-    return $k if $k =~ /["']/;
+    return $k if $k =~ /\A[A-Za-z0-9_-]+\z/;   # bare key, always safe
+    # TOML::Parser strips the original outer quotes from quoted keys, so a key
+    # that was quoted (e.g.  profile."*"  or  target.'cfg(...)') arrives as the
+    # bare string  *  or  cfg(...).  Re-quote it based on its content: prefer a
+    # literal (single-quoted) string when the key has no single quote,
+    # otherwise a basic (double-quoted) string with escaping.
+    return "'" . $k . "'" if $k !~ /'/;
     return '"' . _escape($k) . '"';
 }
 

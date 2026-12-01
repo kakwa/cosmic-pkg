@@ -1,0 +1,77 @@
+From: kakwa <carpentier.pf@gmail.com>
+Subject: Port xdg-portal backend to ashpd 0.13 Uri API
+
+ashpd 0.12+ replaced the url-backed Uri (which had
+Uri::to_file_path) with a plain string wrapper exposing only
+Uri::as_str. Add a small local helper that strips the file:// scheme
+and percent-decodes the path (via urlencoding, already a dep of the
+xdg-portal feature) and use it at the five call sites.
+
+diff -ruN a/src/backend/xdg_desktop_portal.rs b/src/backend/xdg_desktop_portal.rs
+--- a/src/backend/xdg_desktop_portal.rs	2026-12-01 09:34:15.490950474 +0000
++++ b/src/backend/xdg_desktop_portal.rs	2026-12-01 09:34:15.494950552 +0000
+@@ -24,6 +24,19 @@
+     })?
+ }
+ 
++/// Convert a `file://` URI returned by the XDG desktop portal into a local
++/// filesystem path.
++///
++/// ashpd 0.12+ replaced the `url`-based `Uri::to_file_path()` with a
++/// lightweight string wrapper exposing only `Uri::as_str()`, so the percent
++/// decoding is done here. `urlencoding` is a dependency of the `xdg-portal`
++/// feature, which is exactly the feature that enables this module.
++fn uri_to_path(uri: &str) -> Option<PathBuf> {
++    let path = uri.strip_prefix("file://")?;
++    let decoded = urlencoding::decode(path).ok()?.into_owned();
++    Some(PathBuf::from(decoded))
++}
++
+ impl From<&Filter> for FileFilter {
+     fn from(filter: &Filter) -> Self {
+         let mut ashpd_filter = FileFilter::new(&filter.name);
+@@ -84,7 +97,7 @@
+                         response
+                             .uris()
+                             .first()
+-                            .and_then(|uri| uri.to_file_path().ok())
++                            .and_then(|uri| uri_to_path(uri.as_str()))
+                     })
+             }
+             .map(FileHandle::from)
+@@ -119,7 +132,7 @@
+                         response
+                             .uris()
+                             .iter()
+-                            .filter_map(|uri| uri.to_file_path().ok())
++                            .filter_map(|uri| uri_to_path(uri.as_str()))
+                             .map(FileHandle::from)
+                             .collect::<Vec<FileHandle>>()
+                     })
+@@ -175,7 +188,7 @@
+                         response
+                             .uris()
+                             .first()
+-                            .and_then(|uri| uri.to_file_path().ok())
++                            .and_then(|uri| uri_to_path(uri.as_str()))
+                     })
+             }
+             .map(FileHandle::from)
+@@ -211,7 +224,7 @@
+                         response
+                             .uris()
+                             .iter()
+-                            .filter_map(|uri| uri.to_file_path().ok())
++                            .filter_map(|uri| uri_to_path(uri.as_str()))
+                             .map(FileHandle::from)
+                             .collect::<Vec<FileHandle>>()
+                     })
+@@ -261,7 +274,7 @@
+                         response
+                             .uris()
+                             .first()
+-                            .and_then(|uri| uri.to_file_path().ok())
++                            .and_then(|uri| uri_to_path(uri.as_str()))
+                     })
+             }
+             .map(FileHandle::from)
