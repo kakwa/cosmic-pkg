@@ -67,7 +67,7 @@ def main():
     debs=[os.path.join(raw,f) for f in os.listdir(raw) if f.endswith('.deb')]
     groups={}  # HH:MM -> set(source_dir)
     for deb in debs:
-        st=os.stat(deb); minute=time.strftime('%H:%M', time.localtime(st.st_mtime))
+        st=os.stat(deb); minute=time.strftime('%Y-%m-%d %H:%M', time.localtime(st.st_mtime))
         src=source_of_deb(deb, pkg2src, known_dirs)
         groups.setdefault(minute, set()).add(src)
     # order layers chronologically by minute; sources sorted
@@ -96,7 +96,7 @@ def main():
         for src in unbuilt:
             fh.write(src+"\n")
     print(f"scanned {len(debs)} .deb in {raw}; {len(minutes)} layers written to {outdir} (prefix {prefix}); "
-          f"minutes range {minutes[0] if minutes else '-'}..{minutes[-1] if minutes else '-'}")
+          f"time range {minutes[0] if minutes else '-'}..{minutes[-1] if minutes else '-'}")
     print(f"unbuilt packages -> {layer999}: {len(unbuilt)}; total source packages: {len(unbuilt)+len(built_sources)}")
     return 0
 
