@@ -1,5 +1,15 @@
-cosmic-bg (1.11.0-1) unstable; urgency=medium
+cosmic-bg (1.11.0) noble; urgency=medium
 
-  * Upstream release 1.11.0.
+  * Epoch 1.11.0 version update
 
- -- kakwa <carpentier.pf@gmail.com>  Mon, 19 Oct 2026 17:00:00 +0000
+ -- Michael Murphy <michael@mmurphy.dev>  Mon, 19 Oct 2026 17:11:57 +0200
+
+cosmic-bg (1.10.0) noble; urgency=medium
+
+  [ Ashley Wulber ]
+  * Initial release.
+
+  [ Michael Murphy ]
+  * Epoch 1.10.0 version update
+
+ -- Michael Murphy <michael@mmurphy.dev>  Mon, 05 Oct 2026 21:19:17 +0200

@@ -1,32 +1,26 @@
 #!/usr/bin/make -f
-include /usr/share/dpkg/architecture.mk
-include /usr/share/dpkg/buildflags.mk
-include /usr/share/rustc/architecture.mk
-export CFLAGS CXXFLAGS CPPFLAGS LDFLAGS
-export DEB_HOST_RUST_TYPE DEB_HOST_GNU_TYPE
+
+DESTDIR = debian/cosmic-bg
+CLEAN ?= 1
+VENDOR ?= 1
 
 %:
-	dh $@ --buildsystem cargo
+	dh $@
 
-override_dh_auto_test:
-	true
+override_dh_shlibdeps:
+	dh_shlibdeps --dpkg-shlibdeps-params=--ignore-missing-info
+
+override_dh_auto_clean:
+	if test "${CLEAN}" = "1"; then \
+		cargo clean; \
+	fi
+
+	if ! ischroot && test "${VENDOR}" = "1"; then \
+		just vendor; \
+	fi
 
 override_dh_auto_build:
-	env CARGO_HOME=$(CURDIR)/debian/cargo_home \
-		DEB_CARGO_CRATE=cosmic-bg_1.11.0 \
-		DEB_CARGO_CRATE_IN_REGISTRY=0 \
-		/usr/share/cargo/bin/cargo prepare-debian \
-			$(CURDIR)/debian/cargo_registry --link-from-system
+	just build-vendored
 
-override_dh_auto_install:
-	env HOME=$(CURDIR) \
-		CARGO_HOME=$(CURDIR)/debian/cargo_home \
-		DEB_CARGO_CRATE=cosmic-bg_1.11.0 \
-		DEB_CARGO_CRATE_IN_REGISTRY=0 \
-		DESTDIR=$(CURDIR)/debian/cosmic-bg \
-		/usr/share/cargo/bin/cargo install --bins \
-			--target-dir $(CURDIR)/target
-
-override_dh_auto_configure:
-	debian/dh_cargo_depin
-	dh_auto_configure --buildsystem=cargo
+override_dh_install:
+	just rootdir=$(DESTDIR) install

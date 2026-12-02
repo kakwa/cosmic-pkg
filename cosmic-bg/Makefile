@@ -2,7 +2,7 @@
 NAME = cosmic-bg
 
 # Version
-VERSION = 1.11.0
+VERSION = 1.12.0
 
 # Revision number
 RELEASE = 1
@@ -28,6 +28,8 @@ LICENSE = GPL-3.0
 # Distribution versions to skip
 #SKIP=<=:deb:8 <=:el:6 <=:fc:29 <=:ubu:18.4
 
+COWBUILD_BUILD_ADDITIONAL_ARGS=--use-network yes
+
 ###############################################################################
 # Rule #
 ########
@@ -39,5 +41,4 @@ include buildenv/Makefile.common
 $(SOURCE_ARCHIVE): $(SOURCE_DIR) $(CACHE) Makefile MANIFEST
 	@$(WGS) -u $(URL_SRC) -O $(NAME)-$(VERSION).tar.gz
 	@tar -xf $(CACHE_DIR)/$(NAME)-$(VERSION).tar.gz -C $(SOURCE_DIR) --strip-components=1
-	@rm -rf -- $(SOURCE_DIR)/debian
 	@$(SOURCE_TAR_CMD)
