@@ -16,16 +16,16 @@ override_dh_auto_clean:
 override_dh_auto_test:
 	@true
 
-override_dh_auto_build:
-	env HOME=$(CURDIR) \
-		CARGO_HOME=$(CURDIR)/debian/cargo_home \
-		DEB_CARGO_CRATE=xdg-desktop-portal-cosmic_1.11.0 \
-		DEB_CARGO_CRATE_IN_REGISTRY=0 \
-		/usr/share/cargo/bin/cargo prepare-debian \
-			$(CURDIR)/debian/cargo_registry --link-from-system
-	env HOME=$(CURDIR) \
-		CARGO_HOME=$(CURDIR)/debian/cargo_home \
-		just build
+#override_dh_auto_build:
+#	env HOME=$(CURDIR) \
+#		CARGO_HOME=$(CURDIR)/debian/cargo_home \
+#		DEB_CARGO_CRATE=xdg-desktop-portal-cosmic_1.11.0 \
+#		DEB_CARGO_CRATE_IN_REGISTRY=0 \
+#		/usr/share/cargo/bin/cargo prepare-debian \
+#			$(CURDIR)/debian/cargo_registry --link-from-system
+#	env HOME=$(CURDIR) \
+#		CARGO_HOME=$(CURDIR)/debian/cargo_home \
+#		just build
 
 override_dh_auto_install:
 	just rootdir=$(DESTDIR) install

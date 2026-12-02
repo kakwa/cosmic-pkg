@@ -1,11 +1,10 @@
-# Name of the package
 NAME = rust-iced-winit
 
 # Version
 VERSION = 0.14.0
 
 # Revision number 
-RELEASE = 1
+RELEASE = 9999
 
 # URL of the project 
 URL = https://crates.io/crates/iced_winit
