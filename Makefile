@@ -228,7 +228,7 @@ layers:
 	python3 common/make-layers.py $(LAYERED_RAW) $(LAYERS_DIR) --prefix=$(LAYER_PREFIX)
 
 # layered build in a clean chroot (one deb_chroot per layer, ordered, PKG=...)
-deb_chroot_layered: layers
+deb_chroot_layered:
 	@for L in $(LAYERS_DIR)/$(LAYER_PREFIX).*; do \
 	    echo "== layered chroot build: $$L"; \
 	    $(MAKE) deb_chroot DIST=$(DIST) ARCH=$(ARCH) \
@@ -243,7 +243,7 @@ deb_repo_layered: deb_chroot_layered $(OUT_DIR)/GPG-KEY.pub
 	$(MAKE) internal_deb_repo
 
 # layered build without chroot (deb_internal per layer)
-deb_layered: layers
+deb_layered:
 	@for L in $(LAYERS_DIR)/$(LAYER_PREFIX).*; do \
 	    echo "== layered build: $$L"; \
 	    $(MAKE) deb_internal DIST=$(DIST) ARCH=$(ARCH) PKG="$$(cat $$L)"; \
