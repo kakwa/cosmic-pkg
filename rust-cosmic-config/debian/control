@@ -9,7 +9,6 @@ Build-Depends: libdebhelper-perl,
     librust-calloop-0.10+futures-io-dev,
     librust-cosmic-settings-daemon-dev,
     librust-futures-util-dev,
-    librust-iced-dev,
     librust-iced-futures-dev,
     librust-tokio-dev,
     librust-zbus-dev
