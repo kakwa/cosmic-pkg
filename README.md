@@ -3,6 +3,9 @@
 
 # cosmic-pkg
 
+> [!CAUTION]
+> This branch is a failed attempt at not vendoring, and following the Debian's Policy (individual deps packages)
+
 The `.deb`/`.rpm` repositories are available at the following url: https://kakwa.github.io/cosmic-pkg/
 
 ## Ubuntu/Debian
