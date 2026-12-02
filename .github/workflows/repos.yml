@@ -110,7 +110,7 @@ jobs:
           sudo mount -t tmpfs -o size=16G tmpfs /var/cache/pbuilder/
 
       - name: Build Repositories
-        run: make ${{ matrix.target }}_repo_layered ARCH=${{ matrix.arch }} DIST=${{ matrix.dist }} -j${{ matrix.jobs }}
+        run: make ${{ matrix.target }}_repo ARCH=${{ matrix.arch }} DIST=${{ matrix.dist }} -j${{ matrix.jobs }}
 
       - name: Upload Build Artifacts
         if: ${{ github.event_name != 'pull_request' }}

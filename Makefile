@@ -215,40 +215,6 @@ clean_repo:
 clean_rpm_repo:
 	-rm -rf "$(OUTRPM)"
 
-# Layered Build (time-sliced layers + unbuilt layer.999)
-# ----------------------------------------------------------------------------
-LAYERS_DIR ?= common/layers
-LAYER_PREFIX ?= layer
-LAYERED_RAW ?= $(LOCAL_REPO_PATH)
-
-.PHONY: layers deb_chroot_layered deb_repo_layered deb_layered
-
-layers:
-	@mkdir -p $(LAYERS_DIR)
-	python3 common/make-layers.py $(LAYERED_RAW) $(LAYERS_DIR) --prefix=$(LAYER_PREFIX)
-
-# layered build in a clean chroot (one deb_chroot per layer, ordered, PKG=...)
-deb_chroot_layered:
-	@for L in $(LAYERS_DIR)/$(LAYER_PREFIX).*; do \
-	    echo "== layered chroot build: $$L"; \
-	    $(MAKE) deb_chroot DIST=$(DIST) ARCH=$(ARCH) \
-	        PKG="$$(cat $$L)" \
-	        COW_NAME=$(COW_NAME) \
-	        SKIP_COWBUILDER_SETUP=$(SKIP_COWBUILDER_SETUP) \
-	        UPDATE_REPO=$(UPDATE_REPO); \
-	done
-
-# layered chroot build + reprepro repository
-deb_repo_layered: deb_chroot_layered $(OUT_DIR)/GPG-KEY.pub
-	$(MAKE) internal_deb_repo
-
-# layered build without chroot (deb_internal per layer)
-deb_layered:
-	@for L in $(LAYERS_DIR)/$(LAYER_PREFIX).*; do \
-	    echo "== layered build: $$L"; \
-	    $(MAKE) deb_internal DIST=$(DIST) ARCH=$(ARCH) PKG="$$(cat $$L)"; \
-	done
-
 # Debian Repository Creation
 # ----------------------------------------------------------------------------
 deb_repo: $(DEB_REPO_DEP) $(OUT_DIR)/GPG-KEY.pub
@@ -339,7 +305,6 @@ vulncheck: $(vulncheck_PKG)
 .PHONY: $(DEB_REPO_TARGETS) $(RPM_REPO_TARGETS) \
   internal_deb_repo rpm deb deb_repo rpm_repo export_key \
   clean_pkg clean_repo clean_rpm_repo help \
-  layers deb_chroot_layered deb_repo_layered deb_layered \
   deb_chroot deb_internal deb_chroot_internal deb_get_chroot_path list_dist vulncheck \
   rpm_repo rpm_chroot_internal rpm_chroot update deb_all_repos rpm_all_repos all_repos github_matrix
 
