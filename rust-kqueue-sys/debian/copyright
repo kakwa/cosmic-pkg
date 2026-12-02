@@ -1,7 +1,0 @@
-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: kqueue-sys
-Source: https://gitlab.com/rust-kqueue/rust-kqueue-sys
-
-Files: *
-Copyright: FIXME kakwa <carpentier.pf@gmail.com>
-License: MIT

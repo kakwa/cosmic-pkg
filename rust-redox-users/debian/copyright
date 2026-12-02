@@ -1,7 +1,0 @@
-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: redox_users
-Source: https://gitlab.redox-os.org/redox-os/users
-
-Files: *
-Copyright: FIXME kakwa <carpentier.pf@gmail.com>
-License: MIT

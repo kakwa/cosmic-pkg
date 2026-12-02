@@ -1,7 +1,0 @@
-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: android-activity
-Source: https://github.com/rust-mobile/android-activity
-
-Files: *
-Copyright: FIXME kakwa <carpentier.pf@gmail.com>
-License: MIT OR Apache-2.0

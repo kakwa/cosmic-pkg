@@ -1,9 +1,0 @@
-semver_suffix = false
-# zbus is consumed by the cosmic apps and the local zbus-5-era crates
-# (logind-zbus, timedate-zbus, upower-dbus, zbus-systemd). Its runtime deps
-# (endi, serde, winnow, zbus-macros, zbus-utils, zcheapstr and the feature
-# crates) are provided by Debian sid. Build the crate so the source lands in
-# /usr/share/cargo/registry as zbus-6.4.0, which sorts above sid's
-# librust-zbus-dev 6.3.0 and is therefore selected. This is a probe package
-# (see debian/control) and does not restore the zbus-5 API.
-disable = false

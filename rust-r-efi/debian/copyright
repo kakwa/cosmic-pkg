@@ -1,7 +1,0 @@
-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: r-efi
-Source: https://github.com/r-efi/r-efi
-
-Files: *
-Copyright: FIXME kakwa <carpentier.pf@gmail.com>
-License: MIT OR Apache-2.0 OR LGPL-2.1-or-later

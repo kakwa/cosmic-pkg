@@ -1,8 +1,0 @@
-semver_suffix = false
-# jiff-icu is consumed by cosmic-files / cosmic-greeter (jiff "icu4x" feature)
-# whose Build-Depends include librust-jiff-icu-dev. Its ICU4X 2.x runtime deps
-# (icu_calendar, icu_time, icu_locale_core, icu_provider, tinystr 0.8,
-# zerovec 0.11, potential_utf, writeable, litemap 0.8) are provided by this
-# tree's own local repo (librust-icu-*-2-dev, librust-tinystr-0.8-dev, ...).
-# Build the crate so the source lands in /usr/share/cargo/registry.
-disable = false

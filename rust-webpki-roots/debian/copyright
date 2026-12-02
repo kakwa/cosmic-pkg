@@ -1,7 +1,0 @@
-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: webpki-roots
-Source: https://github.com/rustls/webpki-roots
-
-Files: *
-Copyright: FIXME kakwa <carpentier.pf@gmail.com>
-License: CDLA-Permissive-2.0

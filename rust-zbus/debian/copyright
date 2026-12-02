@@ -1,7 +1,0 @@
-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: zbus
-Source: https://crates.io/crates/zbus
-
-Files: *
-Copyright: 2020-2025 zbus contributors
-License: MIT OR Apache-2.0
