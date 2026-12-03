@@ -1,0 +1,12 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: cosmic-sound-theme
+Upstream-Contact: Jeremy Soller <jeremy@system76.com>
+Source: https://github.com/pop-os/cosmic-sound-theme
+
+Files: *
+Copyright: 2022-2026 Jeremy Soller and System76, Inc.
+License: CC-BY-SA-4.0
+
+This package was packaged for Debian by:
+
+    kakwa <carpentier.pf@gmail.com>
