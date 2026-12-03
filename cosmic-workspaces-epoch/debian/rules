@@ -2,6 +2,7 @@
 
 CLEAN ?= 1
 VENDOR ?= 1
+HOME=$(shell pwd)
 
 %:
 	dh $@
