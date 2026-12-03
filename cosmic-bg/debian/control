@@ -10,7 +10,6 @@ Build-Depends:
   libdav1d-dev,
   libwayland-dev,
   libxkbcommon-dev,
-  mold,
   nasm,
   pkg-config,
 Standards-Version: 4.3.0
