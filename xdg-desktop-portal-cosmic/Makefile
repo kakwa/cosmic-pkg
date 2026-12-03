@@ -2,7 +2,7 @@
 NAME = xdg-desktop-portal-cosmic
 
 # Version
-VERSION = 1.11.0
+VERSION = 1.12.0
 
 # Revision number
 RELEASE = 1
@@ -39,10 +39,10 @@ include buildenv/Makefile.common
 $(SOURCE_ARCHIVE): $(SOURCE_DIR) $(CACHE) Makefile MANIFEST
 	@$(WGS) -u $(URL_SRC) -O $(NAME)-$(VERSION).tar.gz
 	@tar -xf $(CACHE_DIR)/$(NAME)-$(VERSION).tar.gz -C $(SOURCE_DIR) --strip-components=1
-	@rm -rf -- $(SOURCE_DIR)/debian
+		@true
 	@sed -i \
 	-e 's|default = \["systemd"\]|default = ["systemd", "wgpu"]|' \
-	-e 's|cosmic-files = { git = .*|cosmic-files = { version = "1.11.0", default-features = false, features = ["gvfs", "wayland"] }|' \
+	-e 's|cosmic-files = { git = .*|cosmic-files = { version = "1.12.0", default-features = false, features = ["gvfs", "wayland"] }|' \
 	-e 's|cosmic-protocols = { git = .*|cosmic-protocols = "0.2.0"|' \
 	-e 's|cosmic-client-toolkit = { git = .*|cosmic-client-toolkit = "0.2.0"|' \
 	-e 's|cosmic-bg-config = { git = .*|cosmic-bg-config = "1.10.0"|' \
