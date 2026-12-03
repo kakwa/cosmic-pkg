@@ -5,7 +5,7 @@ Maintainer: Ashley Wulber <ashley@system76.com>
 Build-Depends:
   debhelper (>= 11),
   debhelper-compat (= 11),
-  just,
+  just (>= 1.54),
   rust-all (>= 1.90),
   libdav1d-dev,
   libwayland-dev,

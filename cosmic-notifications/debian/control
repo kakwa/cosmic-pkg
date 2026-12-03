@@ -7,7 +7,7 @@ Build-Depends:
   debhelper-compat (= 11),
   rustc (>= 1.90),
   cargo (>= 1.90),
-  just,
+  just (>= 1.54),
   libxkbcommon-dev,
   libwayland-dev,
   pkg-config,

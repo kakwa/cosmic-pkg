@@ -5,7 +5,7 @@ Maintainer: Jeremy Soller <jeremy@system76.com>
 Build-Depends:
     clang,
     debhelper-compat (=13),
-    just (>= 1.13.0),
+    just (>= 1.54),
     libgstreamer1.0-dev,
     libgstreamer-plugins-base1.0-dev,
     libxkbcommon-dev,

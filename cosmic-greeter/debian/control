@@ -5,7 +5,7 @@ Maintainer: Jeremy Soller <jeremy@system76.com>
 Build-Depends:
     debhelper-compat (=13),
     git,
-    just (>= 1.13.0),
+    just (>= 1.54),
     libclang-dev,
     libdav1d-dev,
     libinput-dev,

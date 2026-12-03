@@ -5,7 +5,7 @@ Maintainer: Michael Murphy <michael@mmurphy.dev>
 Build-Depends:
     cargo (>= 1.90),
     debhelper-compat (=13),
-    just,
+    just (>= 1.54),
     libwayland-dev,
     pkg-config,
     rustc (>= 1.90),

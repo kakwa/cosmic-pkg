@@ -6,7 +6,7 @@ Build-Depends:
     cargo (>= 1.90),
     cmake,
     debhelper-compat (=10),
-    just,
+    just (>= 1.54),
     libegl1-mesa-dev,
     libfontconfig-dev,
     libgbm-dev,

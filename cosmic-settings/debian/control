@@ -4,7 +4,7 @@ Priority: optional
 Maintainer: Michael Murphy <mmstick@pm.me>
 Build-Depends:
     debhelper-compat (=13),
-    just,
+    just (>= 1.54),
     libdav1d-dev,
     libinput-dev,
     libudev-dev,

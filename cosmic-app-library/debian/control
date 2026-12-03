@@ -6,7 +6,7 @@ Build-Depends:
   debhelper (>= 11),
   debhelper-compat (= 11),
   rust-all (>= 1.90),
-  just,
+  just (>= 1.54),
   pkg-config,
   libxkbcommon-dev,
   libwayland-dev,

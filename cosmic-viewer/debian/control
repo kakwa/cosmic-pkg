@@ -5,7 +5,7 @@ Maintainer: Jeremy Soller <jeremy@system76.com>
 Build-Depends:
     cmake,
     debhelper-compat (=13),
-    just (>= 1.13.0),
+    just (>= 1.54),
     pkg-config,
     rust-all (>= 1.90),
     libheif-dev,

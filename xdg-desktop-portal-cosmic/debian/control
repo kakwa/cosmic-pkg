@@ -6,7 +6,7 @@ Build-Depends:
   debhelper (>= 11),
   debhelper-compat (= 11),
   cargo (>= 1.90),
-  just,
+  just (>= 1.54),
   libclang-dev,
   libglib2.0-dev,
   libegl-dev,

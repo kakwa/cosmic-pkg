@@ -16,7 +16,7 @@ Build-Depends:
   libxkbcommon-dev,
   libwayland-dev,
   libinput-dev,
-  just,
+  just (>= 1.54),
   pkg-config,
 Standards-Version: 4.3.0
 Homepage: https://github.com/pop-os/cosmic-applets
