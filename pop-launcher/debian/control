@@ -1,0 +1,28 @@
+Source: pop-launcher
+Section: utils
+Priority: optional
+Maintainer: Michael Aaron Murphy <mmstick@pm.me>
+Build-Depends:
+  cargo,
+  debhelper (>= 11),
+  debhelper-compat (= 11),
+  just,
+  libegl-dev,
+  libwayland-dev,
+  libxkbcommon-dev,
+  pkg-config,
+  rustc (>= 1.85),
+Standards-Version: 4.3.0
+Homepage: https://github.com/pop-os/launcher
+
+Package: pop-launcher
+Architecture: amd64 arm64
+Depends:
+  fd-find,
+  qalc,
+  ${misc:Depends},
+  ${shlibs:Depends}
+Description: Modular IPC-based desktop launcher service
+ Pop-launcher is a modular IPC-based desktop launcher service for the
+ COSMIC desktop environment. Frontends communicate with the service over
+ JSON IPC, and the service spawns plugins on demand.
