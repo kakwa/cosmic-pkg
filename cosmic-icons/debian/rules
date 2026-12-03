@@ -1,0 +1,12 @@
+#!/usr/bin/make -f
+
+DESTDIR = debian/cosmic-icons
+CLEAN ?= 1
+VENDOR ?= 1
+
+HOME=$(shell pwd)
+%:
+	dh $@
+
+override_dh_install:
+	just rootdir=$(DESTDIR) install

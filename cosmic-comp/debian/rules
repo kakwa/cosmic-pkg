@@ -1,0 +1,30 @@
+#!/usr/bin/make -f
+
+DESTDIR = debian/cosmic-comp
+export VENDOR ?= 1
+CLEAN ?= 1
+
+HOME=$(shell pwd)
+%:
+	dh $@ --with=systemd
+
+override_dh_auto_clean:
+ifeq ($(CLEAN),1)
+	ischroot && just clean || just clean-dist
+endif
+ifeq ($(VENDOR),1)
+	ischroot || just vendor
+endif
+
+override_dh_auto_build:
+	mkdir -p $(HOME)
+	just vendor
+	just build-vendored
+override_dh_auto_install:
+	just rootdir=$(DESTDIR) install
+
+override_dh_installinit:
+	dh_installinit -r
+
+override_dh_systemd_start:
+	dh_systemd_start -r

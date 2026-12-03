@@ -33,6 +33,8 @@ LICENSE = CC-BY-SA-4.0
 ########
 
 # Including common rules and targets
+COWBUILD_BUILD_ADDITIONAL_ARGS=--use-network yes
+
 include buildenv/Makefile.common
 
 # Recover the upstream sources and remove the upstream Debian packaging.

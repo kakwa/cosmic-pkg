@@ -1,0 +1,17 @@
+#!/usr/bin/make -f
+
+DESTDIR = debian/xdg-desktop-portal-cosmic
+
+HOME=$(shell pwd)
+%:
+	dh $@
+
+override_dh_auto_clean:
+	ischroot || (just clean-dist && just vendor)
+
+override_dh_auto_build:
+	mkdir -p $(HOME)
+	just vendor
+	test -e vendor.tar && just build-vendored || just build-release
+override_dh_auto_install:
+	just rootdir=$(DESTDIR) install
