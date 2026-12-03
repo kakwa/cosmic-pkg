@@ -5,7 +5,7 @@ Maintainer: Jeremy Soller <jeremy@system76.com>
 Build-Depends:
     debhelper-compat (=13),
     just (>= 1.13.0),
-    rust-all (>= 1.90) # min_common_rust_version,
+    rust-all (>= 1.90),
 Standards-Version: 4.6.2
 Homepage: https://github.com/pop-os/cosmic-screenshot
 

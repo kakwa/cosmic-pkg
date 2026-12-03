@@ -7,7 +7,7 @@ Build-Depends:
     debhelper-compat (=13),
     just (>= 1.13.0),
     pkg-config,
-    rust-all (>= 1.90) # min_common_rust_version,
+    rust-all (>= 1.90),
     libheif-dev,
     libxkbcommon-dev,
     nasm,
