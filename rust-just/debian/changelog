@@ -1,0 +1,253 @@
+rust-just (1.59.0-1) unstable; urgency=medium
+
+  * Package just 1.59.0 from crates.io using debcargo 2.8.4
+
+ -- Blair Nyktas <ncts@debian.org>  Sat, 17 Oct 2026 15:02:54 +0000
+
+rust-just (1.58.0-2) unstable; urgency=medium
+
+  * Team upload.
+  * Package just 1.58.0 from crates.io using debcargo 2.8.4
+  * Relax clap_complete to match the 4.6 range.
+
+ -- Simon Quigley <tsimonq2@debian.org>  Mon, 21 Sep 2026 09:55:30 -0500
+
+rust-just (1.58.0-1) unstable; urgency=medium
+
+  * Package just 1.58.0 from crates.io using debcargo 2.8.4, Closes: #1144060
+
+ -- Blair Noctis <ncts@debian.org>  Mon, 10 Aug 2026 14:56:26 +0000
+
+rust-just (1.57.0-1) unstable; urgency=medium
+
+  * Package just 1.57.0 from crates.io using debcargo 2.8.4
+
+ -- Blair Noctis <ncts@debian.org>  Mon, 27 Jul 2026 14:56:33 +0000
+
+rust-just (1.55.1-1) unstable; urgency=medium
+
+  * Package just 1.55.1 from crates.io using debcargo 2.8.3
+  * Relax dependencies on clap_mangen, similar, snafu, strum and nix.
+
+  [ Blair Noctis ]
+  * Package just 1.55.1 from crates.io using debcargo 2.8.3
+
+  [ Alexander Ermakov ]
+  * Team upload.
+  * d/patches/relax-deps.patch: refresh.
+  * Package just 1.51.0 from crates.io using debcargo 2.8.2
+
+ -- Peter Michael Green <plugwash@debian.org>  Tue, 07 Jul 2026 13:44:20 +0000
+
+rust-just (1.50.0-1) unstable; urgency=medium
+
+  * Package just 1.50.0 from crates.io using debcargo 2.8.2
+
+ -- Blair Noctis <ncts@debian.org>  Sat, 25 Apr 2026 18:34:05 +0000
+
+rust-just (1.45.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package just 1.45.0 from crates.io using debcargo 2.7.11
+  * Relax dependency on dirs crate.
+
+ -- Peter Michael Green <plugwash@debian.org>  Fri, 26 Dec 2025 16:48:02 +0000
+
+rust-just (1.43.1-1) unstable; urgency=medium
+
+  * Team upload
+  * Package just 1.43.1 from crates.io using debcargo 2.7.11
+  * Build with rust-nu-ansi-term instead of rust-ansi-term
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Tue, 2 Dec 2025 20:18:59 -0500
+
+rust-just (1.43.0-2) unstable; urgency=medium
+
+  * Team upload
+  * Package just 1.43.0 from crates.io using debcargo 2.7.11
+  * Add patch to ignore 2 tests that fail with Ubuntu's rust-coreutils hardening
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Fri, 24 Oct 2025 14:35:27 -0400
+
+rust-just (1.43.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package just 1.43.0 from crates.io using debcargo 2.7.11
+  * Allow building with heck 0.4 or 0.5
+  * Skip completions::tests::scripts, since it is dependent on the version of
+    clap-complete being used
+
+ -- James McCoy <jamessan@debian.org>  Sun, 12 Oct 2025 14:30:11 -0400
+
+rust-just (1.42.4-3) unstable; urgency=medium
+
+  * Team upload.
+  * Package just 1.42.4 from crates.io using debcargo 2.7.8
+  * Relax dependency on nix.
+
+ -- Peter Michael Green <plugwash@debian.org>  Tue, 30 Sep 2025 18:11:18 +0000
+
+rust-just (1.42.4-2) unstable; urgency=medium
+
+  * Team upload.
+  * Package just 1.42.4 from crates.io using debcargo 2.7.10
+  * Stop customizing shell completions to allow building with
+    clap-complete >= 4.5.48 (Closes: #1116382)
+
+ -- NoisyCoil <noisycoil@debian.org>  Fri, 26 Sep 2025 19:50:53 +0200
+
+rust-just (1.42.4-1) unstable; urgency=medium
+
+  * Package just 1.42.4 from crates.io using debcargo 2.7.10
+
+ -- Blair Noctis <ncts@debian.org>  Mon, 08 Sep 2025 14:28:31 +0000
+
+rust-just (1.40.0-1) unstable; urgency=medium
+
+  * Package just 1.40.0 from crates.io using debcargo 2.7.8
+  * Drop SIGPIPE patch, applied upstream
+  * Downgrade rand to 0.8
+
+ -- Blair Noctis <ncts@debian.org>  Sun, 09 Mar 2025 21:12:09 +0000
+
+rust-just (1.39.0-2) unstable; urgency=medium
+
+  * Package just 1.39.0 from crates.io using debcargo 2.7.7
+  * Ignore SIGPIPE for choosers, instead of using default handler, fixing test
+  failures due to it, Closes: #1078430
+
+ -- Blair Noctis <ncts@debian.org>  Fri, 21 Feb 2025 17:35:45 +0000
+
+rust-just (1.39.0-1) unstable; urgency=medium
+
+  * Package just 1.39.0 from crates.io using debcargo 2.7.6
+
+ -- Blair Noctis <ncts@debian.org>  Thu, 23 Jan 2025 04:39:37 +0000
+
+rust-just (1.38.0-3) unstable; urgency=medium
+
+  * Team upload.
+  * Package just 1.38.0 from crates.io using debcargo 2.7.5
+  * Bump clap_complete dependency to 2.5.40.
+
+ -- Peter Michael Green <plugwash@debian.org>  Wed, 01 Jan 2025 12:23:26 +0000
+
+rust-just (1.38.0-2) unstable; urgency=medium
+
+  * Drop clap_complete patch, new version is in
+
+ -- Blair Noctis <ncts@debian.org>  Wed, 01 Jan 2025 04:44:53 +0000
+
+rust-just (1.38.0-1) unstable; urgency=medium
+
+  * Package just 1.38.0 from crates.io using debcargo 2.7.5
+  * Use dh-shell-completions
+  * Work around clap_complete behavior change
+
+ -- Blair Noctis <ncts@debian.org>  Tue, 24 Dec 2024 16:28:35 +0000
+
+rust-just (1.36.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package just 1.36.0 from crates.io using debcargo 2.7.1
+
+ -- Blair Noctis <ncts@debian.org>  Mon, 07 Oct 2024 19:58:32 +0800
+
+rust-just (1.35.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package just 1.35.0 from crates.io using debcargo 2.6.1
+  * Drop downgrade-blake3.patch in sync with blake3 update
+
+ -- Blair Noctis <ncts@debian.org>  Thu, 29 Aug 2024 04:21:49 +0000
+
+rust-just (1.34.0-2) unstable; urgency=medium
+
+  * Team upload.
+  * Package just 1.34.0 from crates.io using debcargo 2.6.1
+  * Drop patches fix-test-misc-list_alignment.patch and
+    workaround-zsh-completion.patch they cause breakage and are no longer
+    needed with new versions of unicode-width and clap-complete.
+  * Bump dependencies on unicode-width, clap and clap-complete.
+
+ -- Peter Michael Green <plugwash@debian.org>  Tue, 20 Aug 2024 01:16:11 +0000
+
+rust-just (1.34.0-1) unstable; urgency=medium
+
+  * Package just 1.34.0 from crates.io using debcargo 2.6.1
+  * Patch tests to use default SIGPIPE handler to avoid println! panicking,
+    see #1078430
+
+ -- Blair Noctis <n@sail.ng>  Sat, 10 Aug 2024 20:19:44 +0000
+
+rust-just (1.33.0-1) unstable; urgency=medium
+
+  * Package just 1.33.0 from crates.io using debcargo 2.6.1
+
+ -- Blair Noctis <n@sail.ng>  Wed, 31 Jul 2024 15:28:07 +0000
+
+rust-just (1.31.0-1) unstable; urgency=medium
+
+  * Package just 1.31.0 from crates.io using debcargo 2.6.1
+
+ -- Blair Noctis <n@sail.ng>  Wed, 17 Jul 2024 18:54:07 +0000
+
+rust-just (1.30.1-1) unstable; urgency=medium
+
+  * Package just 1.30.1 from crates.io using debcargo 2.6.1
+
+ -- Blair Noctis <n@sail.ng>  Sun, 07 Jul 2024 18:07:45 +0000
+
+rust-just (1.29.1-1) unstable; urgency=medium
+
+  * Package just 1.29.1 from crates.io using debcargo 2.6.1
+
+ -- Blair Noctis <n@sail.ng>  Sat, 15 Jun 2024 01:02:33 +0000
+
+rust-just (1.29.0-1) unstable; urgency=medium
+
+  * Package just 1.29.0 from crates.io using debcargo 2.6.1
+  * Work around zsh completion generation mismatch
+
+ -- Blair Noctis <n@sail.ng>  Fri, 14 Jun 2024 09:50:42 +0000
+
+rust-just (1.28.0-1) unstable; urgency=medium
+
+  * Package just 1.28.0 from crates.io using debcargo 2.6.1
+  * Relax dep on env_logger, heck, regex, snafu and which to packaged version
+  * Downgrade blake3 to packaged 1.3
+  * Update generation of manpage and completions
+  * Fix test fixture of misc::list_alignment
+  * Drop skip_failing_tests.patch, fixed upstream
+
+ -- Blair Noctis <n@sail.ng>  Thu, 13 Jun 2024 22:20:42 +0000
+
+rust-just (1.24.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package just 1.24.0 from crates.io using debcargo 2.6.1
+
+  [ Blair Noctis ]
+  * Package just 1.24.0 from crates.io using debcargo 2.6.1
+  * Relax dep on snafu and which to packaged version
+  * Drop skip_failing_tests.patch, fixed upstream
+
+ -- Peter Michael Green <plugwash@debian.org>  Thu, 13 Jun 2024 09:45:19 +0000
+
+rust-just (1.21.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package just 1.21.0 from crates.io using debcargo 2.6.1
+  * Skip a couple of tests.
+
+  [ Blair Noctis ]
+  * Package just 1.21.0 from crates.io using debcargo 2.6.1
+  * Relax dep on which to 4 from 5
+
+ -- Peter Michael Green <plugwash@debian.org>  Wed, 10 Jan 2024 01:18:41 +0000
+
+rust-just (1.14.0-1) unstable; urgency=medium
+
+  * Package just 1.14.0 from crates.io using debcargo 2.6.0 (Closes: #971726)
+
+ -- Blair Noctis <n@sail.ng>  Sat, 18 Nov 2023 15:20:26 +0100

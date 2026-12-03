@@ -1,0 +1,18 @@
+overlay = '.'
+uploaders = ['Blair Nyktas <ncts@debian.org>']
+
+collapse_features = true
+
+[source]
+build_depends = ["dh-shell-completions"]
+
+[packages.bin]
+section = 'devel'
+summary = 'Save and run project-specific commands'
+description = '''
+just is a command runner with a configuration file similar to Makefile but can
+be written in arbitrary languages.
+
+It has improvements over make e.g. no .PHONY, is cross-platform, has detailed
+error output, and comes with command line completions for popular shells.
+'''

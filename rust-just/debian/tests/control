@@ -1,0 +1,15 @@
+Test-Command: /usr/share/cargo/bin/cargo-auto-test just 1.59.0 --all-targets --all-features
+Features: test-name=rust-just:@
+Depends: dh-cargo (>= 33~), rustc (>= 1.89.0), librust-pretty-assertions-1+default-dev, librust-which-8+default-dev, @
+Restrictions: allow-stderr
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test just 1.59.0 --all-targets
+Features: test-name=librust-just-dev:default
+Depends: dh-cargo (>= 33~), rustc (>= 1.89.0), librust-pretty-assertions-1+default-dev, librust-which-8+default-dev, @
+Restrictions: allow-stderr
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test just 1.59.0 --all-targets --no-default-features
+Features: test-name=librust-just-dev:
+Depends: dh-cargo (>= 33~), rustc (>= 1.89.0), librust-pretty-assertions-1+default-dev, librust-which-8+default-dev, @
+Restrictions: allow-stderr
+Architecture: !riscv64

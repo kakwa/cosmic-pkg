@@ -1,0 +1,60 @@
+Source: rust-just
+Section: rust
+Build-Depends:
+ dh-sequence-cargo,
+ dh-shell-completions
+Build-Depends-Arch: cargo:native,
+ rustc:native (>= 1.89.0),
+ cargo (>= 1.89.0),
+ libstd-rust-dev,
+ librust-uuid-1+v4-dev
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Uploaders:
+ Blair Nyktas <ncts@debian.org>
+Standards-Version: 4.7.4
+Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/just]
+Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/just
+Homepage: https://github.com/casey/just
+X-Cargo-Crate: just
+X-Cargo-Crate-Version: 1.59.0
+
+Package: librust-just-dev
+Architecture: any
+Multi-Arch: same
+Depends:
+ ${misc:Depends},
+ librust-uuid-1+v4-dev
+Provides:
+ librust-just+default-dev (= ${binary:Version}),
+ librust-just-1-dev (= ${binary:Version}),
+ librust-just-1+default-dev (= ${binary:Version}),
+ librust-just-1.59-dev (= ${binary:Version}),
+ librust-just-1.59+default-dev (= ${binary:Version}),
+ librust-just-1.59.0-dev (= ${binary:Version}),
+ librust-just-1.59.0+default-dev (= ${binary:Version})
+Breaks:
+ rustc (<< 1.89.0~)
+Description: 🤖 Just a command runner - Rust source code
+ Source code for Debianized Rust crate "just"
+
+Package: just
+Architecture: any
+Section: devel
+Depends:
+ ${misc:Depends},
+ ${shlibs:Depends},
+ ${cargo:Depends}
+Recommends:
+ ${cargo:Recommends}
+Suggests:
+ ${cargo:Suggests}
+Provides:
+ ${cargo:Provides}
+Built-Using: ${cargo:Built-Using}
+Static-Built-Using: ${cargo:Static-Built-Using}
+Description: Save and run project-specific commands
+ just is a command runner with a configuration file similar to Makefile but can
+ be written in arbitrary languages.
+ .
+ It has improvements over make e.g. no .PHONY, is cross-platform, has detailed
+ error output, and comes with command line completions for popular shells.

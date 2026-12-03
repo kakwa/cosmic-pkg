@@ -1,0 +1,23 @@
+#!/usr/bin/make -f
+
+# just(1) needs a writable XDG runtime dir; in CI XDG_RUNTIME_DIR is often
+# set but not writable, so redirect it to a build-local directory
+export XDG_RUNTIME_DIR := $(shell mkdir -p $(CURDIR)/debian/.run && chmod 700 $(CURDIR)/debian/.run && echo $(CURDIR)/debian/.run)
+%:
+	dh $@ --buildsystem cargo --with=shell_completions
+
+override_dh_auto_configure:
+	mkdir -p debian/cargo_home/
+	CARGO_HOME=`pwd`/debian/cargo_home/ cargo fetch
+	touch debian/cargo_home/config.toml
+
+override_dh_auto_install:
+	CARGO_HOME=`pwd`/debian/cargo_home/ CARGO_BUILD_TARGET_DIR=/tmp CARGO_TARGET_DIR=/tmp cargo install --path ./ --bin just --root debian/just/usr/
+	# Remove cargo metadata files not needed in runtime package
+	rm -f debian/just/usr/.crates.toml debian/just/usr/.crates2.json
+
+execute_before_dh_installman:
+	debian/just/usr/bin/just --man > debian/just.1
+
+override_dh_auto_test:
+	true

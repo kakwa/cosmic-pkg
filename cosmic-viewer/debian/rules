@@ -4,6 +4,10 @@ export DESTDIR = debian/cosmic-viewer
 export VENDOR ?= 1
 
 HOME=$(shell pwd)
+
+# just(1) needs a writable XDG runtime dir; in CI XDG_RUNTIME_DIR is often
+# set but not writable, so redirect it to a build-local directory
+export XDG_RUNTIME_DIR := $(shell mkdir -p $(HOME)/debian/.run && chmod 700 $(HOME)/debian/.run && echo $(HOME)/debian/.run)
 %:
 	dh $@
 
