@@ -5,8 +5,8 @@ Maintainer: Ashley Wulber <ashley@system76.com>
 Build-Depends:
   debhelper (>= 11),
   debhelper-compat (= 11),
-  rustc (>=1.63),
-  cargo,
+  rustc (>= 1.90) # min_common_rust_version,
+  cargo (>= 1.90) # min_common_rust_version,
   just,
   intltool,
   libxkbcommon-dev,

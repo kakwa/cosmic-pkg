@@ -3,7 +3,7 @@ Section: utils
 Priority: optional
 Maintainer: Michael Aaron Murphy <mmstick@pm.me>
 Build-Depends:
-  cargo,
+  cargo (>= 1.90),
   debhelper (>= 11),
   debhelper-compat (= 11),
   just,
@@ -11,7 +11,7 @@ Build-Depends:
   libwayland-dev,
   libxkbcommon-dev,
   pkg-config,
-  rustc (>= 1.85),
+  rustc (>= 1.90),
 Standards-Version: 4.3.0
 Homepage: https://github.com/pop-os/launcher
 

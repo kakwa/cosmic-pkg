@@ -38,7 +38,12 @@ COWBUILD_BUILD_ADDITIONAL_ARGS=--use-network yes
 include buildenv/Makefile.common
 
 # Recover the upstream sources and remove the upstream Debian packaging.
+# Recreate the Debian source configuration needed for the source package build.
 $(SOURCE_ARCHIVE): $(SOURCE_DIR) $(CACHE) Makefile MANIFEST
 	@$(WGS) -u $(URL_SRC) -O $(NAME)-$(VERSION).tar.gz
 	@tar -xf $(CACHE_DIR)/$(NAME)-$(VERSION).tar.gz -C $(SOURCE_DIR) --strip-components=1
+	@rm -rf $(SOURCE_DIR)/debian
+	@mkdir -p $(SOURCE_DIR)/debian/source
+	@printf '3.0 (quilt)\n' > $(SOURCE_DIR)/debian/source/format
+	@printf 'tar-ignore=.cargo\ntar-ignore=target\ntar-ignore=vendor\ntar-ignore=vendor.tar\nextend-diff-ignore=^\.cargo/\nextend-diff-ignore=^target/\nextend-diff-ignore=^vendor/\nextend-diff-ignore=^vendor\.tar$$\n' > $(SOURCE_DIR)/debian/source/options
 	@$(SOURCE_TAR_CMD)

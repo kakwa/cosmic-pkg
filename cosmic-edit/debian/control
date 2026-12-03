@@ -9,7 +9,7 @@ Build-Depends:
     pkg-config,
     libglib2.0-dev,
     libxkbcommon-dev,
-    rust-all,
+    rust-all (>= 1.90) # min_common_rust_version,
 Standards-Version: 4.6.2
 Homepage: https://github.com/pop-os/cosmic-edit
 

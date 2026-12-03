@@ -3,12 +3,12 @@ Section: utils
 Priority: optional
 Maintainer: Michael Murphy <michael@mmurphy.dev>
 Build-Depends:
-    cargo,
+    cargo (>= 1.90) # min_common_rust_version,
     debhelper-compat (=13),
     just,
     libwayland-dev,
     pkg-config,
-    rustc,
+    rustc (>= 1.90) # min_common_rust_version,
 Standards-Version: 4.6.2
 Homepage: https://github.com/pop-os/cosmic-randr
 

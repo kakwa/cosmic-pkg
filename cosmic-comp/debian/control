@@ -3,7 +3,7 @@ Section: x11
 Priority: optional
 Maintainer: Victoria Brekenfeld <victoria@system76.com>
 Build-Depends:
-    cargo,
+    cargo (>= 1.90) # min_common_rust_version,
     cmake,
     debhelper-compat (=10),
     just,
@@ -19,7 +19,7 @@ Build-Depends:
     libxcb1-dev,
     libxkbcommon-dev,
     libdisplay-info-dev,
-    rustc (>=1.57),
+    rustc (>= 1.90) # min_common_rust_version,
 Standards-Version: 4.1.1
 Homepage: https://github.com/pop-os/cosmic-comp
 
