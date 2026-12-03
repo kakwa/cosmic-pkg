@@ -1,15 +1,6 @@
-cosmic-bg (1.11.0) noble; urgency=medium
+cosmic-bg (0.0.1-1) unstable; urgency=low
 
-  * Epoch 1.11.0 version update
+  * Another Release.
 
- -- Michael Murphy <michael@mmurphy.dev>  Mon, 19 Oct 2026 17:11:57 +0200
+ -- @MAINTAINER@ <@MAINTAINER_EMAIL@>  Mon, 16 Nov 2015 12:00:00 +1000
 
-cosmic-bg (1.10.0) noble; urgency=medium
-
-  [ Ashley Wulber ]
-  * Initial release.
-
-  [ Michael Murphy ]
-  * Epoch 1.10.0 version update
-
- -- Michael Murphy <michael@mmurphy.dev>  Mon, 05 Oct 2026 21:19:17 +0200
