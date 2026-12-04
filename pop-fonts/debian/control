@@ -1,0 +1,14 @@
+Source: pop-fonts
+Section: gnome
+Priority: optional
+Maintainer: kakwa <carpentier.pf@gmail.com>
+Build-Depends:
+    debhelper (>= 9)
+Standards-Version: 4.6.2
+Homepage: https://github.com/pop-os/fonts
+
+Package: pop-fonts
+Architecture: all
+Conflicts: system76-pop-fonts
+Description: Fonts for the COSMIC desktop
+ Fonts for the COSMIC desktop environment.

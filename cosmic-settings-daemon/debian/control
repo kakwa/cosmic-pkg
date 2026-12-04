@@ -22,7 +22,7 @@ Package: cosmic-settings-daemon
 Architecture: amd64 arm64
 Depends:
   acpid,
-  adw-gtk3,
+  libadwaita-1-0,
   pop-sound-theme,
   pulseaudio-utils,
   ${misc:Depends},

@@ -1,0 +1,16 @@
+Source: pop-sound-theme
+Section: sound
+Priority: optional
+Maintainer: kakwa <carpentier.pf@gmail.com>
+Build-Depends:
+    debhelper (>= 10.3),
+    meson (>= 0.45)
+Standards-Version: 4.6.2
+Homepage: https://github.com/pop-os/gtk-theme
+
+Package: pop-sound-theme
+Architecture: all
+Depends:
+    ${misc:Depends}
+Description: Sound theme for the COSMIC desktop
+ Sound theme for the COSMIC desktop environment.

@@ -26,9 +26,10 @@ Depends:
     cosmic-theme-bundles,
     iso-codes,
     nm-connection-editor | network-manager-gnome,
-    network-manager-openvpn,
-    network-manager-openvpn-gnome,
     xkb-data,
-Recommends: adw-gtk3
+Recommends: libadwaita-1-0
+Suggests:
+    network-manager-openvpn,
+    network-manager-openvpn-gnome
 Description: Settings application for the COSMIC desktop environment
  Settings application for the COSMIC desktop environment
