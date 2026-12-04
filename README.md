@@ -1,5 +1,4 @@
 [![Build Packages Repositories](https://github.com/kakwa/cosmic-pkg/actions/workflows/repos.yml/badge.svg)](https://github.com/kakwa/cosmic-pkg/actions/workflows/repos.yml)
-[![CVEs/NVD Check](https://github.com/kakwa/cosmic-pkg/actions/workflows/vulncheck.yml/badge.svg)](https://github.com/kakwa/cosmic-pkg/actions/workflows/vulncheck.yml)
 
 # cosmic-pkg
 
