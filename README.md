@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.debian.org/">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Debian-OpenLogo-Horizontal.svg" height="64" alt="Debian" />
+    <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Debian-OpenLogo-Horizontal.svg" height="128" alt="Debian" />
   </a>
   <img src="https://raw.githubusercontent.com/kakwa/cosmic-pkg/main/assets/plus.svg" height="64" alt="+" />
   <a href="https://system76.com/cosmic">
