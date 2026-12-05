@@ -2,15 +2,17 @@
 
 # cosmic-pkg
 
-<p align="center">
+<p>
   <a href="https://www.debian.org/">
     <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Debian-OpenLogo-Horizontal.svg" height="128" alt="Debian" />
   </a>
-  <img src="https://raw.githubusercontent.com/kakwa/cosmic-pkg/main/assets/plus.svg" height="64" alt="+" />
+  <img src="https://raw.githubusercontent.com/kakwa/cosmic-pkg/main/assets/plus.svg" height="48" alt="+" />
   <a href="https://system76.com/cosmic">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Cosmic_logo_neutral_%2B_gradient_full.svg" height="64" alt="COSMIC Desktop" />
+    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Cosmic_logo_neutral_%2B_gradient_full.svg" height="32" alt="COSMIC Desktop" />
   </a>
 </p>
+
+---
 
 This repository contains the packaging of [POP! OS](https://pop.system76.com/) [COSMIC Desktop](https://github.com/pop-os/cosmic-epoch) for Debian (`trixie`, `forky` and `sid`).
 
